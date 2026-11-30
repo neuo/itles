@@ -707,286 +707,69 @@ others ＝ **代词**（＝ other people／other ones），单独站着时用它
 - 2026-09-15 📝 产出验机制取消 ⇒ 题型格回默认「整句」；形态类标记与状态行其余各格一律不动，仍⛔不进召回队列（行为零变化）
 - ⇒ 形态类：⛔ 永不出题（§3.4①），以后在任何地方掉了只追加一行 ⚪
 
-### 704 · **around ＋ 节日／时间点**（那段时间前后：around Christmas · around Double Eleven）
-类型 搭配 ｜ 新建 2026-11-25
-状态 连对1 连错0 上次2026-11-26 未毕业 ｜ 题型 整句
+### 347 · "对于 X，他们…" ⇒ X 直接当主语（⛔ For office workers, they …）
+类型 结构 ｜ 新建 2026-09-19
+状态 连对0 连错1 上次2026-11-28 未毕业 ｜ 题型 整句 ｜ **回潮 2026-11-28**（11-27 第三次毕业 → 11-28 付息日 复检 #482 题里写成 `With just the five hundred yuan I have left for the rest of the month, it's far from enough …`，With X 摆话题后再用 it 指回那笔钱，撤销毕业、连对清零）｜ **回潮 2026-11-25**（10-14 第二次毕业 → 11-25 学习日重答 bank:1027 写成 `Even for someone like me who's …, I still can't help …`，For X 后再用 I 指回 X，撤销毕业、连对清零）｜ **回潮 2026-10-12**（09-22 毕业 → 10-12 复检 #277／#284 题里两次写成 `Planning a family trip, it's …`／`Whether a relationship can last long, it …`，话题后再用 it 回指，撤销毕业、连对清零）
 
 **问题是什么**
-**around ＋ 节日／时间点** ＝ 那个节日（时间点）前后那几天：`Around Christmas, the malls are packed.` · `Prices always go up around Chinese New Year.`
-同一格里的邻居（别串）：🎓#562 the next／past few days（"这几天"＝相对现在的短期，不挂节日）· during ＋ 节日（节日期间之内，也对，但说"前后那几天"用 around 更贴）。
-判据一句话：中文是"X 那几天／X 前后"、X 是节日或时间点 ⇒ around X，⛔ 不把"那几天"译成 those … days。
-★ 题型判整句：around 是个小介词，单拎出来没法判，要靠句子 ＋ 正向点名。
+中文话题句"对于上班族，他们…／对老人来说，他们…"先摆一个话题，再用代词把它重说一遍当主语。
+★ 话题不止 For X：**动名词短语**（Planning a family trip, it's …）、**whether 从句**（Whether it lasts, it …）摆在句首再用 it 回指，同属本条 ——
+　动名词短语／whether 从句本身就能当主语（Planning a family trip is mainly about …）；想保留"先摆话题"⇒ 用 When it comes to X, it's …（🎓#317）把话题包起来。
+英语一个句子只要一个主语 ⇒ **X 直接当主语**：Office workers usually have no choice but to eat out.
+同一格里的邻居（别串）：For X 后面换了**另一个**主语是对的 —— For office workers, eating out is the only option. ／
+For me, reading is more relaxing.（主语不是回指 X 的代词）· 🎓#135 管的是"社会／大家"这种中文主语用 there is／被动吃掉，
+本条管的是主语说了两遍 ⇒ 两条并存。
+判据一句话：For X 后面的主语是不是又指回 X（they／he／it）？是 ⇒ 删掉 For，让 X 直接当主语。
 
 **怎么发现的**
-2026-11-25 学习日 在池第 1 组 [10]（#699 题面"双十一那几天，我们仓库的订单疯狂地往上涨。"）· 原话
-`During those Double Eleven days, orders at our warehouse shot up like crazy.`
-能懂，但"那几天"被直译成 those … days；英语直接说 Around Double Eleven ⇒ §3.2b 能学的表达 ⇒ 建号（⚠️ 档）。
+2026-09-19 付息日 d 段重答 R11（P3 · Do people today prefer eating at home or in a restaurant?）· 原话
+`For office workers, they usually have no choice but to eat out or order takeout`（diff-2 ⚠️，不是 ❌；她确认按 §3.2b 建号）
 判重三步：
-　① 目标形式 dedup "around Christmas" ⇒ 零命中；grep 条目头含 around 的 ⇒ #703 sit around · 🎓#471 lounge around · 🎓#474 get around · 🎓#495 beat around the bush · 🎓#617 wrap one's head around · 🎓#659 mess around · 🎓#672 形容词＋around＋人 ⇒ 全是 around 作副词／"在某人面前"，差在不是"时间前后" ⇒ 否
-　② 中文 dedup "那几天" ⇒ #699（本题自己的条目，考点 like crazy）⇒ 否；🎓#562 the next／past few days ⇒ 差在"相对现在的这几天"，不挂节日 ⇒ 否
-　③ 保留新建（⛔ 建号当天不测）
-★ 🎓#385 的历史里她 11-06 说过 `back around Chinese New Year` ⇒ 她见过这个用法，缺口是这次没调出来。
-
-**我错在哪**
-她的：`During those Double Eleven days, …`　　更地道：`Around Double Eleven, …`
-找法：中文冒出"X 那几天／X 前后"、X 是节日 ⇒ 先落 around X。
-
-**题面**
-"每年中秋节前后，月饼的价格都会涨。"（"前后"用 **around** 说）
-★ 目标形式（教练看，⛔ 不进发题稿）：Mooncake prices go up every year around the Mid-Autumn Festival.
-
-- 2026-11-25 新建 · 学习日 在池第 1 组 [10]（#699 题里）· 原话 `During those Double Eleven days, orders at our warehouse shot up like crazy.`
-- 2026-11-26 ✅ 学习日 在池第 2 组 [8] · `Every year around the Mid-Autumn Festival, the price of mooncakes goes up.` —— 首测一次中 ⇒ 连对 1
-
-### 707 · **word of mouth**（口碑、口口相传：through word of mouth）
-类型 词组 ｜ 新建 2026-11-26 ｜ ⭐ 她点名要学
-状态 连对1 连错0 上次2026-11-27 未毕业 ｜ 题型 整句
-
-**问题是什么**
-**word of mouth** ＝ 靠熟人一个传一个的推荐（口碑）：`The shop grew through word of mouth.` · `Most of our customers come from word of mouth.`
-不加冠词、不可数；常挂 through／by 当方式。
-同一格里的邻居（别串）：reputation（名声本身，好坏都行，不强调"传"）· recommendation（某个人的一次具体推荐）。
-判据一句话：靠顾客一传十、十传百 ⇒ (through) word of mouth；说名声好不好 ⇒ reputation。
-★ 题型判整句："口碑"单拎出来 reputation 也合法、收不拢 ⇒ 要靠句子 ＋ 正向点名。
-
-**怎么发现的**
-2026-11-26 学习日 在池第 2 组 [2]（#701 题面"这家小面馆开了十年，靠口碑攒下了一批老顾客。"）· 原话
-`This little noodle shop has been open for ten years and has built up a solid base of regular customers through word of mouth(口碑怎么说学下).`
-她用对了，但自己标「口碑怎么说学下」⇒ §2③ 她说要学 ⇒ 建号，判 ❌（同 #693 #706 先例）。
-判重三步：
-　① 目标形式 dedup "word of mouth" ⇒ 全档零命中
-　② 中文 dedup "口碑" ⇒ 🎓#559 trendy（网红店；历史／正文碰巧有"口碑"二字，词不是 word of mouth）⇒ 否
+　① 目标形式 X 直接当主语 ⇒ dedup "For office"／"对于"／"主语重复"／"双主语" ⇒ 零命中；"当主语" ⇒ 🎓#135（"社会／大家"用 there is／被动吃掉）、
+　　 🎓#216（东西不会自己 leave）⇒ 都是"主语选谁"，本条是"主语说了两遍" ⇒ 否
+　② 中文 "对于…他们" ⇒ 零命中
 　③ 保留新建（⛔ 建号当天不测）
 
 **我错在哪**
-她的：用对了 `through word of mouth`，但块不在手边（自己标学下）　　目标：同她原句
-找法：想说"靠口碑／口口相传／朋友介绍来的" ⇒ through word of mouth。
+她的：`For office workers, they usually have no choice but to eat out`　　更地道：`Office workers usually have no choice but to eat out`
+找法：说完 For X，看下一个主语是不是又是指 X 的代词；是就把 For 删掉，X 直接当主语。
 
 **题面**
-"这家健身房从来不打广告，新会员全是靠口碑来的。"（"口碑"用 **word of mouth** 说）
-★ 目标形式（教练看，⛔ 不进发题稿）：This gym never advertises—all its new members come through word of mouth.
+"对老年人来说，他们还是更喜欢去实体店买东西。"
+　　★ 零提示：Older people … ／ For older people, shopping in person … 都算对；她要改掉的是 For X, they … 主语说两遍
 
-- 2026-11-26 ❌ 首犯 · 学习日 在池第 2 组 [2]（#701 题里）· 她标「口碑怎么说学下」· 原话 `has built up a solid base of regular customers through word of mouth`
-- 2026-11-27 ✅ 学习日 在池第 1 组 [4] · `all their new members come purely through word of mouth` —— 连错 1 → 连对 1
-
-### 708 · **numb**（麻木、没知觉：my hands went numb · numb from the cold）
-类型 词汇 ｜ 新建 2026-11-26 ｜ ⭐ 她点名要学
-状态 连对1 连错0 上次2026-11-27 未毕业 ｜ 题型 整句
-
-**问题是什么**
-**numb** ＝ 身体某处没感觉了、发木（冷、压着、打麻药）：`My fingers went numb.` · `My leg went numb from sitting cross-legged.`
-常说 **go numb**（变麻）／be numb；读 /nʌm/，b 不发音。
-同一格里的邻居（别串）：#702 from the cold（原因块，本条是结果）· pins and needles（发麻刺痛的那种感觉）· frozen（夸张说冻坏了）。
-判据一句话：身体某处感觉没了 ⇒ numb。
-
-**怎么发现的**
-2026-11-26 学习日 在池第 2 组 [3]（#702 题面"滑完雪回来，我的手冻得都没知觉了。"）· 原话
-`When I got back from skiing, my hands were completely numb(学下) from the cold.`
-她用对了，但自己标「学下」⇒ §2③ 她说要学 ⇒ 建号，判 ❌（同 #693 #706 先例）。
-判重三步：
-　① 目标形式 dedup "numb" ⇒ 全档零命中
-　② 中文 dedup "没知觉" ⇒ 零命中；"麻" ⇒ 🎓#238 #262 #302 #304 #440 #492 #272 —— 全是"麻烦"等字样，词都不是 numb ⇒ 否
-　③ 保留新建（⛔ 建号当天不测）
-
-**我错在哪**
-她的：用对了 `my hands were completely numb`，但词不在手边（自己标学下）　　目标：同她原句
-找法：想说"冻得没知觉／腿麻了／没感觉了" ⇒ go numb ／ be numb。
-
-**题面**
-"我盘腿坐了一个小时，腿都麻得没知觉了。"（"没知觉"用 **numb** 说）
-★ 目标形式（教练看，⛔ 不进发题稿）：I sat cross-legged for an hour, and my legs went completely numb.
-
-- 2026-11-26 ❌ 首犯 · 学习日 在池第 2 组 [3]（#702 题里）· 她标「学下」· 原话 `my hands were completely numb from the cold`
-- 2026-11-27 ✅ 学习日 在池第 1 组 [5] · `my legs went completely numb` —— 连错 1 → 连对 1
-
-### 709 · **cubicle**（带隔板的格子间工位：in my cubicle）
-类型 词汇 ｜ 新建 2026-11-26 ｜ ⭐ 她点名要学
-状态 连对1 连错0 上次2026-11-27 未毕业 ｜ 题型 词组
-
-**问题是什么**
-**cubicle** ＝ 开放式办公室里四周围着矮隔板的一小格：`I work in a tiny cubicle.` · `back in my cubicle`。被隔板围着 ⇒ 介词用 in。
-同一格里的邻居（别串）：🎓#549 desk（工位最通用的说法，at my desk）· workstation（偏正式）· office（独立带门的办公室）。
-判据一句话：强调四周有隔板的那一小格 ⇒ cubicle；只说"在工位上" ⇒ desk。
-★ 与 🎓#549 分工：那条目标是 desk（工位 → desk），本条是 cubicle 这个词 ⇒ 两个词，各走各的。
-★ 题型判词组："四周围着隔板的小格子间"能映射回 cubicle、唯一可判。
-
-**怎么发现的**
-2026-11-26 学习日 在池第 2 组 [7]（#692 题面"我在办公桌上放了一盆绿萝，整个工位一下子有生气多了。"）· 原话
-`I put a potted pothos plant on my desk, and it instantly brightened up my whole cubicle(背一下).`
-她用对了，但自己标「背一下」⇒ §2③ 她说要学 ⇒ 建号，判 ❌（同 #693 #706 先例）。
-判重三步：
-　① 目标形式 dedup "cubicle" ⇒ 🎓#549（目标是 desk，cubicle 只在它的邻居行出现）⇒ 否，两个词
-　② 中文 dedup "工位" ⇒ 🎓#549 同上 ⇒ 否；"workspace" ⇒ 零命中
-　③ 保留新建（⛔ 建号当天不测）
-
-**我错在哪**
-她的：用对了 `my whole cubicle`，但词不在手边（自己标背一下）　　目标：同她原句
-找法：想说"格子间／隔板围着的工位" ⇒ cubicle。
-
-**题面**
-"我那个四周围着矮隔板的小格子间"（开放式办公室里每人一小格的那种）
-★ 目标形式（教练看，⛔ 不进发题稿）：my little cubicle
-
-- 2026-11-26 ❌ 首犯 · 学习日 在池第 2 组 [7]（#692 题里）· 她标「背一下」· 原话 `it instantly brightened up my whole cubicle`
-- 2026-11-27 ✅ 学习日 在池第 1 组 [6] · `my little office cubicle with low dividers around it` —— 连错 1 → 连对 1
-
-### 710 · **snore**（打呼噜：He snores like a train. · his snoring）
-类型 词汇 ｜ 新建 2026-11-26 ｜ ⭐ 她点名要学
-状态 连对1 连错0 上次2026-11-27 未毕业 ｜ 题型 整句
-
-**问题是什么**
-**snore** ＝ 睡觉打呼噜、打鼾（动词）：`He snores like a train.` · `My roommate snores every night.`
-名词说 snoring：`His snoring keeps me up at night.`
-同一格里的邻居（别串）：talk in one's sleep（说梦话）· grind one's teeth（磨牙）。
-判据一句话：睡着了发出呼噜声 ⇒ snore。
-★ 题型判整句：同 🎓#681 等她点名学的词先例，整句 ＋ 正向点名。
-
-**怎么发现的**
-2026-11-26 学习日 复检第 3 组 [2]（🎓#677 题面"我室友每天晚上打呼噜，我实在受不了了，准备搬出去。"）· 原话
-`My roommate snores（背下) every single night, and I just can't take it anymore—I'm planning to move out.`
-她用对了，但自己标「背下」⇒ §2③ 她说要学 ⇒ 建号，判 ❌（同 #693 #706 先例）。
-判重三步：
-　① 目标形式 dedup "snore" ⇒ 全档零命中
-　② 中文 dedup "打呼" ⇒ 全档零命中
-　③ 保留新建（⛔ 建号当天不测）
-
-**我错在哪**
-她的：用对了 `snores every single night`，但词不在手边（自己标背下）　　目标：同她原句
-找法：想说"打呼噜／打鼾" ⇒ snore。
-
-**题面**
-"我爸睡觉打呼噜特别响，隔着门都能听见。"（"打呼噜"用 **snore** 说）
-★ 目标形式（教练看，⛔ 不进发题稿）：My dad snores so loudly you can hear him through the door.
-
-- 2026-11-26 ❌ 首犯 · 学习日 复检第 3 组 [2]（🎓#677 题里）· 她标「背下」· 原话 `My roommate snores every single night`
-- 2026-11-27 ✅ 学习日 在池第 1 组 [7] · `My dad snores so loud in his sleep that you can hear him right through the door.` —— 连错 1 → 连对 1
-
-### 711 · **a checkup**（体检：go for a checkup · an annual checkup）
-类型 词汇 ｜ 新建 2026-11-26 ｜ ⭐ 她点名要学
-状态 连对1 连错0 上次2026-11-27 未毕业 ｜ 题型 整句
-
-**问题是什么**
-**a checkup** ＝ 体检（可数）：`go for a checkup` · `get a checkup` · `an annual checkup` · `a dental checkup`。
-同一格里的邻居（别串）：a physical（美式口语，年度体检）· a medical exam（偏正式）。
-判据一句话：去医院做个常规身体检查 ⇒ a checkup。
-★ 题型判整句："体检"单拎出来 physical／medical exam 都合法、收不拢 ⇒ 整句 ＋ 正向点名。
-
-**怎么发现的**
-2026-11-26 学习日 复检第 3 组 [5]（🎓#681 题面"我想请几天假，陪我妈去医院做个体检。"）· 原话
-`I want to take a few days of time off to go with my mom to the hospital for a checkup(学下).`
-她用对了，但自己标「学下」⇒ §2③ 她说要学 ⇒ 建号，判 ❌（同 #693 #706 先例）。
-判重三步：
-　① 目标形式 dedup "checkup" ⇒ 全档零命中
-　② 中文 dedup "体检" ⇒ 全档零命中
-　③ 保留新建（⛔ 建号当天不测）
-
-**我错在哪**
-她的：用对了 `for a checkup`，但词不在手边（自己标学下）　　目标：同她原句
-找法：想说"做个体检／去体检" ⇒ go for a checkup。
-
-**题面**
-"我们公司每年都会安排员工去做一次体检。"（"体检"用 **checkup** 说）
-★ 目标形式（教练看，⛔ 不进发题稿）：Our company arranges an annual checkup for all employees.（⛔ annual 已含"每年"，别再加 every year）
-
-- 2026-11-26 ❌ 首犯 · 学习日 复检第 3 组 [5]（🎓#681 题里）· 她标「学下」· 原话 `to go with my mom to the hospital for a checkup`
-- 2026-11-27 ✅ 学习日 在池第 1 组 [8] · `Our company sets up an annual checkup for all employees every year.` —— 连错 1 → 连对 1
-
-### 712 · **on the first try**（第一次就…、一次就成：passed on the first try）
-类型 词组 ｜ 新建 2026-11-26 ｜ ⭐ 她点名要学
-状态 连对1 连错0 上次2026-11-27 未毕业 ｜ 题型 整句
-
-**问题是什么**
-**on the first try** ＝ 第一次尝试就（成了）：`I passed my driving test on the first try.` · `She got it right on her first try.`
-加强语气：on one's **very** first try。
-同一格里的邻居（别串）：first time（I passed first time，偏英式）· in one go（一口气、一次弄完）。
-判据一句话：说"一次就过／第一次就成功" ⇒ on the first try。
-
-**怎么发现的**
-2026-11-26 学习日 复检第 3 组 [6]（🎓#682 题面"他第一次做红烧肉就做得特别成功，全家人都夸他。"）· 原话
-`He totally nailed red-braised pork on his very first try(on..try 学下), and the whole family praised him for it.`
-她用对了，但自己标「on..try 学下」⇒ §2③ 她说要学 ⇒ 建号，判 ❌（同 #693 #706 先例）。
-判重三步：
-　① 目标形式 dedup "first try" ⇒ 全档零命中；"on the first" ⇒ 🎓#524 #662 #663（历史行碰巧有 on the first day 等字样，目标是别的词）⇒ 否
-　② 中文 dedup "第一次就" ⇒ 全档零命中
-　③ 保留新建（⛔ 建号当天不测）
-
-**我错在哪**
-她的：用对了 `on his very first try`，但块不在手边（自己标学下）　　目标：同她原句
-找法：想说"一次就过／第一次就成" ⇒ on the first try。
-
-**题面**
-"我考驾照的时候，路考一次就过了。"（"一次就"用 **on the first try** 说）
-★ 目标形式（教练看，⛔ 不进发题稿）：When I took my driving test, I passed the road test on the first try.
-★ 首次出题给整块（§6② 她点名要学 ⇒ 练），连对 ≥1 之后降回 try 点名。
-
-- 2026-11-26 ❌ 首犯 · 学习日 复检第 3 组 [6]（🎓#682 题里）· 她标「on..try 学下」· 原话 `He totally nailed red-braised pork on his very first try`
-- 2026-11-27 ✅ 学习日 在池第 1 组 [9] · `I passed the road test on the first try` —— 连错 1 → 连对 1
-
-### 713 · **sneak out of ＋ 地方**（偷偷溜出去：snuck out of class）
-类型 词组 ｜ 新建 2026-11-26 ｜ ⭐ 她点名要学
-状态 连对1 连错0 上次2026-11-27 未毕业 ｜ 题型 整句
-
-**问题是什么**
-**sneak out (of ＋ 地方)** ＝ 偷偷溜出去：`He snuck out of class.` · `She used to sneak out of the house at night.`
-过去式口语常用 **snuck**（sneaked 也对）。
-同一格里的邻居（别串）：sneak in／into（溜进来）· skip class（翘课：人根本没去）。
-判据一句话：人本来在里面、偷偷溜出去 ⇒ sneak out of ＋ 地方；压根没去 ⇒ skip。
-
-**怎么发现的**
-2026-11-26 学习日 复检第 3 组 [8]（🎓#590 题面"我弟弟偷偷翘课去网吧，结果被我爸逮了个正着。"）· 原话
-`My little brother snuck out of(学下) class to go to an internet cafe, and my dad busted him right in the act.`
-她用对了，但自己标「学下」⇒ §2③ 她说要学 ⇒ 建号，判 ❌（同 #693 #706 先例）。
-判重三步：
-　① 目标形式 dedup "sneak" ⇒ 全档零命中；"snuck" ⇒ 🎓#585 look the other way（正文例句碰巧有 snuck，目标是 look the other way）⇒ 否
-　② 中文 dedup "翘课" ⇒ 零命中；"溜" ⇒ 🎓#509 set off（正文碰巧有"溜"字）⇒ 否
-　③ 保留新建（⛔ 建号当天不测）
-
-**我错在哪**
-她的：用对了 `snuck out of class`，但块不在手边（自己标学下）　　目标：同她原句
-找法：想说"偷偷溜出去／溜出教室" ⇒ sneak out of ＋ 地方。
-
-**题面**
-"开会开到一半，他偷偷从后门溜出去接电话了。"（"溜出去"用 **sneak out** 说）
-★ 目标形式（教练看，⛔ 不进发题稿）：Halfway through the meeting, he snuck out the back door to take a call.
-
-- 2026-11-26 ❌ 首犯 · 学习日 复检第 3 组 [8]（🎓#590 题里）· 她标「学下」· 原话 `My little brother snuck out of class to go to an internet cafe`
-- 2026-11-27 ✅ 学习日 在池第 1 组 [10] · `he snuck out the back door to take a phone call` —— 连错 1 → 连对 1
-
-### 714 · **catch sb in the act**（正干着坏事被撞见、逮个正着；⛔ 别混 on the spot／on site）
-类型 词组 ｜ 新建 2026-11-26 ｜ ⭐ 她点名要学 ｜ 与 🎓#590 场景互斥
-状态 连对1 连错0 上次2026-11-27 未毕业 ｜ 题型 整句
-
-**问题是什么**
-**in the act** ＝ 正在干（坏事）的那一刻：`catch sb in the act` · `get busted in the act` · ＝ `caught red-handed`。
-同一格里的邻居（别串）：
-　· **on the spot** ＝ 当场、立刻（时间上马上）：`He was fired on the spot.` · `I decided on the spot.` —— 不强调"正在干坏事"
-　· **on site** ＝ 在现场、在某个场所里（工地、公司、活动场地）：`work on site` · `an on-site doctor` —— 说地点，跟抓人无关
-判据一句话：正干着坏事被看见 ⇒ in the act；那一刻立刻做了某事 ⇒ on the spot；人／东西在某个场所里 ⇒ on site。
-★ 与 🎓#590（bust）分工：那条是 bust 这个动词，本条是 in the act 这个块；换场景时各点各的名，⛔ 不在同一天用同一个"逮正着"场景。
-
-**怎么发现的**
-2026-11-26 学习日 复检第 3 组 [8]（🎓#590 题面"我弟弟偷偷翘课去网吧，结果被我爸逮了个正着。"）· 原话
-`my dad busted him right in the act（和 on site、 on the spot 对比下)`
-她用对了，但主动要求跟 on site／on the spot 对比 ⇒ §2③ 她主动提出 ⇒ 建号，判 ❌（同 #693 #706 先例）。
-判重三步：
-　① 目标形式 dedup "in the act"／"on site" ⇒ 全档零命中；"red-handed" ⇒ 🎓#590 bust（只在邻居行出现，目标是 bust）⇒ 否；"on the spot" ⇒ 🎓#517 #538（历史／邻居行出现，目标是 didn't bother／right where sb stood）⇒ 否
-　② 中文 dedup "正着" ⇒ 🎓#590（题面同场景，目标词不同）⇒ 否，改题面互斥
-　③ 保留新建（⛔ 建号当天不测）
-
-**我错在哪**
-她的：用对了 `busted him right in the act`，但要分清三个近形块　　目标：同她原句
-找法：想说"逮了个正着" ⇒ catch sb in the act；说"当场（就）…" ⇒ on the spot；说"在现场" ⇒ on site。
-
-**题面**
-"我正偷吃蛋糕的时候，被我妈撞了个正着。"（"撞了个正着"用 **in the act** 说）
-★ 目标形式（教练看，⛔ 不进发题稿）：My mom caught me in the act of sneaking some cake.
-
-- 2026-11-26 ❌ 首犯 · 学习日 复检第 3 组 [8]（🎓#590 题里）· 她要求跟 on site／on the spot 对比 · 原话 `my dad busted him right in the act`
-- 2026-11-27 ✅ 学习日 在池第 2 组 [1] · `my mom caught me right in the act` —— 连错 1 → 连对 1
+- 2026-09-19 新建 · 付息日 d 段重答 R11（P3）· 原话 `For office workers, they usually have no choice but to eat out or order takeout`（⚠️ 更地道的表达，她确认建号）
+- 2026-09-20 ✅ 学习日 在池第 1 组 · `office workers have no choice but to grab a quick bite outside.` —— office workers 直接当主语，没有 For office workers, they… 那一层；首测一次中
+  ⚠️ diff-2：grab a quick bite outside → eat out or grab something quick（归 🎓#180）· 补 usually
+- 2026-09-22 ✅ 学习日 在池第 1 组 [3] · `Office workers have no choice but to grab a quick bite out.` —— Office workers 直接当主语，没有 For office workers, they… 那一层 ⇒ **连对 2，毕业**
+  ⚠️ diff-2：漏了"一般"（→ usually，🎓#22 她会，检索滑手）· a quick bite out → a quick bite somewhere（grab a quick bite 自带"在外面"，out 多余）
+- 2026-09-28 ✅ 复检第 2 组 · `Office workers usually have no choice but to grab a quick bit outside.`
+- 2026-09-29 📝 题面整改（§6 换场景 ＋ 零提示）
+  去掉"⛔ option／choice 当主语"，改零提示；换成老年人去实体店场景 —— For X, they … 主语说两遍这条路照旧开着
+- 2026-10-05 ✅ 复检 · 学习日 复检第 4 组 [5] · `What young people lack the most is real-world experience.` —— 没有 For X, they 主语说两遍
+- 2026-10-12 ❌ 付息日 a2 段复检第 6 组 [3]（#277 题里）· `Planning a family trip, it's mainly about setting a budget while giving everyone the freedom to pick their own spot.` —— 动名词短语当话题摆在句首、再用 it 重说一遍当主语 ⇒ 主语说两遍（同 For X, they … 一条规则）⇒ **回潮**
+  最小改 `Planning a family trip is mainly about setting a budget while giving everyone the freedom to pick their own spot.`
+  更好版 `When it comes to planning a family trip, it's mainly about …`（保留"先摆话题"就用 🎓#317 when it comes to 包起来）
+  ★ 判据扩写：话题不止 For X —— 动名词短语／whether 从句摆在句首再用 it 回指，同属本条（问题是什么节补 ★ 行）
+- 2026-10-12 ❌ 付息日 a2 段复检第 6 组 [8]（#284 题里）· `Whether a relationship can last long, it really boils down to whether both people are willing to talk things out.` —— whether 从句当话题摆在句首、再用 it 重说一遍当主语 ⇒ 主语说两遍（同一天第 2 行，§3.3 各记一次）
+  最小改 `Whether a relationship can last long really boils down to whether both people are willing to talk things out.`
+- 2026-10-13 ✅ 学习日 在池第 1 组 [3] · `For college freshmen, their biggest headache is usually figuring out how to get along with their roommates.` —— For X 后面换了另一个主语（their biggest headache），不是回指的 they。连错 2 → 连对 1
+  ⚠️ diff-2：their biggest headache → the biggest headache（For X 已交代"谁的"，删回指词）
+- 2026-10-14 ✅ 学习日 在池第 1 组 [3] · `For people living on their own, what scares them most is getting sick in the middle of the night with nobody around to take care of them.` —— For X 后面换了另一个主语（what scares them most），不是回指的 they。连对 1 → 2 ⇒ **🎓 毕业**（10-12 回潮后第二次毕业）
+- 2026-10-19 ✅ 复检 · 学习日 复检第 4 组 [3] · `For many elementary school kids, summer break is the thing they look forward to the most` —— For X 之后换了主语 summer break，没有主语说两遍（她标 the most 要学 ⇒ 新建 #508）
+- 2026-10-27 ✅ 复检 · 付息日 复检第 3 组 [9] · `For a lot of new mothers, what they lack the most is sleep.` —— 主句主语 what they lack the most（they 在主语从句里，⛔ 不是 For X, they … 主语说两遍）
+- 2026-11-23 ✅ 付息日 复检第 5 组 [7] · `For a lot of international students, the hardest part is not being able to go home for Chinese New Year.` —— For X 后面没再用 they
+- 2026-11-25 ❌ 学习日 重答 bank:1027（P2 · Describe an interesting building）[S10] · `Even for someone like me who's completely used to seeing it, I still can't help taking a second look whenever I walk by, simply because it's just so cute.` —— For X（someone like me）后面主语又用 I 指回 X ⇒ 主语说两遍 ⇒ **回潮**
+  最小改 `Even someone like me who's completely used to seeing it still can't help taking a second look whenever I walk by, simply because it's just so cute.`
+  更好版 `Even though I'm completely used to seeing it, I still can't help taking a second look whenever I walk by, simply because it's so cute.`（说自己就用 Even though I'm …，一个 I 到底）
+- 2026-11-26 ✅ 学习日 在池第 1 组 [1] · `For a lot of retirees, their biggest joy is going to the park every morning for square dancing.` —— For X 后面换了另一个主语（their biggest joy），不是回指的 they。连错 1 → 连对 1
+  ⚠️ diff-2：their biggest joy → the biggest joy（For X 已交代"谁的"，删回指词）
+- 2026-11-27 ✅ 学习日 在池第 1 组 [1] · `For a lot of families living in the suburbs, their biggest hassle is that their kids' school is way too far away.` —— For X 后面换了另一个主语（their biggest hassle）。连对 1 → 2 ⇒ 毕业
+- 2026-11-28 ❌ 付息日 复检第 5 组 [9]（🎓#482 题里，考点外）· `With just the five hundred yuan I have left for the rest of the month, it's far from enough to last me until payday.` —— With X 先摆话题，后面主语 it 又指回那笔钱 ⇒ 主语说两遍 ⇒ **回潮**（更好：`The five hundred yuan I have left for the rest of the month is far from enough to last me until payday.`）
 
 ### 715 · **furious**（气坏了、火冒三丈：be furious with sb · be furious about sth · look furious）
 类型 词汇 ｜ 新建 2026-11-27 ｜ ⭐ 她点名要学
-状态 连对0 连错1 上次2026-11-27 未毕业 ｜ 题型 整句
+状态 连对1 连错0 上次2026-11-28 未毕业 ｜ 题型 整句
 
 **问题是什么**
 **furious** ＝ 气到极点、火冒三丈（比 angry／mad 重得多）：`He was furious.` · `She's furious with me.` · `furious about the delay` · `The coach looks furious.`
@@ -1014,10 +797,11 @@ others ＝ **代词**（＝ other people／other ones），单独站着时用它
 ★ 目标形式（教练看，⛔ 不进发题稿）：I scratched my dad's new car, and he was furious when he found out.
 
 - 2026-11-27 ❌ 首犯 · 学习日 复检第 3 组 [2]（🎓#684 题里）· 她点名要学 · 原话 `the coach looks furious（这个词学下)`
+- 2026-11-28 ✅ 付息日 在池第 1 组 [9] · `he was totally furious when he found out` —— 连错 1 → 连对 1
 
 ### 716 · **swap (out) A for B**（把 A 换成 B：swap out regular milk for soy milk）
 类型 搭配 ｜ 新建 2026-11-27 ｜ ⭐ 她点名要学
-状态 连对0 连错1 上次2026-11-27 未毕业 ｜ 题型 整句
+状态 连对1 连错0 上次2026-11-28 未毕业 ｜ 题型 整句
 
 **问题是什么**
 **swap A for B** ＝ 拿掉 A、换上 B（for 后面是**换上的新东西**）：`swap white rice for brown rice` · `swap out regular milk for soy milk` · `swap A out for B`（out 可加可不加，口语常加）。
@@ -1046,10 +830,11 @@ others ＝ **代词**（＝ other people／other ones），单独站着时用它
 ★ 目标形式（教练看，⛔ 不进发题稿）：I've recently swapped (out) white bread for whole-wheat bread at breakfast.
 
 - 2026-11-27 ❌ 首犯 · 学习日 复检第 3 组 [9]（🎓#602 题里）· 她点名要学 · 原话 `you can swap out(学下) regular milk for soy milk`
+- 2026-11-28 ✅ 付息日 在池第 1 组 [10] · `I recently swapped out white bread for whole-wheat bread` —— 连错 1 → 连对 1
 
 ### 717 · **at no extra charge**（不另外收费；价格／费用前用 at）
 类型 词组 ｜ 新建 2026-11-27 ｜ ⭐ 她点名要学
-状态 连对0 连错1 上次2026-11-27 未毕业 ｜ 题型 整句
+状态 连对1 连错0 上次2026-11-28 未毕业 ｜ 题型 整句
 
 **问题是什么**
 **at no extra charge** ＝ 不额外收钱（本来就要付钱，这一项不加价）：`They'll deliver it at no extra charge.` · `at no additional cost`。
@@ -1077,10 +862,11 @@ others ＝ **代词**（＝ other people／other ones），单独站着时用它
 ★ 目标形式（教练看，⛔ 不进发题稿）：This bakery will write a message on your cake at no extra charge.
 
 - 2026-11-27 ❌ 首犯 · 学习日 复检第 3 组 [9]（🎓#602 题里）· 她点名要学 at · 原话 `at(这个 at 学下) no extra charge`
+- 2026-11-28 ✅ 付息日 在池第 2 组 [1] · `This bakery can write a message on the cake at no extra charge.` —— 连错 1 → 连对 1
 
 ### 718 · **build with blocks ／ play with building blocks**（搭积木；⛔ build blocks）
 类型 搭配 ｜ 新建 2026-11-27
-状态 连对0 连错0 上次— 未毕业 ｜ 题型 整句
+状态 连对0 连错1 上次2026-11-28 未毕业 ｜ 题型 整句
 
 **问题是什么**
 **积木 ＝ (building) blocks**，它是**材料**；"搭积木" ＝ **build with blocks** ／ **play with (building) blocks**：`We spent the afternoon building with blocks.` · `My son loves playing with building blocks.`
@@ -1108,6 +894,126 @@ diff-2 ⚠️：搭配挂不上（build 直接接 blocks 听着像"造积木"）
 ★ 目标形式（教练看，⛔ 不进发题稿）：It was raining so we couldn't go out, so I spent the whole afternoon building with blocks with my nephew in the living room.
 
 - 2026-11-27 新建 · 学习日 ③ 重答 bank:1043 S1 · 原话 `I want to talk about a time I built blocks with my son.`
+- 2026-11-28 ❌ 付息日 在池第 2 组 [3] · 首测 · `I stayed in the living room and built blocks with my nephew all afternoon` —— 又是 build 直接接 blocks
+
+### 719 · **breaststroke**（蛙泳；泳姿一律 X-stroke 一个词）
+类型 词汇 ｜ 新建 2026-11-28 ｜ ⭐ 她点名要学
+状态 连对0 连错1 上次2026-11-28 未毕业 ｜ 题型 整句
+
+**问题是什么**
+**breaststroke** ＝ 蛙泳（一个词，不拆开）：`I can only do the breaststroke.` · `I've never mastered breaststroke.`（带不带 the 都行）
+同一格里的邻居（别串）：backstroke（仰泳）· butterfly（蝶泳）· freestyle ／ front crawl（自由泳）· doggy paddle（狗刨）
+判据一句话：说泳姿 ⇒ breaststroke／backstroke 一个词；自由泳 ⇒ freestyle。
+★ 题型判整句：同 #708 numb 等"她点名要学的词"，放进句子里正向点名出题；与 🎓#620（master ＋ 技能）分工：那条考 master，本条考泳姿这个词 ⇒ 换场景时避开"练熟"。
+
+**怎么发现的**
+2026-11-28 付息日 复检第 3 组 [7]（🎓#620 题面"我学了两年游泳，到现在还没把蛙泳练熟。"）· 原话
+`I've been learning how to swim for two years, and I still haven't mastered the breaststroke(背一下).`
+她用对了，但自己标「背一下」⇒ §2③ 她说要学 ⇒ 建号，判 ❌（同 #707 先例）。
+判重三步：
+　① 目标形式 dedup "breaststroke" ⇒ 全档零命中；"swim" ⇒ 🎓#130（can／be able to）· 🎓#152（the first time ＋ 从句）· 🎓#259（完成时接过去分词），都只在历史行出现 swim，目标形式各不同 ⇒ 否
+　② 中文 dedup "蛙泳" ⇒ 零命中
+　③ 保留新建（⛔ 建号当天不测）
+
+**我错在哪**
+她的：用对了 `the breaststroke`，但词不在手边（自己标背一下）　　目标：同她原句
+找法：想说"蛙泳／仰泳" ⇒ 泳姿都是 X-stroke：breaststroke／backstroke。
+
+**题面**
+"我只会蛙泳，自由泳到现在都没学会。"（"蛙泳"用 **breaststroke** 说）
+★ 目标形式（教练看，⛔ 不进发题稿）：I can only do the breaststroke—I still haven't learned freestyle.
+
+- 2026-11-28 ❌ 首犯 · 付息日 复检第 3 组 [7]（🎓#620 题里）· 她标「背一下」· 原话 `I still haven't mastered the breaststroke(背一下)`
+
+### 720 · **in one go**（一下子、一次性：bought three in one go）
+类型 词组 ｜ 新建 2026-11-28
+状态 连对0 连错0 上次— 未毕业 ｜ 题型 整句
+
+**问题是什么**
+**in one go** ＝ 一下子、一次就（买齐／搞定／说完），不分几回：`I bought three in one go.` · `She finished the whole report in one go.`
+同一格里的邻居（别串）：at once（同时、一次：bought three at once）· 🎓#684 N times in a row（一次接一次地数次数，中间没断）· 🎓#605 in one sitting（坐下来一口气把一件事做完）。
+判据一句话：中文"一下（子）买了／做了 N 个" ⇒ 一次就办完 ⇒ in one go；数的是"几次"一个接一个 ⇒ in a row。
+★ 题型判整句："一下子"能落到 at once／right away 一串，词组题又不许给英文提示 ⇒ 整句 ＋ 正向点名 in one go。
+★ 与 🎓#684 分工：那条考数次数用 in a row，本条考"一次就买齐"用 in one go —— 本条的触发正是 in a row 被搬到了"一次买几个"上。
+
+**怎么发现的**
+2026-11-28 付息日 复检第 4 组 [1]（🎓#624 题面"夜市上那种手工风筝卖二十块一个，我一下买了三个。"）· 原话
+`Those handmade kites at the night market were going for twenty yuan a pop, so I bought three right in a row.`
+考点外 ⚠️：bought three in a row 读成"一个接一个地买了三回"；中文"一下买了三个"是一次就买齐 ⇒ in one go（§3.2b：能学的表达 ⇒ 建号）。
+判重三步：
+　① 目标形式 dedup "in one go" ⇒ 🎓#605（正文邻居行，那条考 in one sitting）· 🎓#712（字样，考 on the first try）· 🎓#583（字样）⇒ 否；"all at once" ⇒ 零命中；"in a row" ⇒ 🎓#684（考数次数，本条正是它的边界外）· 🎓#434（consecutive）⇒ 否
+　② 中文 dedup "一下"／"一次性" ⇒ 命中的都是正文字样（#558 一下子回到从前 · #491 咔一下断了 …），考点无关 ⇒ 否
+　③ 保留新建（⛔ 建号当天不测）；session 与档案里找不到她自己产出过 in one go
+
+**我错在哪**
+她的：`so I bought three right in a row`　　更好：`so I bought three in one go`
+找法：中文"一下（子）＋ 动作 ＋ N 个" ⇒ 先问是一次办完还是一回一回来？一次办完 ⇒ in one go。
+
+**题面**
+"超市鸡蛋打折，我妈一下子囤了五盒。"（"一下子"用 **in one go** 说）
+★ 目标形式（教练看，⛔ 不进发题稿）：Eggs were on sale at the supermarket, so my mom stocked up on five cartons in one go.
+
+- 2026-11-28 新建 · 付息日 复检第 4 组 [1]（🎓#624 题里）· 原话 `so I bought three right in a row`
+
+### 721 · **on the outside／on the inside**（外表上／里面、内里：crispy on the outside, tender on the inside）
+类型 词组 ｜ 新建 2026-11-28 ｜ ⭐ 她点名要学
+状态 连对0 连错1 上次2026-11-28 未毕业 ｜ 题型 整句
+
+**问题是什么**
+**on the outside／on the inside** ＝ 一样东西（或一个人）的外层／里层：`crispy on the outside and tender on the inside` · `He looks tough on the outside, but he's a softie on the inside.`
+⇒ 这里的 on 挂的是"外层／里层"这一面，所以说一个东西的表里，on the outside 和 on the inside 成对用。
+★ 她问"on the inside 能不能改成 inside"：能 —— `crispy outside, tender inside` 也很常见（更省、像菜单写法）；但两边要一致：要么都带 on the，要么都不带。
+同一格里的邻居（别串）：outside／inside 单独用 ＝ 位置（在外面／在里面：wait outside · it's warm inside）· inside the box（在箱子里，介词接名词）· on the surface（表面上，偏抽象：On the surface, everything looked fine.）。
+判据一句话：说一样东西的外层 vs 里层、一个人的外表 vs 内心 ⇒ on the outside／on the inside；说人或东西在哪儿 ⇒ outside／inside。
+
+**怎么发现的**
+2026-11-28 付息日 复检第 4 组 [4]（🎓#627 题面"这牛排烤得刚刚好，外面焦里面嫩。"）· 原话
+`This steak is cooked just right—crispy on the outside and tender on the inside.(这里可以把 on the inside改成 inside么，这种 on 的用法学下)`
+她用对了，但自己问能不能省、标「学下」⇒ §2③ 她主动提出 ⇒ 建号，判 ❌（同 #707 #719 先例）。
+判重三步：
+　① 目标形式 dedup "on the outside"／"on the inside" ⇒ 全档零命中；"outside" ⇒ 🎓#180 #189 #473 #525 #436 …，全是"在外面／出去"的位置用法或字样，考点不同 ⇒ 否
+　② 中文 dedup "外焦里嫩" ⇒ 零命中；"表面" ⇒ 🎓#190 #636（字样）⇒ 否
+　③ 保留新建（⛔ 建号当天不测）
+
+**我错在哪**
+她的：用对了 `crispy on the outside and tender on the inside`，但 on 的用法不在手边（自己问、标学下）　　目标：同她原句
+找法：想说"外面怎样、里面怎样"（东西的表里／人的外表内心）⇒ on the outside ……, on the inside ……，两边成对。
+
+**题面**
+"我这个同事看着挺凶的，其实心特别软。"（"看着／心里"用 **on the outside／on the inside** 说）
+★ 目标形式（教练看，⛔ 不进发题稿）：My coworker looks pretty tough on the outside, but he's really soft on the inside.
+
+- 2026-11-28 ❌ 首犯 · 付息日 复检第 4 组 [4]（🎓#627 题里）· 她标「学下」· 原话 `crispy on the outside and tender on the inside.(这里可以把 on the inside改成 inside么，这种 on 的用法学下)`
+
+### 722 · **chime in**（插句话、加进来说一句：Feel free to chime in.）
+类型 词组 ｜ 新建 2026-11-28 ｜ ⭐ 她点名要学
+状态 连对0 连错1 上次2026-11-28 未毕业 ｜ 题型 整句
+
+**问题是什么**
+**chime in** ＝ 别人在聊的时候自己插进来说一句（补充、表态），中性偏友好：`Feel free to chime in if you have any ideas.` · `Everyone chimed in with suggestions.`
+后面可接 with ＋ 内容：chime in with a joke／an idea。
+同一格里的邻居（别串）：interrupt（打断别人，带"没礼貌"）· cut in（突然插嘴、截断别人的话）· speak up（站出来发表意见，强调敢说）。
+判据一句话：插进来说一句、不算打断 ⇒ chime in；把人家的话截断 ⇒ interrupt／cut in。
+★ 题型判整句："插话"能落到 interrupt／say something 一串，词组题又不许给英文提示 ⇒ 整句 ＋ 正向点名 chime in。
+
+**怎么发现的**
+2026-11-28 付息日 复检第 8 组 [4]（🎓#17 题面"我领导开会从来不让别人插话，就是一个人对着我们训。"）· 原话
+`My manager never lets anyone chime in(学下这个短语) during meetings—he just talks at us the whole time.`
+她用对了，但自己标「学下」⇒ §2③ 她主动提出 ⇒ 建号，判 ❌（同 #707 #719 #721 先例）。
+判重三步：
+　① 目标形式 dedup "chime in" ⇒ 全档零命中；"interrupt" ⇒ 零命中 ⇒ 否
+　② 中文 dedup "插话"／"插嘴" ⇒ 零命中
+　③ 保留新建（⛔ 建号当天不测）
+
+**我错在哪**
+她的：用对了 `never lets anyone chime in`，但短语不在手边（自己标学下）　　目标：同她原句
+找法：想说"插一句／插话（不是打断）" ⇒ chime in；带内容 ⇒ chime in with ＋ 内容。
+
+**题面**
+"家里商量暑假去哪儿玩，连我五岁的女儿都插了一句，说想去海边。"（"插了一句"用 **chime in** 说）
+★ 目标形式（教练看，⛔ 不进发题稿）：When we were planning our summer trip, even my five-year-old daughter chimed in, saying she wanted to go to the beach.
+
+- 2026-11-28 ❌ 首犯 · 付息日 复检第 8 组 [4]（🎓#17 题里）· 她标「学下」· 原话 `My manager never lets anyone chime in(学下这个短语) during meetings`
 
 ## 迁移说明（2026-08-18）
 

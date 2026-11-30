@@ -7905,3 +7905,19 @@ c 段两件已排好：**#261 按 §3.2c③ 单拆顽固成员 action** · 09-05
 **校验**：`check --all` ERROR 0（存量提示 16）｜ `deliver`（全节 ＋ 复检节）ERROR 0 ｜ `migrate` 4⇄0
 
 **下一场 ＝ 周期 19 · R（付息日）**：pick --type review；⓪ lookback --cycle（a 之后 a2 之前）；c 段 review；d 段 redo 从第 1 行（bank:244）
+
+## 2026-11-28（周六）· 口语 R（周期 19 付息日）· 收尾 11-30 补做
+
+**数字**（全部 `lab.py stats`／`count`）：全档 698 ＝ problems.md 19 ＋ graduated.md 679 ｜ 🎓 679 ｜ 未毕业 19 ｜ 可出题 9 ｜ ⚡ 累计 263 条、掉过 17 ｜ 重答队列 68 道 / 未重答过 27 道
+
+- a 在池 2 组 13 题 / 13 条：**✅12 ❌1**（#718 build with blocks）⇒ **毕业 9**（#704 #707–#714）
+- a2 复检 6 组（3 ＋ 下溢 3）60 题 / 70 条：**✅69 ❌1**（🎓#347 考点外 With X … it ⇒ 回潮）
+- 新建 4：#719 breaststroke · #720 in one go · #721 on the outside／on the inside · #722 chime in
+- ⓪ 回看 bank:1027 · bank:987 · bank:1043
+- d 段重答 bank:244：0 真错（首答 08-26 有 keeps patient）；bullet 2 的 how 补上；故事张力比首答弱
+
+**教练犯规**：pick 首跑写了两份「抽」流水（已还原）；当天没收尾，11-30 补
+
+**校验**：`check --all` ERROR 0（存量提示 16）｜ `deliver`（全节 ＋ 复检节）ERROR 0 ｜ `migrate` 9⇄1
+
+**下一场 ＝ 周期 20 · L1**：pick --type learn；② lookback --pending（bank:244）；④ redo 第 1 行
