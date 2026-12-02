@@ -8,7 +8,16 @@
 ## 🚦 当前进度（教练每次 session 后更新）
 
 ```
-🆕🆕🆕 **2026-11-28 · 口语 R（周期 19 付息日）· 已收尾（11-30 补收尾）**
+🆕🆕🆕 **2026-11-30 · 口语 L1（周期 20 第 1 个学习日）· 已收尾**
+  —— 在池 1 组 **9 题 / 9 条 ✅9**，🎓 **毕业 3**（#715 #716 #717）｜ 复检 3 组（1 ＋ 下溢 2）**30 题 / 31 条 ✅30 ❌1**；**回潮 2**（#215 -ing 主语悬空 · #97 where 她标要学）
+  —— 全档 **705** ＝ problems 25 ＋ graduated **680**（96.5%）｜ 未毕业 25 ｜ 可出题 15
+  —— 🆕 **新建 7 条**：#723 millet · #724 cringe · #725 swing · #726 dressing · #727 allowance · #728 a big spread（都是她标学下／背下）· #729 grab a quick bite（⚠️ 建号）
+  —— ② 回看 bank:244 ｜ ③ 重答 bank:365（首答 08-06／重答 08-27）：真错 2 → 0，fill you up 自己用上；日常那一端变散（grab some everyday food and eat fast）
+  —— 🔧 08-27 原篇 bank:365 小节标题升到 ###（7 行，正文不动）⇒ attempts 能解析
+  —— `check --all` ERROR 0 ｜ `deliver`（全节 ＋ 复检节）ERROR 0 ｜ migrate 3⇄2
+  —— **下一场 ＝ 周期 20 · L2**：pick --type learn；② lookback --pending（bank:365）；④ redo 第 1 行
+
+🆕🆕 **2026-11-28 · 口语 R（周期 19 付息日）· 已收尾（11-30 补收尾）**
   —— a 在池 2 组 **13 题 / 13 条 ✅12 ❌1**（#718），🎓 **毕业 9**（#704 #707–#714）｜ a2 复检 6 组（3 ＋ 下溢 3）**60 题 / 70 条 ✅69 ❌1**；**回潮 1**（#347 考点外 With X … it）
   —— 全档 **698** ＝ problems 19 ＋ graduated **679**（97.3%）｜ 未毕业 19 ｜ 可出题 9
   —— 🆕 **新建 4 条**：#719 breaststroke · #720 in one go（⚠️ 建号）· #721 on the outside／on the inside · #722 chime in

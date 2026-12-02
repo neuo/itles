@@ -7921,3 +7921,19 @@ c 段两件已排好：**#261 按 §3.2c③ 单拆顽固成员 action** · 09-05
 **校验**：`check --all` ERROR 0（存量提示 16）｜ `deliver`（全节 ＋ 复检节）ERROR 0 ｜ `migrate` 9⇄1
 
 **下一场 ＝ 周期 20 · L1**：pick --type learn；② lookback --pending（bank:244）；④ redo 第 1 行
+
+## 2026-11-30（周一）· 口语 L1（周期 20 第 1 个学习日）
+
+**数字**（全部 `lab.py stats`／`count`）：全档 705 ＝ problems.md 25 ＋ graduated.md 680 ｜ 🎓 680 ｜ 未毕业 25 ｜ 可出题 15 ｜ ⚡ 累计 263 条、掉过 18 ｜ 重答队列 68 道 / 未重答过 27 道
+
+- 在池 1 组 9 题 / 9 条：**✅9** ⇒ **毕业 3**（#715 #716 #717）
+- 复检 3 组（1 ＋ 下溢 2）30 题 / 31 条：**✅30 ❌1**（🎓#215 考点外 -ing 主语悬空 ⇒ 回潮）
+- 新建 7：#723 millet · #724 cringe · #725 swing · #726 dressing · #727 allowance · #728 a big spread（她标学下／背下）· #729 grab a quick bite（重答 ⚠️）
+- ② 回看 bank:244
+- ③ 重答 bank:365：0 真错（08-27 是 2 处）；less about X, and more about Y 框架对；fill you up 自己用上；where 她标要学 ⇒ 🎓#97 回潮；日常那一端 grab some everyday food and eat fast ⇒ #729
+
+**教练犯规**：审核表自译落点自己写成悬空 -ing；建 #725 时插错位置导致 #724 首犯行错挂（check 拦下、已搬回）；#725 首犯行被 append 插到档尾「迁移说明」之后（已搬回）
+
+**校验**：`check --all` ERROR 0（存量提示 16）｜ `deliver`（全节 ＋ 复检节）ERROR 0 ｜ `migrate` 3⇄2
+
+**下一场 ＝ 周期 20 · L2**：pick --type learn；② lookback --pending（bank:365）；④ redo 第 1 行（bank:1086）
