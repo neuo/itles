@@ -7937,3 +7937,19 @@ c 段两件已排好：**#261 按 §3.2c③ 单拆顽固成员 action** · 09-05
 **校验**：`check --all` ERROR 0（存量提示 16）｜ `deliver`（全节 ＋ 复检节）ERROR 0 ｜ `migrate` 3⇄2
 
 **下一场 ＝ 周期 20 · L2**：pick --type learn；② lookback --pending（bank:365）；④ redo 第 1 行（bank:1086）
+
+## 2026-12-03（周四）· 口语 L2（周期 20 第 2 个学习日）
+
+**数字**（全部 `lab.py stats`／`count`）：全档 706 ＝ problems.md 21 ＋ graduated.md 685 ｜ 🎓 685 ｜ 未毕业 21 ｜ 可出题 11 ｜ ⚡ 累计 263 条、掉过 18 ｜ 重答队列 68 道 / 未重答过 27 道
+
+- 在池 2 组 14 题 / 14 条：**✅14** ⇒ **毕业 5**（#347 #718 #719 #721 #722）
+- 复检 2 组（1 ＋ 下溢 1）20 题 / 22 条：**✅22**，回潮 0
+- 新建 1：#730 your recommendations（重答 ⚠️）
+- ② 回看 bank:365
+- ③ 重答 bank:1086：0 真错（08-06 首答 3 处）；the product page 自己用上；退步 = 亮点句 making wants feel like needs 没出来、两个画面同一根轴
+
+**教练犯规**：复检第 3 组判定节标题写歪被 deliver 当成第二个复检组（已改名归零）；#730 种子初稿"抖音推荐"落点不唯一（落档前改 YouTube）
+
+**校验**：`check --all` ERROR 0（存量提示 16）｜ `deliver`（全节 ＋ 复检节）ERROR 0 ｜ `migrate` 5⇄0
+
+**下一场 ＝ 周期 20 · L3**：pick --type learn；② lookback --pending（bank:1086）；④ redo 第 1 行
