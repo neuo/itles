@@ -419,3 +419,32 @@ ecoNOMically：剥掉 -ly 剩 economical，-ical 是 S1 的后缀 → 重读 NOM
 - choir `ˈkwaɪər`：ch 读 `kw`，只能记。
 - ache `eɪk` 读 `k`，可它不是学术词，只能记。
 - 看着像法语词、却读 `tʃ` 的也有：avalanche `ˈævəlæntʃ`。
+
+### P3 · ph 和 gh
+
+**规则**：ph 读 `f`。gh 在词首读 `ɡ`；在词中、词尾要么不发音，要么读 `f`。
+
+| 拼写 | 读法 | 例词 |
+|---|---|---|
+| ph | `f` | phone `fəʊn` · phrase `freɪz` · graph `ɡræf` · alphabet `ˈælfəbet` · dolphin `ˈdɑːlfɪn` · elephant `ˈelɪfənt` |
+| 词首 gh | `ɡ`（h 不发音） | ghost `ɡəʊst` · ghetto `ˈɡetəʊ` |
+| igh | gh 不发音，i 读 `aɪ` | high `haɪ` · night `naɪt` · light `laɪt` |
+| eigh | gh 不发音，ei 读 `eɪ` | eight `eɪt` · weigh `weɪ` |
+| 词尾 -ough、-augh | 读 `f`，或者不发音，要记 | 读 `f`：enough `ɪˈnʌf` · tough `tʌf` · cough `kɔːf` · laugh `læf`<br>不发音：though `ðəʊ` · through `θruː` · daughter `ˈdɔːtər` · caught `kɔːt` |
+
+**怎么用**：
+1. 看到 ph ⇒ 读 `f`。
+2. 词首的 gh ⇒ 读 `ɡ`。它后面就算是 e、i，也读硬音 `ɡ`：P1 的软音只管单独的 g，gh 里的 h 把 g 和 e 隔开了。
+3. igh、eigh ⇒ gh 不发音，前面的元音读 `aɪ`、`eɪ`。
+4. ough、augh ⇒ 读法有好几种，要一个个记。
+
+**反过来拼（听音写词）**：
+- 听到 `f` ⇒ 默认写 f。写 ph 的多是希腊来的学术词（photo、physics、philosophy），这些要单个记。
+- 听到词尾 `aɪt`、`aɪ` ⇒ 写 -ight、-igh 很常见（night、high），写 -ite、-y 的也有（kite、my）。
+
+**为什么**：ph 和上一条 ch 一样，是希腊语里一个 `f` 音的字母在拉丁语里写成了 ph，英语照搬了拼写。gh 原来是古英语里的一个喉音（像德语的 ach），后来这个音在英语里消失了：有的词干脆不读，有的变成了 `f`。拼写没跟着改，所以字母留下了。
+
+**常见例外**：
+- p 和 h 分属两部分的词，ph 不读 `f`：shepherd `ˈʃepərd`（sheep + herd）· uphill `ˌʌpˈhɪl`（up + hill）。
+- nephew 有两种读法：`ˈnefjuː`，也可以读 `ˈnevjuː`。
+- sapphire `ˈsæfaɪər`：pph 读一个 `f`。
