@@ -1,0 +1,68 @@
+{
+  "n": 10,
+  "answers": {
+    "r1": {
+      "choice": 3,
+      "unsure": false,
+      "via": "web",
+      "at": "2026-12-06T14:39:28.089Z"
+    },
+    "r2": {
+      "choice": 1,
+      "unsure": false,
+      "via": "web",
+      "at": "2026-12-06T14:39:28.089Z"
+    },
+    "r3": {
+      "choice": 2,
+      "unsure": false,
+      "via": "web",
+      "at": "2026-12-06T14:39:28.089Z"
+    },
+    "r4": {
+      "choice": 3,
+      "unsure": false,
+      "via": "web",
+      "at": "2026-12-06T14:39:28.089Z"
+    },
+    "r5": {
+      "choice": 3,
+      "unsure": false,
+      "via": "web",
+      "at": "2026-12-06T14:39:28.089Z"
+    },
+    "r6": {
+      "choice": 2,
+      "unsure": false,
+      "via": "web",
+      "at": "2026-12-06T14:39:28.089Z"
+    },
+    "r7": {
+      "choice": 3,
+      "unsure": false,
+      "via": "web",
+      "at": "2026-12-06T14:39:28.089Z"
+    },
+    "r8": {
+      "choice": 2,
+      "unsure": false,
+      "via": "web",
+      "at": "2026-12-06T14:39:28.089Z"
+    },
+    "r9": {
+      "choice": 2,
+      "unsure": false,
+      "via": "web",
+      "at": "2026-12-06T14:39:28.089Z"
+    },
+    "r10": {
+      "choice": 1,
+      "unsure": false,
+      "via": "web",
+      "at": "2026-12-06T14:39:28.089Z"
+    }
+  },
+  "submitted": {
+    "recheck": "2026-12-06T14:39:28.089Z"
+  }
+}
