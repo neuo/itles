@@ -26,7 +26,7 @@
 |---|---|---|---|
 | P1 | c、g 在 e、i、y 前读软音（s、dʒ），其余读硬音（k、ɡ） | city · gem · cat · go | 第 8 次 |
 | P2 | ch 默认读 tʃ，希腊来源读 k，法语来源读 ʃ | chair · school · chef | 第 9 次 |
-| P3 | ph 读 f；gh 在词首读 ɡ，在词尾读 f 或不发音 | phone · ghost · laugh · night | 未讲 |
+| P3 | ph 读 f；gh 在词首读 ɡ，其余默认不发音，只有 ough、augh 里可能读 f | phone · ghost · laugh · night | 第 10 次 |
 | P4 | 闭音节（元音后面有辅音收尾）读短音，y 和 i 一样读 ɪ（重点） | hot · cup · gym | 未讲 |
 | P5 | 元音 + 辅音 + 不发音的 e 读长音，y 和 i 一样读 aɪ（重点） | time · type · huge | 未讲 |
 | P6 | 开音节（元音在音节末尾）默认读长音（重点） | tiger · paper · music | 未讲 |
@@ -429,9 +429,9 @@ ecoNOMically：剥掉 -ly 剩 economical，-ical 是 S1 的后缀 → 重读 NOM
 - ache `eɪk` 读 `k`，可它不是学术词，只能记。
 - 看着像法语词、却读 `tʃ` 的也有：avalanche `ˈævəlæntʃ`。
 
-### P3 · ph 和 gh
+### P3 · ph 和 gh（第 10 次讲）
 
-**规则**：ph 读 `f`。gh 在词首读 `ɡ`；在词中、词尾要么不发音，要么读 `f`。
+**规则**：ph 读 `f`。gh 在词首读 `ɡ`；不在词首的 gh 默认**不发音**，只有在 ough、augh 里才可能读 `f`。
 
 | 拼写 | 读法 | 例词 |
 |---|---|---|
@@ -444,8 +444,11 @@ ecoNOMically：剥掉 -ly 剩 economical，-ical 是 S1 的后缀 → 重读 NOM
 **怎么用**：
 1. 看到 ph ⇒ 读 `f`。
 2. 词首的 gh ⇒ 读 `ɡ`。它后面就算是 e、i，也读硬音 `ɡ`：P1 的软音只管单独的 g，gh 里的 h 把 g 和 e 隔开了。
-3. igh、eigh ⇒ gh 不发音，前面的元音读 `aɪ`、`eɪ`。
-4. ough、augh ⇒ 读法有好几种，要一个个记。
+3. 不在词首的 gh，先看它前面是不是 ou 或 au：
+   - 不是（igh、eigh 等）⇒ gh 不发音，不用犹豫。igh 读 `aɪ`，eigh 读 `eɪ`。
+   - 是（ough、augh）⇒ 读 `f` 还是不发音，要一个个记。
+
+**判别办法**（第 10 次，她问假词怎么判）：gh 读 `f` 只出现在 ough、augh 里。假词里的 gh 前面不是 ou、au，就一定不发音。
 
 **反过来拼（听音写词）**：
 - 听到 `f` ⇒ 默认写 f。写 ph 的多是希腊来的学术词（photo、physics、philosophy），这些要单个记。

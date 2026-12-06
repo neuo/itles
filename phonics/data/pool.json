@@ -1,5 +1,5 @@
 {
-  "session": 9,
+  "session": 10,
   "ladder": [
     1,
     2,
@@ -9,11 +9,11 @@
   "rules": [
     {
       "id": "S1",
-      "box": 1,
+      "box": 2,
       "added": 1,
-      "lastReview": 8,
-      "nextDue": 9,
-      "rechecks": 5,
+      "lastReview": 10,
+      "nextDue": 12,
+      "rechecks": 6,
       "log": [
         {
           "n": 2,
@@ -54,6 +54,11 @@
           "words": [
             "trovality"
           ]
+        },
+        {
+          "n": 10,
+          "kind": "recheck",
+          "result": "ok"
         }
       ]
     },
@@ -125,11 +130,11 @@
     },
     {
       "id": "S4",
-      "box": 1,
+      "box": 2,
       "added": 4,
-      "lastReview": 7,
-      "nextDue": 10,
-      "rechecks": 2,
+      "lastReview": 10,
+      "nextDue": 12,
+      "rechecks": 3,
       "log": [
         {
           "n": 5,
@@ -148,6 +153,11 @@
           "words": [
             "candamousness"
           ]
+        },
+        {
+          "n": 10,
+          "kind": "recheck",
+          "result": "ok"
         }
       ]
     },
@@ -193,14 +203,19 @@
     },
     {
       "id": "S7",
-      "box": 2,
+      "box": 4,
       "added": 7,
-      "lastReview": 8,
-      "nextDue": 10,
-      "rechecks": 1,
+      "lastReview": 10,
+      "nextDue": 14,
+      "rechecks": 2,
       "log": [
         {
           "n": 8,
+          "kind": "recheck",
+          "result": "ok"
+        },
+        {
+          "n": 10,
           "kind": "recheck",
           "result": "ok"
         }
@@ -225,8 +240,27 @@
       "id": "P2",
       "box": 1,
       "added": 9,
+      "lastReview": 10,
+      "nextDue": 11,
+      "rechecks": 1,
+      "log": [
+        {
+          "n": 10,
+          "kind": "recheck",
+          "result": "wrong",
+          "words": [
+            "orchid",
+            "chrandel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P3",
+      "box": 1,
+      "added": 10,
       "lastReview": null,
-      "nextDue": 10,
+      "nextDue": 11,
       "rechecks": 0,
       "log": []
     }
