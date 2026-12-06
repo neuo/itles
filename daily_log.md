@@ -7953,3 +7953,19 @@ c 段两件已排好：**#261 按 §3.2c③ 单拆顽固成员 action** · 09-05
 **校验**：`check --all` ERROR 0（存量提示 16）｜ `deliver`（全节 ＋ 复检节）ERROR 0 ｜ `migrate` 5⇄0
 
 **下一场 ＝ 周期 20 · L3**：pick --type learn；② lookback --pending（bank:1086）；④ redo 第 1 行
+
+## 2026-12-06（周日）· 口语 L3（周期 20 第 3 个学习日）
+
+**数字**（全部 `lab.py stats`／`count`）：全档 706 ＝ problems.md 11 ＋ graduated.md 695 ｜ 🎓 695 ｜ 未毕业 11 ｜ 可出题 1 ｜ ⚡ 累计 263 条、掉过 18 ｜ 重答队列 68 道 / 未重答过 26 道
+
+- 在池 2 组 11 题 / 11 条：**✅11** ⇒ **毕业 10**（#97 #215 #720 #723 #724 #725 #726 #727 #728 #729）
+- 复检 2 组（1 ＋ 下溢 1）20 题 / 24 条：**✅24**，回潮 0
+- 新建 0
+- ② 回看 bank:1086
+- ③ 重答 bank:1331：0 真错（08-29 首答 3 处）；emptying into／supplying water to 自发命中 🎓#308 🎓#18；退步 = Things are different now 没出来、水为什么变清的因果链丢了
+
+**教练犯规**：#520 打包题面初稿括号负向排除（--verify 拦下已改）；08-29 原篇「她的原话」加粗写法 attempts 解析不出（升 ### 一行）
+
+**校验**：`check --all` ERROR 0（存量提示 16）｜ `deliver`（全节 ＋ 复检节）ERROR 0 ｜ `migrate` 10⇄0
+
+**下一场 ＝ 周期 20 · R（付息日）**：pick --type review；⓪ lookback --cycle；d redo 从第 1 行往下
