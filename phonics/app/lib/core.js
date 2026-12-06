@@ -91,6 +91,70 @@ function createStore(root) {
 const optsOf = (it) => (it.type === 'stress' ? it.syllables : it.options) || [];
 const partItems = (s, part) => s.items.filter((it) => it.part === part);
 
+// ---------- 按规则独立算重音题的答案 ----------
+// 假词没有词典可查，答案键只能靠出题人按规则推一遍；这里照 rules.md 正文的操作步骤再算一遍，
+// 和 answer 对不上就是题出错了（或者这个词不该挂这条规则）。只算重音题；算不了的返回 null。
+const S1_SUFFIXES = ['ical', 'ics', 'ic', 'tion', 'sion', 'ity', 'ial', 'ian', 'ious', 'ient'];
+const S2_SUFFIXES = ['graphy', 'logy', 'nomy', 'cracy'];
+const S3_SUFFIXES = ['ee', 'eer', 'ese', 'ique', 'oon', 'ette', 'aire'];
+const VOWEL = /[aeiouy]/;
+
+// 词里第 pos 个字母落在第几块（从 1 数）
+function chipAt(chips, pos) {
+  let end = 0;
+  for (let i = 0; i < chips.length; i++) { end += chips[i].length; if (pos < end) return i + 1; }
+  return null;
+}
+
+function predictStress(it) {
+  if (it.type !== 'stress') return null;
+  const chips = (it.syllables || []).map((c) => c.toLowerCase());
+  const word = chips.join('');
+  const n = chips.length;
+  const ends = (list) => list.slice().sort((a, b) => b.length - a.length).find((s) => word.endsWith(s));
+  switch (it.rule) {
+    case 'S1': { // 切掉后缀，剩下部分的最后一个元音所在的块
+      const suf = ends(S1_SUFFIXES);
+      if (!suf) return null;
+      const rest = word.slice(0, word.length - suf.length);
+      for (let i = rest.length - 1; i >= 0; i--) if (VOWEL.test(rest[i])) return { answer: chipAt(chips, i), how: `切掉 -${suf}，剩下部分最后一个元音在` };
+      return null;
+    }
+    case 'S2': { // 倒数第三块
+      if (!ends(S2_SUFFIXES) && !(word.endsWith('ate') && n >= 3)) return null;
+      return { answer: n - 2, how: '倒数第三块是' };
+    }
+    case 'S3': { // 后缀自己那块 = 最后一块
+      const suf = ends(S3_SUFFIXES);
+      if (!suf || !chips[n - 1].endsWith(suf)) return null;
+      return { answer: n, how: `-${suf} 自己重读，在` };
+    }
+    case 'S4': { // 题面「aBANdon + -ment」里大写的那块
+      const base = String(it.prompt || '').split('+')[0].trim();
+      const m = base.match(/[A-Z]/);
+      if (!m || base === base.toUpperCase()) return null;
+      return { answer: chipAt(chips, m.index), how: '原词大写的部分在' };
+    }
+    case 'S5': { // 两音节：名词、形容词第 1 块，动词第 2 块
+      if (n !== 2) return null;
+      const p = String(it.prompt || '');
+      if (/（动词[，）]/.test(p)) {
+        // S5 正文写明的例外：词尾 -en、-er、-ow、-ish、-y 的动词重读第 1
+        const ex = ['en', 'er', 'ow', 'ish', 'y'].find((e) => word.endsWith(e));
+        return ex ? { answer: 1, how: `两音节动词，但词尾是 -${ex}（S5 的例外），重读` } : { answer: 2, how: '两音节动词，重读' };
+      }
+      if (/（(名词|形容词)[，）]/.test(p)) return { answer: 1, how: '两音节名词、形容词，重读' };
+      return null;
+    }
+    case 'S6': { // 倒数第二块以辅音结尾 → 它；以元音结尾 → 它前面那块
+      if (n < 3) return null;
+      const pen = chips[n - 2];
+      return VOWEL.test(pen[pen.length - 1]) ? { answer: n - 2, how: `倒数第二块 ${pen} 以元音结尾，往前一块` } : { answer: n - 1, how: `倒数第二块 ${pen} 以辅音结尾，就是` };
+    }
+    default: return null;
+  }
+}
+
 // 程序给的是临时判定；教练在 review.items 里写了 verdict 就以教练的为准。
 function verdictOf(item, ans, review) {
   const r = review?.items?.[item.id];
@@ -265,6 +329,8 @@ function checkItemBody(it, I, E, titles) {
       if (it.ipa && opts[it.answer - 1] !== it.ipa) E(I, '读音题正确的那个选项要和 ipa 一字不差');
     }
   }
+  const pred = predictStress(it);
+  if (pred && pred.answer !== it.answer) E(I, `按 ${it.rule} 算：${pred.how}第 ${pred.answer} 块「${opts[pred.answer - 1]}」，answer 写的是第 ${it.answer} 块「${opts[it.answer - 1]}」`);
   if (it.type === 'spell' && !it.prompt && !it.promptAudio) E(I, '拼写题要有 prompt（显示的音标）或 promptAudio');
   if (!Number.isInteger(it.answer) || it.answer < 1 || it.answer > opts.length) E(I, 'answer 不在选项范围内');
   if (typeof it.pseudo !== 'boolean') E(I, 'pseudo 要写 true / false');
@@ -482,5 +548,5 @@ function checkAll(store) {
 module.exports = {
   PARTS, PART_LABEL, LADDER, RECHECK_CAP, pad, createStore,
   optsOf, partItems, verdictOf, gateOf, statusOf, countsOf, ruleResults,
-  replayPool, poolDelta, duePick, recheckCount, nextNewRule, drillState, checkAll,
+  replayPool, poolDelta, duePick, recheckCount, nextNewRule, drillState, checkAll, predictStress,
 };

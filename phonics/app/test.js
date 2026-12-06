@@ -388,5 +388,40 @@ test('校验：加练题的 id 用 b 开头', () => {
   hasError(withBank(mkRoot(base()), [bankItem('x1', 'S1', 2)]), /加练题的 id 用 b 开头加数字/);
 });
 
+// ---------- 按规则独立算重音题的答案 ----------
+const P = (rule, syllables, extra = {}) => core.predictStress({ type: 'stress', rule, syllables, ...extra })?.answer;
+test('按规则算：S1 认元音不认块（talimerity 重读 me，不是 ri）', () => assert.equal(P('S1', ['ta', 'li', 'me', 'ri', 'ty']), 3));
+test('按规则算：S1 -tion、-ian、-ical', () => {
+  assert.equal(P('S1', ['com', 'pe', 'ti', 'tion']), 3);
+  assert.equal(P('S1', ['e', 'lec', 'tri', 'cian']), 3);
+  assert.equal(P('S1', ['po', 'li', 'ti', 'cal']), 2);
+});
+test('按规则算：S2 倒数第三块', () => { assert.equal(P('S2', ['pa', 'ri', 'ma', 'to', 'lo', 'gy']), 4); assert.equal(P('S2', ['do', 'mi', 'nate']), 1); });
+test('按规则算：S3 最后一块', () => assert.equal(P('S3', ['bren', 'da', 'lese']), 3));
+test('按规则算：S4 看题面大写的那块；题面没有大写就不算', () => {
+  assert.equal(P('S4', ['be', 'lor', 'mish', 'ness'], { prompt: 'beLORmish + -ness' }), 2);
+  assert.equal(P('S4', ['en', 'joy', 'a', 'ble'], { prompt: '' }), undefined);
+});
+test('按规则算：S5 看词性，-ow 等结尾的动词按例外', () => {
+  assert.equal(P('S5', ['con', 'test'], { prompt: 'contest（动词）' }), 2);
+  assert.equal(P('S5', ['re', 'fund'], { prompt: 'refund（名词）' }), 1);
+  assert.equal(P('S5', ['bor', 'row'], { prompt: 'borrow（动词）' }), 1);
+  assert.equal(P('S5', ['pro', 'duce'], { prompt: 'produce（名词，农产品）' }), 1);
+});
+test('按规则算：S6 倒数第二块看结尾，y 也算元音', () => {
+  assert.equal(P('S6', ['al', 'ge', 'bra']), 1);
+  assert.equal(P('S6', ['ve', 'ran', 'da']), 2);
+  assert.equal(P('S6', ['a', 'no', 'ny', 'mous']), 2);
+});
+test('校验：重音题的 answer 和按规则算的不一样要报错', () => {
+  const store = mkRoot(base());
+  const f = path.join(store.root, 'data', 'sessions', '001.json');
+  const s = JSON.parse(fs.readFileSync(f, 'utf8'));
+  s.items.push({ id: 'p99', part: 'practice', type: 'stress', word: 'talimerity', pseudo: true, prompt: 'TAlimer + -ity',
+    syllables: ['ta', 'li', 'me', 'ri', 'ty'], answer: 4, ipa: 'ˌtæ.lɪ.mə.ˈrɪ.ti', rule: 'S1', explain: 'x' });
+  fs.writeFileSync(f, JSON.stringify(s));
+  hasError(store, /按 S1 算：切掉 -ity/);
+});
+
 console.log(`\n${failed.length ? '✗' : '✓'} ${passed} 过 · ${failed.length} 挂`);
 process.exit(failed.length ? 1 : 0);
