@@ -486,6 +486,20 @@ ecoNOMically：剥掉 -ly 剩 economical，-ical 是 S1 的后缀 → 重读 NOM
 
 **注意美音的 o**：Oxford 美音把短 o 写成 `ɑː`，带长音符号，但它就是这条规则里的「短 o」，和 hot 一样。另外，o 在 g、ng、f、s 前面美音常读 `ɔː`：dog `dɔːɡ` · long `lɔːŋ` · off `ɔːf` · soft `sɔːft` · cost `kɔːst`。
 
+**`ɑː` 和 `ʌ` 怎么分**（第 11 次，她问）：
+
+| | `ɑː`（hot 的 o） | `ʌ`（cup 的 u） |
+|---|---|---|
+| 嘴 | 张大，下巴往下掉，像看医生时说「啊」 | 半张，放松，不用力 |
+| 舌头 | 压低、往后缩 | 平放在中间 |
+| 长短 | 拖得稍长 | 短促，一下就收 |
+| 像什么 | 中文「啊」张大嘴 | 重读的 `ə`：把 about 开头那个轻音读重一点、短一点 |
+| 常见拼写 | 闭音节里的 o（美音）；father、want 里的 a | 闭音节里的 u；还有一批写 o 的常用词：son · love · come · mother · money · month |
+
+成对听（网页「发音」页能放）：hot `hɑːt` / hut `hʌt` · cop `kɑːp` / cup `kʌp` · lock `lɑːk` / luck `lʌk` · not `nɑːt` / nut `nʌt` · shot `ʃɑːt` / shut `ʃʌt`。
+
+反过来拼时要小心：听到 `ʌ` 默认写 u，但 son、love、come、mother、money、month 这批常用词写 o，只能记。
+
 **常见例外**：
 - i、o 在 -ind、-ild、-old、-ost 前读长音：kind `kaɪnd` · child `tʃaɪld` · old `əʊld` · most `məʊst` · both `bəʊθ`。
 - u 读 `ʊ` 不读 `ʌ`：put `pʊt` · push `pʊʃ` · full `fʊl` · pull `pʊl` · bull `bʊl`。
