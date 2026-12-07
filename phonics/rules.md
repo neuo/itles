@@ -460,3 +460,33 @@ ecoNOMically：剥掉 -ly 剩 economical，-ical 是 S1 的后缀 → 重读 NOM
 - p 和 h 分属两部分的词，ph 不读 `f`：shepherd `ˈʃepərd`（sheep + herd）· uphill `ˌʌpˈhɪl`（up + hill）。
 - nephew 有两种读法：`ˈnefjuː`，也可以读 `ˈnevjuː`。
 - sapphire `ˈsæfaɪər`：pph 读一个 `f`。
+
+### P4 · 闭音节读短音
+
+**规则**：一个音节里，元音后面有辅音收尾（「闭音节」），这个元音默认读**短音**。y 在闭音节里当元音用，和 i 一样读 `ɪ`。
+
+| 元音字母 | 闭音节里读 | 单音节 | 多音节里的闭音节 |
+|---|---|---|---|
+| a | `æ` | cat `kæt` | rab-bit `ˈræbɪt` · nap-kin `ˈnæpkɪn` · bas-ket `ˈbæskɪt` |
+| e | `e` | bed `bed` | |
+| i | `ɪ` | sit `sɪt` | pic-nic `ˈpɪknɪk` |
+| o | `ɑː`（美音的「短 o」） | hot `hɑːt` | prob-lem `ˈprɑːbləm` · poc-ket `ˈpɑːkɪt` |
+| u | `ʌ` | cup `kʌp` | |
+| y | `ɪ`（和 i 一样） | gym `dʒɪm` · myth `mɪθ` | sys-tem `ˈsɪstəm` |
+
+**怎么用**：
+1. 把词切成音节（和重音题的切法一样），找要读的那个元音所在的音节。
+2. 这个音节以辅音结尾 ⇒ 读上表的短音。
+3. 元音在音节末尾、或者后面跟着不发音的 e，不归这条（P5、P6 讲）。
+4. 元音后面是 r（ar、or、er……），也不归这条（P13 讲）。
+
+**和重音的关系**：这条管的是**重读音节**里元音读什么。不重读的音节照 S7 弱读成 `ə` 或 `ɪ`（system 的 tem 读 `təm`）。
+
+**为什么**：英语的长元音拼写要靠「元音后面没有辅音挡着」来表示（P5、P6）。元音后面被辅音关住了，就读短音。
+
+**注意美音的 o**：Oxford 美音把短 o 写成 `ɑː`，带长音符号，但它就是这条规则里的「短 o」，和 hot 一样。另外，o 在 g、ng、f、s 前面美音常读 `ɔː`：dog `dɔːɡ` · long `lɔːŋ` · off `ɔːf` · soft `sɔːft` · cost `kɔːst`。
+
+**常见例外**：
+- i、o 在 -ind、-ild、-old、-ost 前读长音：kind `kaɪnd` · child `tʃaɪld` · old `əʊld` · most `məʊst` · both `bəʊθ`。
+- u 读 `ʊ` 不读 `ʌ`：put `pʊt` · push `pʊʃ` · full `fʊl` · pull `pʊl` · bull `bʊl`。
+- a 在 ll 前读 `ɔː`：ball `bɔːl`；在 w 后面读 `ɑː`：want `wɑːnt`。
