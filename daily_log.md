@@ -7969,3 +7969,20 @@ c 段两件已排好：**#261 按 §3.2c③ 单拆顽固成员 action** · 09-05
 **校验**：`check --all` ERROR 0（存量提示 16）｜ `deliver`（全节 ＋ 复检节）ERROR 0 ｜ `migrate` 10⇄0
 
 **下一场 ＝ 周期 20 · R（付息日）**：pick --type review；⓪ lookback --cycle；d redo 从第 1 行往下
+
+## 2026-12-07（周一）· 口语 R（周期 20 付息日）
+
+**数字**（全部 `lab.py stats`／`count`）：全档 706 ＝ problems.md 11 ＋ graduated.md 695 ｜ 🎓 695 ｜ 未毕业 11 ｜ 可出题 1 ｜ ⚡ 累计 263 条、掉过 19 ｜ 重答队列 68 道 / 未重答过 25 道
+
+- a 在池 1 组 1 题 / 1 条：**✅1** ⇒ **毕业 1**（#730）
+- ⓪ 回看 bank:365 · bank:1086 · bank:1331
+- a2 复检 7 组（3 ＋ 下溢 4）70 题 / 76 条：**✅76**；考点外 ❌1 ⇒ **回潮 1**（🎓#2：`by our class monitor all by themselves, who collected …`）
+- c 段：无合并、无拆号；题型未标 0 ／ 正文待升级 0
+- d 重答 bank:843：0 真错（08-30 首答 1 处）；make … way easier 自己用上；退步 = 同一短语连说两遍
+- 新建 0
+
+**教练犯规**：#312 题面带"在二手网站上"违反种子 ★ 行；两处记录用 python 写入（违反禁脚本）
+
+**校验**：`check --all` ERROR 0（存量提示 16）｜ `deliver`（全节 ＋ 复检节）ERROR 0 ｜ `migrate` 1⇄1 ＋ 0⇄0
+
+**下一场 ＝ 周期 21 · L1**：pick --type learn；② lookback --pending（bank:843）；④ redo 第 1 行

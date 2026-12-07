@@ -16,6 +16,49 @@
 
 ---
 
+### 2 · 修饰语必须紧贴它修饰的那个东西（从句贴先行词／补语贴名词／状语贴动词）
+类型 结构 ｜ 旧号 B2b＋B194
+状态 连对0 连错1 上次2026-12-07 未毕业 ｜ **回潮 2026-12-07**（08-21 毕业 → 12-07 付息日 复检第 4 组 #537 题里写成 `… by our class monitor all by themselves, who collected all the photos.`，who 从句没贴先行词，撤销毕业、连对清零）｜ 题型 整句
+
+**问题是什么**
+**修饰语必须紧贴它修饰的那个东西**，三种形态是同一件事：
+· 从句贴先行词：young people **who don't learn English** struggle to find a job
+· 名词补语贴名词 ／ 地点状语挪句首：**In Japan,** there is a bias **against female managers**
+· 时间副词贴动词：`I found he had gone later` 里 later 停在句尾就挂到了最近的动词 gone 上
+判据一句话：这个修饰语紧挨着的，是不是它真正要修饰的那个词？不是就挪过去。
+★ 本条 ＝ 原 #111（名词的补语必须紧贴名词）2026-08-19 并入 —— 同一条规则，只是形态不同。
+
+**怎么发现的**
+旧 B 表迁移（B2b＋B194，2026-08-18），原始触发原话未存；最早记录 2026-08-12 ✅（原 #111）。
+2026-08-19 ❌ `I found he had gone later`——later 停在句尾，被读成"他后来走的"。
+2026-08-21 ✅ 复习（点名题面首测）`young people who don't learn english struggle to find a job.` ⇒ 连对 2，毕业。
+
+**我错在哪**
+她的：`I found he had gone later`　　正确：`Later I found…` ／ `I only found out later that…`
+找法：写完一个修饰语，回头看它紧挨着的那个词 —— 是它要修饰的那个吗？不是就挪。
+
+**题面**
+**点名**："不学英语的年轻人找工作难。"（"不学英语的"用一个 who 从句说） ／ "在日本，社会对女性管理者有偏见。"
+
+- 2026-08-12 ✅（原 #111）
+- 2026-08-15 ❌（原 #111）
+- 2026-08-16 ✅（原 #111）
+- 2026-08-19 ❌ `I found he had gone later`——later 停在句尾，挂到最近的动词 gone 上，
+  读成"他后来走的"；应 `Later I found…`／`I only found out later that…`
+- 2026-08-20 ✅ 复习 · `young people who don't learn english to find a job`（从句紧贴 young people）
+  ｜`In Japan, there is a bias against female managers.`（地点状语挪句首，没停在句尾）
+- 2026-08-21 ✅ 复习（点名题面首测）· `young people who don't learn english struggle to find a job.`
+  ——who 从句紧贴 young people，且这次谓语补全了（08-20 那次是 `…to find a job` 没谓语）→ **连对2，毕业**
+- 2026-09-05 ✅ 复检组 · 第 4 组 · `it's hard for young people who can't speak english to find jobs. / In Japan, there is bias against female managers.`
+  who 从句紧贴 young people；bias **against** female managers 介词短语紧贴 bias ⇒ 修饰语位置两句都对。
+- 2026-09-11 ⚡ 自评免测 · 付息日 a2 第 7 组（她原话："5-9 直接过"）
+- 2026-10-04 ✅ 复检 · 付息日 a2 复检第 3 组 [6] · `Older adults who can't use computers …` ／ `In the countryside, people still have some hesitation about new tech.` —— who 从句紧贴先行词；地点状语在句首、about 贴名词
+- 2026-11-23 ✅ 付息日 复检第 7 组 [1] · `For people who don't know how to drive, getting around in this small city is super inconvenient.` ／ `At our company, people have a lot of complaints about working overtime.`
+- 2026-12-07 ❌ 付息日 复检第 4 组 [10]（🎓#537 题里，考点外）· `Our class yearbook was put together by our class monitor all by themselves, who collected all the photos.` —— who 从句要修饰 our class monitor，中间隔着 all by themselves ⇒ 从句没贴先行词 ⇒ **回潮**（最小改 `Our class yearbook was put together by our class monitor, who collected all the photos all by themselves.`）
+- 2026-12-07 📝 付息日 复检第 5 组 [3]（🎓#81 题里，考点外）· `I got to know quite a few people who love mystery novels just like me at the book club.` —— at the book club 停在句尾、紧挨 just like me，轻微歧义 ⇒ ⚠️ 不判 ❌；更顺 `At the book club, I got to know …`
+- 备注 三种形态是同一件事：从句贴先行词 ／ 名词补语贴名词（地点/时间状语挪句首）／ 时间副词贴动词
+- 备注 合并 2026-08-19：#111（名词的补语必须紧贴名词）并入本条
+
 ### 7 · 比较级三条（短词 -er／长词 more／much·far·a lot 后必须比较级）
 类型 语法 ｜ 旧号 B19
 状态 连对0 连错1 上次2026-08-19 未毕业 ｜ **回潮（当天毕业当天回潮）** ｜ **形态类·不召回** ｜ ⚪ **只记录·不出题**（她 2026-08-27 定）｜ 题型 整句
@@ -365,6 +408,7 @@
 - 2026-10-30 ⚪ 学习日 在池第 2 组 [2]（#559 题里）· `long queues for photo` → `for photos` —— 可数名词单数光秃秃；同句 long queues 复数她自己做对 ⇒ 形态类只记录·不出题（检查触发：名词前停一下 —— 可数吗？单数就补 a／the，泛指就变复数）
 - 2026-11-02 ⚪ 学习日 在池第 1 组 [8]（#568 题里）· `pitch our tent using flashlight` → using a flashlight —— 可数名词单数光秃秃；同组 a new refrigerator／a street vendor／a business trip 她都带对 ⇒ 形态类只记录·不出题（检查触发：名词前停一下 —— 可数吗？单数就补 a／the，泛指就变复数）
 - 2026-11-08 ⚪ 付息日 复检第 4 组 [2]（🎓#340 题里）· `is basic skills` → is a basic skill —— 主语是一件事，表语该是单数 a basic skill；同组 a knee-length down coat／a pinecone／a large fruit platter 她都带对 ⇒ 形态类只记录·不出题（检查触发：名词前停一下 —— 可数吗？单数就补 a／the，泛指就变复数）
+- 2026-12-07 ⚪ 付息日 复检第 8 组 [10]（#326 题里）· `swim a thousand meter` → a thousand meters —— 数词后的可数名词要复数；同组 my two kids'／more and more economic problems 她都做对 ⇒ 形态类只记录·不出题（检查触发：名词前停一下 —— 可数吗？前面是数词就加 -s）
 
 
 ### 63 · 泛指 vs 特指：泛指不带 the（可数就用复数），特指才带 the
@@ -706,36 +750,6 @@ others ＝ **代词**（＝ other people／other ones），单独站着时用它
     ⇒ 同一个形态（裸代词要带 -s）她会 ⇒ 不是缺口，是产出时检查没跑 ⇒ 只记 ⚪、⛔ 不进召回队列。
 - 2026-09-15 📝 产出验机制取消 ⇒ 题型格回默认「整句」；形态类标记与状态行其余各格一律不动，仍⛔不进召回队列（行为零变化）
 - ⇒ 形态类：⛔ 永不出题（§3.4①），以后在任何地方掉了只追加一行 ⚪
-
-### 730 · **your recommendations**（推荐列表、给你推荐的那一栏；⛔ recommended list）
-类型 词汇 ｜ 新建 2026-12-03
-状态 连对1 连错0 上次2026-12-06 未毕业 ｜ 题型 整句
-
-**问题是什么**
-购物网站／视频网站上"给你推荐的那一栏"英语就叫 **your recommendations**：`I saw it in my recommendations.` · `It showed up in my recommendations.`
-同一格里的邻居（别串）：社交平台上一路刷下去的那一串叫 **your feed**（scroll through my feed）· 🎓#392 influencer（推荐东西的人）· 🎓#707 word of mouth（熟人推荐、口碑）。
-判据一句话：说"系统推荐给我的那些东西"⇒ in my recommendations；⛔ 不要在后面加 list。
-★ 题型判整句：中文"推荐"能落到 recommend／suggest／feed 一串，词组题又不许给英文提示 ⇒ 整句 ＋ 正向点名。
-
-**怎么发现的**
-2026-12-03 学习日 ③ 重答 bank:1086（P3 · Do people buy things they don't need?）S5 · 原话
-`Or you spot an outfit in your recommended list, think it looks great, buy it, and then barely wear it twice`
-recommended list 是"推荐列表"直译，可懂但英语不这么叫 ⇒ ⚠️ 更地道的说法是能学的表达 ⇒ §3.2b 建号，判 ❌（同 #729 先例）。
-判重三步：
-　① 目标形式 dedup "recommend" ⇒ 零命中；"feed" ⇒ 🎓#447 stray（feed 是"喂"）· 🎓#360 get to（历史字样）⇒ 否
-　② 中文 dedup "推荐" ⇒ 🎓#392 influencer · 🎓#707 word of mouth（都只是题面／正文里出现"推荐"二字，目标形式不同）⇒ 否
-　③ 保留新建（⛔ 建号当天不测）
-
-**我错在哪**
-她的：in your recommended list　　更好：in your recommendations
-找法：说完"推荐"，看后面是不是跟了个 list —— 有就删 list，直接说 recommendations。
-
-**题面**
-"我在 YouTube 给我推荐的视频里发现了一个教做菜的频道。"（"给我推荐的视频"用 **recommendations** 说）
-★ 目标形式（教练看，⛔ 不进发题稿）：I found a cooking channel in my YouTube recommendations.
-
-- 2026-12-03 ❌ 首犯 · 学习日 ③ 重答 bank:1086 S5 · ⚠️ 建号 · 原话 `Or you spot an outfit in your recommended list`
-- 2026-12-06 ✅ 学习日 在池第 1 组 [10] · `I found a cooking channel in my YouTube recommendations.` —— recommendations。连错 1 → 连对 1
 
 ## 迁移说明（2026-08-18）
 
