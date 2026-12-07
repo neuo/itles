@@ -27,7 +27,7 @@
 | P1 | c、g 在 e、i、y 前读软音（s、dʒ），其余读硬音（k、ɡ） | city · gem · cat · go | 第 8 次 |
 | P2 | ch 默认读 tʃ，希腊来源读 k，法语来源读 ʃ | chair · school · chef | 第 9 次 |
 | P3 | ph 读 f；gh 在词首读 ɡ，其余默认不发音，只有 ough、augh 里可能读 f | phone · ghost · laugh · night | 第 10 次 |
-| P4 | 闭音节（元音后面有辅音收尾）读短音，y 和 i 一样读 ɪ（重点） | hot · cup · gym | 未讲 |
+| P4 | 闭音节（元音后面有辅音收尾）读短音，y 和 i 一样读 ɪ（重点） | hot · cup · gym | 第 11 次 |
 | P5 | 元音 + 辅音 + 不发音的 e 读长音，y 和 i 一样读 aɪ（重点） | time · type · huge | 未讲 |
 | P6 | 开音节（元音在音节末尾）默认读长音（重点） | tiger · paper · music | 未讲 |
 | P7 | 成对的拼写定长短：双写辅音、-dge、-tch、-ck 前读短音；单写辅音、-ge、-ke 前读长音（重点） | dinner / diner · bridge / page | 未讲 |
@@ -461,7 +461,7 @@ ecoNOMically：剥掉 -ly 剩 economical，-ical 是 S1 的后缀 → 重读 NOM
 - nephew 有两种读法：`ˈnefjuː`，也可以读 `ˈnevjuː`。
 - sapphire `ˈsæfaɪər`：pph 读一个 `f`。
 
-### P4 · 闭音节读短音
+### P4 · 闭音节读短音（第 11 次讲）
 
 **规则**：一个音节里，元音后面有辅音收尾（「闭音节」），这个元音默认读**短音**。y 在闭音节里当元音用，和 i 一样读 `ɪ`。
 

@@ -1,5 +1,5 @@
 {
-  "session": 10,
+  "session": 11,
   "ladder": [
     1,
     2,
@@ -64,11 +64,11 @@
     },
     {
       "id": "S2",
-      "box": 2,
+      "box": 4,
       "added": 2,
-      "lastReview": 9,
-      "nextDue": 11,
-      "rechecks": 3,
+      "lastReview": 11,
+      "nextDue": 15,
+      "rechecks": 4,
       "log": [
         {
           "n": 3,
@@ -90,6 +90,11 @@
         },
         {
           "n": 9,
+          "kind": "recheck",
+          "result": "ok"
+        },
+        {
+          "n": 11,
           "kind": "recheck",
           "result": "ok"
         }
@@ -223,14 +228,19 @@
     },
     {
       "id": "P1",
-      "box": 2,
+      "box": 4,
       "added": 8,
-      "lastReview": 9,
-      "nextDue": 11,
-      "rechecks": 1,
+      "lastReview": 11,
+      "nextDue": 15,
+      "rechecks": 2,
       "log": [
         {
           "n": 9,
+          "kind": "recheck",
+          "result": "ok"
+        },
+        {
+          "n": 11,
           "kind": "recheck",
           "result": "ok"
         }
@@ -238,11 +248,11 @@
     },
     {
       "id": "P2",
-      "box": 1,
+      "box": 2,
       "added": 9,
-      "lastReview": 10,
-      "nextDue": 11,
-      "rechecks": 1,
+      "lastReview": 11,
+      "nextDue": 13,
+      "rechecks": 2,
       "log": [
         {
           "n": 10,
@@ -252,15 +262,35 @@
             "orchid",
             "chrandel"
           ]
+        },
+        {
+          "n": 11,
+          "kind": "recheck",
+          "result": "ok"
         }
       ]
     },
     {
       "id": "P3",
-      "box": 1,
+      "box": 2,
       "added": 10,
+      "lastReview": 11,
+      "nextDue": 13,
+      "rechecks": 1,
+      "log": [
+        {
+          "n": 11,
+          "kind": "recheck",
+          "result": "ok"
+        }
+      ]
+    },
+    {
+      "id": "P4",
+      "box": 1,
+      "added": 11,
       "lastReview": null,
-      "nextDue": 11,
+      "nextDue": 12,
       "rechecks": 0,
       "log": []
     }

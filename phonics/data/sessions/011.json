@@ -1,6 +1,6 @@
 {
   "n": 11,
-  "date": null,
+  "date": "2026-12-07",
   "stage": "P",
   "newRule": "P4",
   "note": "复检和练习都不提示每题用哪条规则。题面写成「原词 + 后缀」的，大写的是原词重读的音节；括号里写的是这个词在这里的词性。选读音的题，选项里 ˈ 标在哪个音节前面，哪个音节就重读，重音是给好的；选拼写的题，先点「听」。",
@@ -64,5 +64,17 @@
       "options": ["viːsk", "vesk", "veɪsk"], "answer": 2, "ipa": "vesk", "rule": "P4",
       "explain": "e 后面有 sk 收尾，是闭音节 → 读短音 e，和 bed 一样。" }
   ],
-  "review": null
+  "review": {
+    "done": true,
+    "items": {},
+    "summary": [
+      "复检 9/9，练习 10/10。",
+      "上次两道全错的 P2 这次三题全对：chr-、chl- 读 k，没有记号的默认读 tʃ。上次错的 eigh（veighton）也对了。新规则 P4 六题全对，包括 y 在闭音节里读 ɪ、美音短 o 写 o 读 ɑː。",
+      "S1 的 allergic（ALlergy + -ic）没有跟着原词重音走，S3 的 gormeleer 也挪到了后缀上，之前「留原词重音」的错这次没出现。"
+    ],
+    "qa": [
+      { "q": "ɑː 和 ʌ 的区别（美音）",
+        "a": "ɑː 嘴张大、下巴往下掉、舌头压低往后，稍长，像看医生时说「啊」；ʌ 嘴半张、放松，舌头平放在中间，短促，像把 about 开头的 ə 读重一点。成对听：hot / hut · cop / cup · lock / luck · not / nut · shot / shut。拼写上 ɑː 美音多半写 o（hot），也有写 a 的（father、want）；ʌ 默认写 u，但 son、love、come、mother、money、month 这批常用词写 o，只能记。已补进 P4 正文。" }
+    ]
+  }
 }
