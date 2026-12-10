@@ -7986,3 +7986,19 @@ c 段两件已排好：**#261 按 §3.2c③ 单拆顽固成员 action** · 09-05
 **校验**：`check --all` ERROR 0（存量提示 16）｜ `deliver`（全节 ＋ 复检节）ERROR 0 ｜ `migrate` 1⇄1 ＋ 0⇄0
 
 **下一场 ＝ 周期 21 · L1**：pick --type learn；② lookback --pending（bank:843）；④ redo 第 1 行
+
+## 2026-12-10（周四）· 口语 L1（周期 21 第 1 个学习日）
+
+**数字**（全部 `lab.py stats`／`count`）：全档 707 ＝ problems.md 13 ＋ graduated.md 694 ｜ 🎓 694 ｜ 未毕业 13 ｜ 可出题 3 ｜ ⚡ 累计 263 条、掉过 20 ｜ 重答队列 68 道 / 未重答过 25 道
+
+- 在池 1 组 1 题 / 1 条：**✅1**（#2 连对 1）
+- 复检 3 组（1 ＋ 下溢 2）30 题 / 30 条：**✅29 ❌1** ⇒ **回潮 1**（🎓#46：`All this old furniture is things my grandma left behind.`）
+- ② 回看 bank:843
+- ③ 重答 bank:254：0 真错（08-07 首答四处、08-31 两处）；get to know each other／way easier／glued to their screens 自己用上；退步 = 没收尾、weird 没说为什么
+- 新建 1：#731 clingy（她标「这个词学下」）
+
+**教练犯规**：#731 元信息行用了一次 sed 改单行
+
+**校验**：`check --all` ERROR 0（存量提示 16）｜ `deliver`（全节 ＋ 复检节）ERROR 0 ｜ `migrate` 0⇄1
+
+**下一场 ＝ 周期 21 · L2**：pick --type learn；② lookback --pending（bank:254）；④ redo 第 1 行

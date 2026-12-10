@@ -18,7 +18,7 @@
 
 ### 2 · 修饰语必须紧贴它修饰的那个东西（从句贴先行词／补语贴名词／状语贴动词）
 类型 结构 ｜ 旧号 B2b＋B194
-状态 连对0 连错1 上次2026-12-07 未毕业 ｜ **回潮 2026-12-07**（08-21 毕业 → 12-07 付息日 复检第 4 组 #537 题里写成 `… by our class monitor all by themselves, who collected all the photos.`，who 从句没贴先行词，撤销毕业、连对清零）｜ 题型 整句
+状态 连对1 连错0 上次2026-12-10 未毕业 ｜ **回潮 2026-12-07**（08-21 毕业 → 12-07 付息日 复检第 4 组 #537 题里写成 `… by our class monitor all by themselves, who collected all the photos.`，who 从句没贴先行词，撤销毕业、连对清零）｜ 题型 整句
 
 **问题是什么**
 **修饰语必须紧贴它修饰的那个东西**，三种形态是同一件事：
@@ -56,6 +56,7 @@
 - 2026-11-23 ✅ 付息日 复检第 7 组 [1] · `For people who don't know how to drive, getting around in this small city is super inconvenient.` ／ `At our company, people have a lot of complaints about working overtime.`
 - 2026-12-07 ❌ 付息日 复检第 4 组 [10]（🎓#537 题里，考点外）· `Our class yearbook was put together by our class monitor all by themselves, who collected all the photos.` —— who 从句要修饰 our class monitor，中间隔着 all by themselves ⇒ 从句没贴先行词 ⇒ **回潮**（最小改 `Our class yearbook was put together by our class monitor, who collected all the photos all by themselves.`）
 - 2026-12-07 📝 付息日 复检第 5 组 [3]（🎓#81 题里，考点外）· `I got to know quite a few people who love mystery novels just like me at the book club.` —— at the book club 停在句尾、紧挨 just like me，轻微歧义 ⇒ ⚠️ 不判 ❌；更顺 `At the book club, I got to know …`
+- 2026-12-10 ✅ 在池第 1 组 · `The neighbor who fixed my computer for me is actually a retired engineer.` ／ `Back in my hometown, people are super welcoming to visitors from out of town.` —— who 从句紧贴 The neighbor；地点状语放句首
 - 备注 三种形态是同一件事：从句贴先行词 ／ 名词补语贴名词（地点/时间状语挪句首）／ 时间副词贴动词
 - 备注 合并 2026-08-19：#111（名词的补语必须紧贴名词）并入本条
 
@@ -340,6 +341,50 @@
 - 2026-10-01 ⚪ 学习日 新题 bank:1156（P2）[S7] · `The river lazily meanders along` → meandered（前面 I was completely immersed 已在过去，同一场景的景物描写跳回现在；同篇 couldn't get／was／stayed／took 都标了过去 ⇒ 形态类，只记录）
 - 2026-10-08 ⚪ 付息日 a 段在池第 1 组 [7]（#418 题里）· `She was sitting on the idea for this novel for ten years` —— 后面挂着 for ten years ⇒ had been sitting；形态类只记录
 - 2026-11-06 ⚪ 学习日 ③ 重答 bank:489 S4 · `If cars just run red lights whenever they feel like it, the intersection gets totally jammed up and nobody could move.` —— 一般规律真实条件，gets 用对、could 滑（→ can）；同句做对过现在时 ⇒ §3.4 只记 ⚪
+
+### 46 · 主语复数，表语也要复数（hobbies are things you choose）
+类型 语法 ｜ 旧号 B68
+状态 连对0 连错1 上次2026-12-10 未毕业 ｜ **回潮 2026-12-10**（09-09 毕业 → 12-10 学习日 复检第 3 组 [7] `All this old furniture is things my grandma left behind.`：不可数单数主语配复数表语 things，撤销毕业、连对清零）｜ 题型 整句
+
+**问题是什么**
+**主语复数，表语也要复数**：hobbies **are things** you choose —— 表语用**名词**说。
+同一格里的邻居（别串）：`hobbies are what you choose` 完全合法，但它把表语换成了 what 从句、绕开考点
+⇒ 题面正向点名表语那个名词的原形 thing，复数留给她自己变。
+判据一句话：主语是复数 ⇒ 表语那个名词也得是复数（things，不是 thing）。
+
+**怎么发现的**
+旧 B 表迁移（B68，2026-08-18），原始触发原话未存；最早记录 2026-08-11 ❌。
+2026-08-16 ◎ 加"事"想逼出名词位、无效；2026-08-17 ◎ 她照样合法绕开（hobbies are what you choose）→ 改点名。
+2026-08-19 ✅ 点名 · `hobbies are things you choose, but the job isn't`（复数表语 ＋ 名词位，一次到位）⇒ 08-20 毕业。
+2026-09-05 ❌ 复检 · `hobbies are what you choose youself, but jobs are not.` —— 用了 what 从句、考位没测到 ⇒ **回潮**。
+2026-09-07 ✅ `Hobbies are things you choose youself, but jobs aren't`；2026-09-09 ⚡ 自评免测 ⇒ 第二次毕业。
+
+**我错在哪**
+她的：`hobbies are what you choose youself, but jobs are not.`（2026-09-05 复检）
+正确：`Hobbies are things you choose yourself, but jobs are not.`
+找法：主语一复数，表语那个名词就跟着复数；⛔ 别拿 what 从句把名词位躲掉。
+
+**题面**
+"我这些爱好都是我自己选的事，上班可不是。"（"事"用 **thing** 说）
+
+- 2026-08-11 ❌
+- 2026-08-12 ✅
+- 2026-08-16 ◎ 加"事"想逼出名词位，无效
+- 2026-08-17 ◎ 她照样合法绕开（hobbies are what you choose）→ 改点名
+- 2026-08-19 ✅ 点名 · `hobbies are things you choose, but the job isn't`（复数表语＋名词位，一次到位）
+- 2026-09-05 ❌ 复检 · a2 第 2 组（09-05 判定 · 09-07 补记入档）· 题面点名"表语用名词说，不用 what 从句"，
+  她用了 what 从句 ⇒ 考位没测到
+  原句 `hobbies are what you choose youself, but jobs are not.`
+  最小改 `Hobbies are things you choose yourself, but jobs are not.`
+- 2026-09-07 ✅ 复检 · 第 3 组 · `Hobbies are things you choose youself, but jobs aren't`
+  —— 主语复数 ⇒ 表语也复数（things），⛔ 没再用 what 从句（09-05 掉的正是这一格）；youself 拼写不算错
+- 2026-09-09 ⚡ 自评免测 · 在池第 1 组（她原话："这 10 个题直接过吧，算对"）
+- 2026-09-15 ⚡ 自评免测 · 复检第 3 组（她原话："除了 7 全都直接过"）
+- 2026-09-27 ⚡ 自评免测 · 复检第 2 组（她原话："2.d 忘了，其他直接过"）
+- 2026-09-29 📝 题面整改（§6 换场景 ＋ 正向点名）
+  去掉"不用 what 从句"负向写法，改成点名表语名词的原形 thing，复数留给她；换成"我这些爱好"场景
+- 2026-10-16 ✅ 复检 · 学习日 复检第 4 组 [6] · `These old photos are things I could never bring myself to(这个词组学下) throw away.` —— These old photos are things（bring myself to 她标学下 ⇒ 新建 #494）。🎓 rc2 → rc3
+- 2026-12-10 ❌ 复检第 3 组 [7] · `All this old furniture is things my grandma left behind.` —— 不可数单数主语配复数表语 ⇒ **回潮**（最小改 `All these old pieces of furniture are things my grandma left behind.`；主语留 furniture 就说 `is stuff`）
 
 ### 56 · visual effects 恒复数；可数名词单数必须带限定词
 类型 语法 ｜ 旧号 B79
@@ -750,6 +795,36 @@ others ＝ **代词**（＝ other people／other ones），单独站着时用它
     ⇒ 同一个形态（裸代词要带 -s）她会 ⇒ 不是缺口，是产出时检查没跑 ⇒ 只记 ⚪、⛔ 不进召回队列。
 - 2026-09-15 📝 产出验机制取消 ⇒ 题型格回默认「整句」；形态类标记与状态行其余各格一律不动，仍⛔不进召回队列（行为零变化）
 - ⇒ 形态类：⛔ 永不出题（§3.4①），以后在任何地方掉了只追加一行 ⚪
+
+### 731 · **clingy**（黏人：a clingy dog／cat／kid）
+类型 词汇 ｜ 新建 2026-12-10 ｜ ⭐ 她点名要学
+状态 连对0 连错1 上次2026-12-10 未毕业 ｜ 题型 整句
+
+**问题是什么**
+**clingy** ＝ 黏人、老缠着你、离不开你（宠物／小孩／伴侣都能用），常带一点"有点烦"的味道：`My cat is super clingy.` · `a clingy toddler`
+同一格里的邻居（别串）：🎓#442 affectionate（亲人、爱亲近，纯褒义）· cuddly（抱起来软乎乎、爱被抱）
+判据一句话：想说"老跟着你、离不开你"⇒ clingy；只是"亲人、爱蹭"⇒ affectionate。
+★ 题型判整句：中文"黏人"能落到 clingy／affectionate／needy 一串，词组题又不许给英文提示 ⇒ 整句 ＋ 正向点名（同 🎓#683 等她点名学的词先例）。
+★ 与 🎓#442 题面互斥：本条题面落"跟着你、离不开你"，#442 落"亲人、一进门就蹭"。
+
+**怎么发现的**
+2026-12-10 学习日 复检第 3 组 [10]（#118 题面"只有真正养过狗，你才知道它们有多黏人。"）· 原话
+`Only when you've actually owned a dog do you realize how clingy(这个词学下) they can be.`
+她写对了 clingy，但自己标「这个词学下」⇒ §2③ 她说要学 ⇒ 建号，判 ❌（同 #683 #675 #679 先例）。
+判重三步：
+　① 目标形式 dedup "clingy" ⇒ 🎓#442 affectionate（正文邻居说明里提到 clingy、历史里出现过）⇒ 否，那条的目标词是 affectionate，不是 clingy；🎓#486 one … another（只是旧答原话里出现 clingy）⇒ 否，目标是 one／another 句型
+　② 中文 dedup "黏人" ⇒ 只命中 🎓#442（正文字样）⇒ 否，理由同上；"粘人" ⇒ 零命中
+　③ 保留新建（⛔ 建号当天不测）
+
+**我错在哪**
+她的：写对了 `how clingy they can be`，但词不在手边（自己标学下）　　目标：同她原句
+找法：说到"黏人、老跟着你"⇒ clingy。
+
+**题面**
+"我家的猫特别黏人，我走到哪儿它就跟到哪儿。"（"黏人"用 **clingy** 说）
+★ 目标形式（教练看，⛔ 不进发题稿）：My cat is super clingy—it follows me everywhere I go.
+
+- 2026-12-10 ❌ 首犯 · 学习日 复检第 3 组 [10]（#118 题里）· 她标「这个词学下」· 原话 `how clingy they can be`
 
 ## 迁移说明（2026-08-18）
 
