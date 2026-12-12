@@ -16,50 +16,6 @@
 
 ---
 
-### 2 · 修饰语必须紧贴它修饰的那个东西（从句贴先行词／补语贴名词／状语贴动词）
-类型 结构 ｜ 旧号 B2b＋B194
-状态 连对1 连错0 上次2026-12-10 未毕业 ｜ **回潮 2026-12-07**（08-21 毕业 → 12-07 付息日 复检第 4 组 #537 题里写成 `… by our class monitor all by themselves, who collected all the photos.`，who 从句没贴先行词，撤销毕业、连对清零）｜ 题型 整句
-
-**问题是什么**
-**修饰语必须紧贴它修饰的那个东西**，三种形态是同一件事：
-· 从句贴先行词：young people **who don't learn English** struggle to find a job
-· 名词补语贴名词 ／ 地点状语挪句首：**In Japan,** there is a bias **against female managers**
-· 时间副词贴动词：`I found he had gone later` 里 later 停在句尾就挂到了最近的动词 gone 上
-判据一句话：这个修饰语紧挨着的，是不是它真正要修饰的那个词？不是就挪过去。
-★ 本条 ＝ 原 #111（名词的补语必须紧贴名词）2026-08-19 并入 —— 同一条规则，只是形态不同。
-
-**怎么发现的**
-旧 B 表迁移（B2b＋B194，2026-08-18），原始触发原话未存；最早记录 2026-08-12 ✅（原 #111）。
-2026-08-19 ❌ `I found he had gone later`——later 停在句尾，被读成"他后来走的"。
-2026-08-21 ✅ 复习（点名题面首测）`young people who don't learn english struggle to find a job.` ⇒ 连对 2，毕业。
-
-**我错在哪**
-她的：`I found he had gone later`　　正确：`Later I found…` ／ `I only found out later that…`
-找法：写完一个修饰语，回头看它紧挨着的那个词 —— 是它要修饰的那个吗？不是就挪。
-
-**题面**
-**点名**："不学英语的年轻人找工作难。"（"不学英语的"用一个 who 从句说） ／ "在日本，社会对女性管理者有偏见。"
-
-- 2026-08-12 ✅（原 #111）
-- 2026-08-15 ❌（原 #111）
-- 2026-08-16 ✅（原 #111）
-- 2026-08-19 ❌ `I found he had gone later`——later 停在句尾，挂到最近的动词 gone 上，
-  读成"他后来走的"；应 `Later I found…`／`I only found out later that…`
-- 2026-08-20 ✅ 复习 · `young people who don't learn english to find a job`（从句紧贴 young people）
-  ｜`In Japan, there is a bias against female managers.`（地点状语挪句首，没停在句尾）
-- 2026-08-21 ✅ 复习（点名题面首测）· `young people who don't learn english struggle to find a job.`
-  ——who 从句紧贴 young people，且这次谓语补全了（08-20 那次是 `…to find a job` 没谓语）→ **连对2，毕业**
-- 2026-09-05 ✅ 复检组 · 第 4 组 · `it's hard for young people who can't speak english to find jobs. / In Japan, there is bias against female managers.`
-  who 从句紧贴 young people；bias **against** female managers 介词短语紧贴 bias ⇒ 修饰语位置两句都对。
-- 2026-09-11 ⚡ 自评免测 · 付息日 a2 第 7 组（她原话："5-9 直接过"）
-- 2026-10-04 ✅ 复检 · 付息日 a2 复检第 3 组 [6] · `Older adults who can't use computers …` ／ `In the countryside, people still have some hesitation about new tech.` —— who 从句紧贴先行词；地点状语在句首、about 贴名词
-- 2026-11-23 ✅ 付息日 复检第 7 组 [1] · `For people who don't know how to drive, getting around in this small city is super inconvenient.` ／ `At our company, people have a lot of complaints about working overtime.`
-- 2026-12-07 ❌ 付息日 复检第 4 组 [10]（🎓#537 题里，考点外）· `Our class yearbook was put together by our class monitor all by themselves, who collected all the photos.` —— who 从句要修饰 our class monitor，中间隔着 all by themselves ⇒ 从句没贴先行词 ⇒ **回潮**（最小改 `Our class yearbook was put together by our class monitor, who collected all the photos all by themselves.`）
-- 2026-12-07 📝 付息日 复检第 5 组 [3]（🎓#81 题里，考点外）· `I got to know quite a few people who love mystery novels just like me at the book club.` —— at the book club 停在句尾、紧挨 just like me，轻微歧义 ⇒ ⚠️ 不判 ❌；更顺 `At the book club, I got to know …`
-- 2026-12-10 ✅ 在池第 1 组 · `The neighbor who fixed my computer for me is actually a retired engineer.` ／ `Back in my hometown, people are super welcoming to visitors from out of town.` —— who 从句紧贴 The neighbor；地点状语放句首
-- 备注 三种形态是同一件事：从句贴先行词 ／ 名词补语贴名词（地点/时间状语挪句首）／ 时间副词贴动词
-- 备注 合并 2026-08-19：#111（名词的补语必须紧贴名词）并入本条
-
 ### 7 · 比较级三条（短词 -er／长词 more／much·far·a lot 后必须比较级）
 类型 语法 ｜ 旧号 B19
 状态 连对0 连错1 上次2026-08-19 未毕业 ｜ **回潮（当天毕业当天回潮）** ｜ **形态类·不召回** ｜ ⚪ **只记录·不出题**（她 2026-08-27 定）｜ 题型 整句
@@ -344,7 +300,7 @@
 
 ### 46 · 主语复数，表语也要复数（hobbies are things you choose）
 类型 语法 ｜ 旧号 B68
-状态 连对0 连错1 上次2026-12-10 未毕业 ｜ **回潮 2026-12-10**（09-09 毕业 → 12-10 学习日 复检第 3 组 [7] `All this old furniture is things my grandma left behind.`：不可数单数主语配复数表语 things，撤销毕业、连对清零）｜ 题型 整句
+状态 连对1 连错0 上次2026-12-12 未毕业 ｜ **回潮 2026-12-10**（09-09 毕业 → 12-10 学习日 复检第 3 组 [7] `All this old furniture is things my grandma left behind.`：不可数单数主语配复数表语 things，撤销毕业、连对清零）｜ 题型 整句
 
 **问题是什么**
 **主语复数，表语也要复数**：hobbies **are things** you choose —— 表语用**名词**说。
@@ -385,6 +341,7 @@
   去掉"不用 what 从句"负向写法，改成点名表语名词的原形 thing，复数留给她；换成"我这些爱好"场景
 - 2026-10-16 ✅ 复检 · 学习日 复检第 4 组 [6] · `These old photos are things I could never bring myself to(这个词组学下) throw away.` —— These old photos are things（bring myself to 她标学下 ⇒ 新建 #494）。🎓 rc2 → rc3
 - 2026-12-10 ❌ 复检第 3 组 [7] · `All this old furniture is things my grandma left behind.` —— 不可数单数主语配复数表语 ⇒ **回潮**（最小改 `All these old pieces of furniture are things my grandma left behind.`；主语留 furniture 就说 `is stuff`）
+- 2026-12-12 ✅ 学习日 在池第 1 组 [2] · `These apps on my phone are things I rely on every single day.`
 
 ### 56 · visual effects 恒复数；可数名词单数必须带限定词
 类型 语法 ｜ 旧号 B79
@@ -798,7 +755,7 @@ others ＝ **代词**（＝ other people／other ones），单独站着时用它
 
 ### 731 · **clingy**（黏人：a clingy dog／cat／kid）
 类型 词汇 ｜ 新建 2026-12-10 ｜ ⭐ 她点名要学
-状态 连对0 连错1 上次2026-12-10 未毕业 ｜ 题型 整句
+状态 连对1 连错0 上次2026-12-12 未毕业 ｜ 题型 整句
 
 **问题是什么**
 **clingy** ＝ 黏人、老缠着你、离不开你（宠物／小孩／伴侣都能用），常带一点"有点烦"的味道：`My cat is super clingy.` · `a clingy toddler`
@@ -825,6 +782,95 @@ others ＝ **代词**（＝ other people／other ones），单独站着时用它
 ★ 目标形式（教练看，⛔ 不进发题稿）：My cat is super clingy—it follows me everywhere I go.
 
 - 2026-12-10 ❌ 首犯 · 学习日 复检第 3 组 [10]（#118 题里）· 她标「这个词学下」· 原话 `how clingy they can be`
+- 2026-12-12 ✅ 学习日 在池第 1 组 [3] · `My cat is super clingy—she follows me around wherever I go.`
+
+### 732 · **zone out**（走神、发呆；⛔ drift off ＝ 迷迷糊糊睡着）
+类型 词组 ｜ 新建 2026-12-12
+状态 连对0 连错0 上次— 未毕业 ｜ 题型 整句
+
+**问题是什么**
+**zone out** ＝ 走神、发呆、人在心不在（注意力飘走，人还醒着）：`I totally zoned out in the meeting.` · `Students zone out in class.`
+同一格里的邻居（别串）：drift off ＝ 迷迷糊糊睡着（≈ doze off／nod off）· get distracted ＝ 被别的东西分了心（有个外部干扰）
+判据一句话：人还醒着、只是脑子飘了 ⇒ zone out；眼皮打架快睡着 ⇒ drift off／doze off。
+★ 题型判整句：中文"走神"能落到 zone out／get distracted／my mind wanders 一串，词组题又不许给英文提示 ⇒ 整句 ＋ 正向点名。
+
+**怎么发现的**
+2026-12-12 学习日 在池第 1 组 [1]（#2 题面"没吃早饭的学生上课更容易走神。"）· 原话
+`Students who skip breakfast are much more likely to drift off in class.`
+考点（who 从句）✅；层2 drift off 单用偏"打瞌睡"，"走神"的意思没落准 ⇒ 选词偏了（⛔ 不是同级近义词）⇒ §3.2b 能学的表达 ⇒ 建号。
+判重三步：
+　① 目标形式 dedup "zone out" ⇒ 零命中；"mind wander" ⇒ 零命中
+　② 中文 dedup "走神" ⇒ 零命中；补查 "drift" ⇒ 只命中 🎓#486（one … another … a third 句型，历史原话里出现 drift）⇒ 否，目标是列举句型，不是"走神"
+　③ 保留新建（⛔ 建号当天不测）
+
+**我错在哪**
+她的：much more likely to **drift off** in class　　更好：much more likely to **zone out** in class
+找法：说"走神"先问自己 —— 是睡着了还是脑子飘了？脑子飘了 ⇒ zone out。
+
+**题面**
+"老板讲到一半我就走神了，他问我问题我都没听见。"（"走神"用 **zone out** 说）
+★ 目标形式（教练看，⛔ 不进发题稿）：I zoned out halfway through my boss's talk, so I didn't even hear his question.
+
+- 2026-12-12 新建 · 学习日 在池第 1 组 [1]（#2 题里）· 原话 `much more likely to drift off in class`
+
+### 733 · **bench players**（替补球员；坐替补席 ＝ be on the bench）
+类型 词组 ｜ 新建 2026-12-12 ｜ ⭐ 她点名要学
+状态 连对0 连错1 上次2026-12-12 未毕业 ｜ 题型 整句
+
+**问题是什么**
+**bench players** ＝ 替补球员（板凳球员）：`The coach finally put in the bench players.`
+同一格里的邻居（别串）：be **on the bench** ＝ 坐在替补席上（没上场）· subs／substitutes ＝ 替补（换人时上场的那个）· starters ＝ 首发
+判据一句话：说"替补"这个身份 ⇒ bench players（或 subs）；说"坐替补席"这个位置 ⇒ on the bench。
+★ 与 🎓#685（on the sidelines）分工：那条是"在场边（没参与）"这个位置，本条是"替补"这个身份 ⇒ 两个表达。
+★ 题型判整句：中文"替补球员"能落到 bench players／subs／substitutes 一串，词组题又不许给英文提示 ⇒ 整句 ＋ 正向点名（同 #731 她点名学的词先例）。
+
+**怎么发现的**
+2026-12-12 学习日 复检第 3 组 [3]（#685 题面"那几个替补球员整个下半场都坐在场边。"）· 原话
+`Those bench（背一下) players sat on the sidelines for the entire second half.`
+她写对了 bench players，但自己标「背一下」⇒ §2③ 她说要学 ⇒ 建号，判 ❌（同 #731 #683 先例）。
+判重三步：
+　① 目标形式 dedup "bench" ⇒ 只命中 🎓#685 on the sidelines（正文邻居说明里提到 on the bench）⇒ 否，那条的目标是 sidelines，不是 bench
+　② 中文 dedup "替补" ⇒ 只命中 🎓#685（正文字样）⇒ 否，理由同上；补查 "substitute"／"subs" ⇒ 零命中
+　③ 保留新建（⛔ 建号当天不测）
+
+**我错在哪**
+她的：写对了 `bench players`，但词不在手边（自己标背一下）　　目标：同她原句
+找法：说到"替补"⇒ bench players；说到"坐替补席"⇒ on the bench。
+
+**题面**
+"今天主力都休息，教练让替补球员打了全场。"（"替补球员"用 **bench** 说）
+★ 目标形式（教练看，⛔ 不进发题稿）：The starters were resting today, so the coach let the bench players play the whole game.
+
+- 2026-12-12 ❌ 首犯 · 学习日 复检第 3 组 [3]（#685 题里）· 她标「背一下」· 原话 `Those bench（背一下) players`
+
+### 734 · **get stuck between floors**（电梯卡在两层之间；⛔ stopped mid-air）
+类型 词组 ｜ 新建 2026-12-12
+状态 连对0 连错0 上次— 未毕业 ｜ 题型 整句
+
+**问题是什么**
+电梯"停在半空／卡住了"＝ **get stuck between floors**（卡在两层楼之间）：`The elevator got stuck between floors.`
+同一格里的邻居（别串）：(in) mid-air ＝ 空中、半空（飞的东西、跳起来的人：caught the ball in mid-air）· stuck **in** an elevator ＝ 人被困在电梯里（🎓#247）
+判据一句话：电梯在井道里走，中文的"半空"其实是两层楼之间 ⇒ between floors；mid-air 只留给真在空中的东西。
+★ 与 🎓#247（stuck IN）分工：那条是介词规则（人被困在空间里用 in），本条是"电梯卡在两层之间"这个固定说法。
+
+**怎么发现的**
+2026-12-12 学习日 复检第 4 组 [5]（#329 题面"电梯突然停在半空，灯也灭了，我女儿吓坏了。"）· 原话
+`The elevator suddenly stopped mid-air and the lights went out, so my daughter was totally terrified.`
+考点（terrified）✅；层2 stopped mid-air 能懂，但电梯不在空中，英语固定说法是 got stuck between floors ⇒ §3.2b 能学的表达 ⇒ 建号。
+判重三步：
+　① 目标形式 dedup "between floors"／"mid-air" ⇒ 零命中
+　② 中文 dedup "半空" ⇒ 只命中 🎓#448 elevated highway（高架路）⇒ 否，目标是高架路；"电梯"／"stuck" ⇒ 🎓#247 stuck IN · 🎓#248 stuck ON · 🎓#73 stuck WITH ⇒ 否，三条都是 stuck 后面接哪个介词的规则，目标不是 between floors
+　③ 保留新建（⛔ 建号当天不测）
+
+**我错在哪**
+她的：The elevator suddenly **stopped mid-air**　　更好：The elevator suddenly **got stuck between floors**
+找法：说电梯"停在半空／卡住了"⇒ 先想"它是不是夹在两层之间"⇒ got stuck between floors。
+
+**题面**
+"我们公司的电梯昨天卡在七楼和八楼中间，困了我们半个小时。"（"卡在…中间"用 **stuck between floors** 说）
+★ 目标形式（教练看，⛔ 不进发题稿）：The elevator at work got stuck between the seventh and eighth floors yesterday, and we were trapped for half an hour.
+
+- 2026-12-12 新建 · 学习日 复检第 4 组 [5]（#329 题里）· 原话 `The elevator suddenly stopped mid-air`
 
 ## 迁移说明（2026-08-18）
 

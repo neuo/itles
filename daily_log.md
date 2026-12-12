@@ -8002,3 +8002,19 @@ c 段两件已排好：**#261 按 §3.2c③ 单拆顽固成员 action** · 09-05
 **校验**：`check --all` ERROR 0（存量提示 16）｜ `deliver`（全节 ＋ 复检节）ERROR 0 ｜ `migrate` 0⇄1
 
 **下一场 ＝ 周期 21 · L2**：pick --type learn；② lookback --pending（bank:254）；④ redo 第 1 行
+
+## 2026-12-12（周六）· 口语 L2（周期 21 第 2 个学习日）
+
+**数字**（全部 `lab.py stats`／`count`）：全档 710 ＝ problems.md 15 ＋ graduated.md 695 ｜ 🎓 695 ｜ 未毕业 15 ｜ 可出题 5 ｜ ⚡ 累计 263 条、掉过 20 ｜ 重答队列 68 道 / 未重答过 25 道
+
+- 在池 1 组 3 题 / 3 条：**✅3** ⇒ **毕业 1**（#2 修饰语紧贴）；#46 #731 连对 1
+- 复检 3 组（1 ＋ 下溢 2）30 题 / 30 条：**✅30 ❌0**
+- ② 回看 bank:254
+- ③ 重答 bank:285（首答 08-07）：0 真错（08-07 五处、08-31 一处 ＋ 书面套话）；多了 On the flip side 转折那一面；退步 = 社会受益那层丢了、a blank check forever 叠词
+- 新建 3：#732 zone out（drift off 偏"打瞌睡"）· #733 bench players（她标「背一下」）· #734 get stuck between floors（stopped mid-air）
+
+**教练犯规**：④ 旧答块用 sed 把两行顶格 ``` 缩进（防围栏嵌套）
+
+**校验**：`check --all` ERROR 0（存量提示 16）｜ `deliver`（全节 ＋ 复检节）ERROR 0 ｜ `migrate` 1⇄0
+
+**下一场 ＝ 周期 21 · L3**：pick --type learn；② lookback --pending（bank:285）；④ redo 第 1 行

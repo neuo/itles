@@ -8,7 +8,15 @@
 ## 🚦 当前进度（教练每次 session 后更新）
 
 ```
-🆕🆕🆕 **2026-12-10 · 口语 L1（周期 21 第 1 个学习日）· 已收尾**
+🆕🆕🆕 **2026-12-12 · 口语 L2（周期 21 第 2 个学习日）· 已收尾**
+  —— 在池 1 组 **3 题 / 3 条 ✅3**，🎓 **毕业 1**（#2）｜ 复检 3 组（1 ＋ 下溢 2）**30 题 / 30 条 ✅30**，回潮 0
+  —— 全档 **710** ＝ problems 15 ＋ graduated **695**（97.9%）｜ 未毕业 15 ｜ 可出题 5
+  —— 新建 3（#732 zone out · #733 bench players，她标背一下 · #734 get stuck between floors）
+  —— ② 回看 bank:254 ｜ ③ 重答 bank:285（首答 08-07）：0 真错、多了 On the flip side 那一面、stay afloat／get a bank loan 新块；退步 = 社会那一层（工作岗位／经济多样）丢了，blank check 叠 forever
+  —— `check --all` ERROR 0 ｜ `deliver`（全节 ＋ 复检节）ERROR 0 ｜ migrate 1⇄0
+  —— **下一场 ＝ 周期 21 · L3**：pick --type learn；② lookback --pending（bank:285）；④ redo 第 1 行
+
+🆕🆕 **2026-12-10 · 口语 L1（周期 21 第 1 个学习日）· 已收尾**
   —— 在池 1 组 **1 题 / 1 条 ✅1**（#2 连对 1）｜ 复检 3 组（1 ＋ 下溢 2）**30 题 / 30 条 ✅29 ❌1** ⇒ **回潮 1**（#46 `All this old furniture is things …`）
   —— 全档 **707** ＝ problems 13 ＋ graduated **694**（98.2%）｜ 未毕业 13 ｜ 可出题 3（#2 #46 #731）
   —— 新建 1（#731 clingy，她标学下）
