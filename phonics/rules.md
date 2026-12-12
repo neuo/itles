@@ -504,3 +504,29 @@ ecoNOMically：剥掉 -ly 剩 economical，-ical 是 S1 的后缀 → 重读 NOM
 - i、o 在 -ind、-ild、-old、-ost 前读长音：kind `kaɪnd` · child `tʃaɪld` · old `əʊld` · most `məʊst` · both `bəʊθ`。
 - u 读 `ʊ` 不读 `ʌ`：put `pʊt` · push `pʊʃ` · full `fʊl` · pull `pʊl` · bull `bʊl`。
 - a 在 ll 前读 `ɔː`：ball `bɔːl`；在 w 后面读 `ɑː`：want `wɑːnt`。
+
+### P5 · 元音 + 辅音 + 不发音的 e：读长音
+
+**规则**：「元音 + 一个辅音 + 词尾不发音的 e」，前面那个元音默认读**长音**，也就是字母本身的名字。y 和 i 一样读 `aɪ`。
+
+| 拼写 | 读 | 例词 | 去掉 e 的闭音节（P4，短音） |
+|---|---|---|---|
+| a_e | `eɪ` | make `meɪk` · cake `keɪk` · plane `pleɪn` | plan `plæn` |
+| e_e | `iː` | these `ðiːz` · complete `kəmˈpliːt` · extreme `ɪkˈstriːm` | |
+| i_e | `aɪ` | time `taɪm` · kite `kaɪt` | kit `kɪt` |
+| o_e | `əʊ` | home `həʊm` · hope `həʊp` · nose `nəʊz` | hop `hɑːp` |
+| u_e | `juː`；在 r、l 后面，以及美音在 t、d、n 后面读 `uː` | cube `kjuːb` · cute `kjuːt` · huge `hjuːdʒ`<br>rule `ruːl` · flute `fluːt` · tune `tuːn` · duke `duːk` | cut `kʌt` |
+| y_e | `aɪ`（和 i 一样） | type `taɪp` · style `staɪl` | |
+
+**怎么用**：
+1. 看元音后面：只隔**一个**辅音，再跟一个词尾的 e ⇒ 这个 e 不发音，前面的元音读长音。
+2. 隔了两个辅音（-nce、-dge 这类），或者后面没有 e ⇒ 是闭音节，按 P4 读短音。
+3. 这条管的是**重读音节**。词尾不重读的 -ate、-ace、-ive、-ile 照 S7 弱读：PAL-ace 的 -ace 读 `əs`，不读 `eɪs`；ACT-ive 读 `ˈæktɪv`。
+
+**为什么**：古英语里词尾的 e 原来是发音的，前面的元音在开音节里慢慢变长；后来 e 不读了，拼写留着它，正好成了「前面读长音」的记号。
+
+**常见例外**（都是最常用的词，只能记）：
+- o_e 读 `ʌ`：come `kʌm` · love `lʌv` · some `sʌm` · done `dʌn`。
+- i_e 读 `ɪ`：give `ɡɪv` · live（动词）`lɪv`。
+- a_e 读 `æ`：have `hæv`。
+- gone `ɡɔːn`。
