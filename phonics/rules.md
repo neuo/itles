@@ -28,7 +28,7 @@
 | P2 | ch 默认读 tʃ，希腊来源读 k，法语来源读 ʃ | chair · school · chef | 第 9 次 |
 | P3 | ph 读 f；gh 在词首读 ɡ，其余默认不发音，只有 ough、augh 里可能读 f | phone · ghost · laugh · night | 第 10 次 |
 | P4 | 闭音节（元音后面有辅音收尾）读短音，y 和 i 一样读 ɪ（重点） | hot · cup · gym | 第 11 次 |
-| P5 | 元音 + 辅音 + 不发音的 e 读长音，y 和 i 一样读 aɪ（重点） | time · type · huge | 未讲 |
+| P5 | 元音 + 辅音 + 不发音的 e 读长音，y 和 i 一样读 aɪ（重点） | time · type · huge | 第 12 次 |
 | P6 | 开音节（元音在音节末尾）默认读长音（重点） | tiger · paper · music | 未讲 |
 | P7 | 成对的拼写定长短：双写辅音、-dge、-tch、-ck 前读短音；单写辅音、-ge、-ke 前读长音（重点） | dinner / diner · bridge / page | 未讲 |
 | P8 | 词尾的 y：单音节词读 aɪ，多音节词读 i（重点） | my · happy | 未讲 |
@@ -505,7 +505,7 @@ ecoNOMically：剥掉 -ly 剩 economical，-ical 是 S1 的后缀 → 重读 NOM
 - u 读 `ʊ` 不读 `ʌ`：put `pʊt` · push `pʊʃ` · full `fʊl` · pull `pʊl` · bull `bʊl`。
 - a 在 ll 前读 `ɔː`：ball `bɔːl`；在 w 后面读 `ɑː`：want `wɑːnt`。
 
-### P5 · 元音 + 辅音 + 不发音的 e：读长音
+### P5 · 元音 + 辅音 + 不发音的 e：读长音（第 12 次讲）
 
 **规则**：「元音 + 一个辅音 + 词尾不发音的 e」，前面那个元音默认读**长音**，也就是字母本身的名字。y 和 i 一样读 `aɪ`。
 

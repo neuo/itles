@@ -1,5 +1,5 @@
 {
-  "session": 11,
+  "session": 12,
   "ladder": [
     1,
     2,
@@ -102,11 +102,11 @@
     },
     {
       "id": "S3",
-      "box": 2,
+      "box": 4,
       "added": 3,
-      "lastReview": 9,
-      "nextDue": 11,
-      "rechecks": 3,
+      "lastReview": 12,
+      "nextDue": 16,
+      "rechecks": 4,
       "log": [
         {
           "n": 4,
@@ -130,16 +130,21 @@
           "n": 9,
           "kind": "recheck",
           "result": "ok"
+        },
+        {
+          "n": 12,
+          "kind": "recheck",
+          "result": "ok"
         }
       ]
     },
     {
       "id": "S4",
-      "box": 2,
+      "box": 4,
       "added": 4,
-      "lastReview": 10,
-      "nextDue": 12,
-      "rechecks": 3,
+      "lastReview": 12,
+      "nextDue": 16,
+      "rechecks": 4,
       "log": [
         {
           "n": 5,
@@ -163,16 +168,21 @@
           "n": 10,
           "kind": "recheck",
           "result": "ok"
+        },
+        {
+          "n": 12,
+          "kind": "recheck",
+          "result": "ok"
         }
       ]
     },
     {
       "id": "S5",
-      "box": 4,
+      "box": 8,
       "added": 5,
-      "lastReview": 8,
-      "nextDue": 12,
-      "rechecks": 2,
+      "lastReview": 12,
+      "nextDue": 20,
+      "rechecks": 3,
       "log": [
         {
           "n": 6,
@@ -183,12 +193,17 @@
           "n": 8,
           "kind": "recheck",
           "result": "ok"
+        },
+        {
+          "n": 12,
+          "kind": "recheck",
+          "result": "ok"
         }
       ]
     },
     {
       "id": "S6",
-      "box": 4,
+      "box": 1,
       "added": 6,
       "lastReview": 9,
       "nextDue": 13,
@@ -203,6 +218,14 @@
           "n": 9,
           "kind": "recheck",
           "result": "ok"
+        },
+        {
+          "n": 12,
+          "kind": "practice",
+          "result": "wrong",
+          "words": [
+            "spaghetti"
+          ]
         }
       ]
     },
@@ -287,10 +310,25 @@
     },
     {
       "id": "P4",
-      "box": 1,
+      "box": 2,
       "added": 11,
+      "lastReview": 12,
+      "nextDue": 14,
+      "rechecks": 1,
+      "log": [
+        {
+          "n": 12,
+          "kind": "recheck",
+          "result": "ok"
+        }
+      ]
+    },
+    {
+      "id": "P5",
+      "box": 1,
+      "added": 12,
       "lastReview": null,
-      "nextDue": 12,
+      "nextDue": 13,
       "rechecks": 0,
       "log": []
     }
