@@ -1677,6 +1677,52 @@ give or take · sick and tired · safe and sound —— 词序焊死（back and 
 - 2026-09-29 📝 退池 · ④ 底子不明 ＋ 基础形式
   旧 B 表迁移、原话未存、历史零 ❌；by walk 这条错路她从没走过，walk to work 是稳定会的基础说法
 
+### 46 · 主语复数，表语也要复数（hobbies are things you choose）
+类型 语法 ｜ 旧号 B68
+状态 连对2 连错0 上次2026-12-13 ｜ **回潮 2026-12-10**（09-09 毕业 → 12-10 学习日 复检第 3 组 [7] `All this old furniture is things my grandma left behind.`：不可数单数主语配复数表语 things，撤销毕业、连对清零）｜ **🎓 已毕业 2026-12-13**（连对2 ＝ 12-12 ＋ 12-13；12-10 回潮后第二次毕业）｜ 题型 整句
+
+**问题是什么**
+**主语复数，表语也要复数**：hobbies **are things** you choose —— 表语用**名词**说。
+同一格里的邻居（别串）：`hobbies are what you choose` 完全合法，但它把表语换成了 what 从句、绕开考点
+⇒ 题面正向点名表语那个名词的原形 thing，复数留给她自己变。
+判据一句话：主语是复数 ⇒ 表语那个名词也得是复数（things，不是 thing）。
+
+**怎么发现的**
+旧 B 表迁移（B68，2026-08-18），原始触发原话未存；最早记录 2026-08-11 ❌。
+2026-08-16 ◎ 加"事"想逼出名词位、无效；2026-08-17 ◎ 她照样合法绕开（hobbies are what you choose）→ 改点名。
+2026-08-19 ✅ 点名 · `hobbies are things you choose, but the job isn't`（复数表语 ＋ 名词位，一次到位）⇒ 08-20 毕业。
+2026-09-05 ❌ 复检 · `hobbies are what you choose youself, but jobs are not.` —— 用了 what 从句、考位没测到 ⇒ **回潮**。
+2026-09-07 ✅ `Hobbies are things you choose youself, but jobs aren't`；2026-09-09 ⚡ 自评免测 ⇒ 第二次毕业。
+
+**我错在哪**
+她的：`hobbies are what you choose youself, but jobs are not.`（2026-09-05 复检）
+正确：`Hobbies are things you choose yourself, but jobs are not.`
+找法：主语一复数，表语那个名词就跟着复数；⛔ 别拿 what 从句把名词位躲掉。
+
+**题面**
+"我这些爱好都是我自己选的事，上班可不是。"（"事"用 **thing** 说）
+
+- 2026-08-11 ❌
+- 2026-08-12 ✅
+- 2026-08-16 ◎ 加"事"想逼出名词位，无效
+- 2026-08-17 ◎ 她照样合法绕开（hobbies are what you choose）→ 改点名
+- 2026-08-19 ✅ 点名 · `hobbies are things you choose, but the job isn't`（复数表语＋名词位，一次到位）
+- 2026-09-05 ❌ 复检 · a2 第 2 组（09-05 判定 · 09-07 补记入档）· 题面点名"表语用名词说，不用 what 从句"，
+  她用了 what 从句 ⇒ 考位没测到
+  原句 `hobbies are what you choose youself, but jobs are not.`
+  最小改 `Hobbies are things you choose yourself, but jobs are not.`
+- 2026-09-07 ✅ 复检 · 第 3 组 · `Hobbies are things you choose youself, but jobs aren't`
+  —— 主语复数 ⇒ 表语也复数（things），⛔ 没再用 what 从句（09-05 掉的正是这一格）；youself 拼写不算错
+- 2026-09-09 ⚡ 自评免测 · 在池第 1 组（她原话："这 10 个题直接过吧，算对"）
+- 2026-09-15 ⚡ 自评免测 · 复检第 3 组（她原话："除了 7 全都直接过"）
+- 2026-09-27 ⚡ 自评免测 · 复检第 2 组（她原话："2.d 忘了，其他直接过"）
+- 2026-09-29 📝 题面整改（§6 换场景 ＋ 正向点名）
+  去掉"不用 what 从句"负向写法，改成点名表语名词的原形 thing，复数留给她；换成"我这些爱好"场景
+- 2026-10-16 ✅ 复检 · 学习日 复检第 4 组 [6] · `These old photos are things I could never bring myself to(这个词组学下) throw away.` —— These old photos are things（bring myself to 她标学下 ⇒ 新建 #494）。🎓 rc2 → rc3
+- 2026-12-10 ❌ 复检第 3 组 [7] · `All this old furniture is things my grandma left behind.` —— 不可数单数主语配复数表语 ⇒ **回潮**（最小改 `All these old pieces of furniture are things my grandma left behind.`；主语留 furniture 就说 `is stuff`）
+- 2026-12-12 ✅ 学习日 在池第 1 组 [2] · `These apps on my phone are things I rely on every single day.`
+- 2026-12-13 ✅ 在池第 1 组 · `All these weekend chores are the things I hate doing the most.`
+
 ### 47 · 反差句两边都要说完（连接词用 but/whereas，不用 and）
 类型 结构 ｜ 旧号 B69
 状态 连对2 连错0 上次2026-09-21 ｜ **🎓 已毕业 2026-08-19 · 零 ❌ 线** ｜ 退池 ｜ 题型 整句
@@ -2064,7 +2110,7 @@ easy / easier ＝ **难度低、不费劲**（跟【动作本身的难度】走�
 
 ### 59 · 直接疑问 vs 嵌入疑问：嵌进句子里就用陈述语序
 类型 语法 ｜ 旧号 B82＋B146
-状态 连对2 连错0 上次2026-08-29 ｜ 回潮已断（08-20 回潮）｜ **🎓 已毕业 2026-08-23** ｜ 题型 整句
+状态 连对2 连错0 上次2026-12-13 ｜ 回潮已断（08-20 回潮）｜ **🎓 已毕业 2026-08-23** ｜ 题型 整句
 
 **问题是什么**
 **直接疑问 vs 嵌入疑问**：
@@ -2126,6 +2172,7 @@ easy / easier ＝ **难度低、不费劲**（跟【动作本身的难度】走�
   `As for **how important the Yangtze River is**, …`（不是 how important is the Yangtze River）
   ——嵌入疑问用陈述语序，一次到位；而且这句同时当第四个 bullet 的路标，两件事一句话办完
   ★ **连续第二篇**在自由产出里自发命中（08-27 R5 `how much effort you put in`）
+- 2026-12-13 ✅ 复检第 3 组 [2] · `What did you eat yesterday? I don't know what you ate yesterday.`
 - 备注 合并 2026-08-19：#211（直接疑问 vs 嵌入疑问的边界）并入本条 —— 同一条规则；
   题面取 #211 那两句（一直一嵌，对照最清楚）。备用题面（原 #59）："得考虑路要修多宽。"
 
@@ -5987,7 +6034,7 @@ something to look forward **to** ／ a pen to write **with**。
 
 ### 167 · be in a hurry 的主语必须是人；There's no rush.
 类型 搭配 ｜ 旧号 B256
-状态 连对2 连错0 上次2026-10-21 ｜ **🎓 已毕业 2026-09-18** ｜ 题型 整句 ｜ **回潮 2026-09-11**（08-19 毕业 → 09-11 复检答"忘了"，撤销毕业、连对清零。★ 今天回标成「题型 整句」才从词组串里单独拎出来 —— 旧口径按「类型 搭配」打包，主语根本不出现、考点永远测不到）
+状态 连对2 连错0 上次2026-12-13 ｜ **🎓 已毕业 2026-09-18** ｜ 题型 整句 ｜ **回潮 2026-09-11**（08-19 毕业 → 09-11 复检答"忘了"，撤销毕业、连对清零。★ 今天回标成「题型 整句」才从词组串里单独拎出来 —— 旧口径按「类型 搭配」打包，主语根本不出现、考点永远测不到）
 
 **问题是什么**
 **be in a hurry 的主语只能是人**（I'm in a hurry ／ he's in a hurry）—— 事情和时间不会"赶"，
@@ -6038,6 +6085,7 @@ something to look forward **to** ／ a pen to write **with**。
   第一句答 There's no hurry 与 There's no rush 同属本条正确形
 - 2026-10-01 ✅ 复检 · 学习日 复检第 3 组 [4] · `There's no rush — take your time. I need to hurry to catch my train, so I gotta get going.` —— There's no rush（事）＋ I need to hurry（人当主语）两个落点都到
 - 2026-10-21 ✅ 复检 · 学习日 复检第 4 组 [7] · `There's no rush, eat as slowly as you like—the restaurant doesn't close till ten. / He's in such a hurry every morning that he can't even get breakfast down.` —— 事 ⇒ There's no rush ／ 人 ⇒ in such a hurry，两个落点都对（★ get breakfast down 更像咽不下去，只点出）
+- 2026-12-13 ✅ 复检第 2 组 [8] · `so there's no rush at all` ／ `He seemed to be in a hurry`
 - 备注 同族"块记了一半"：`stood on their feet`（该 be on your feet）
 
 ### 168 · tick things off a list（打卡式旅游）
@@ -11032,7 +11080,7 @@ recently ／ lately ／ so far ／ up to now ＝ "**到现在为止的一段**" 
 
 ### 282 · take ownership (of sth)（把它当成自己的事，自己扛起来）
 类型 词组 ｜ 新建 2026-08-23（**她当场指定**）
-状态 连对2 连错0 上次2026-10-21 ｜ **🎓 已毕业 2026-09-18** ｜ 题型 整句 ｜ **回潮 2026-09-11**（08-28 毕业 → 09-11 复检答"忘了"，撤销毕业、连对清零）
+状态 连对2 连错0 上次2026-12-13 ｜ **🎓 已毕业 2026-09-18** ｜ 题型 整句 ｜ **回潮 2026-09-11**（08-28 毕业 → 09-11 复检答"忘了"，撤销毕业、连对清零）
 
 **问题是什么**
 **take ownership (of sth)** ＝ 把它当成自己的事、自己扛起来。
@@ -11094,6 +11142,7 @@ recently ／ lately ／ so far ／ up to now ＝ "**到现在为止的一段**" 
   去掉"take ＋ o- 开头的名词"猜谜写法，点名 ownership，take … of 怎么搭留给她（09-11／09-13 掉过）；换成新员工场景
 - 2026-10-01 ✅ 复检 · 学习日 复检第 3 组 [5] · `Once you hit college, you need to take ownership of your learning.` —— take ownership of ＋ 具体的东西，ownership 不带 a
 - 2026-10-21 ✅ 复检 · 学习日 复检第 4 组 [8] · `The toughest part of leading a team is getting everyone to take full ownership of their part.` —— take full ownership of
+- 2026-12-13 ✅ 复检第 2 组 [9] · `take ownership of your kid's education`
 
 ### 283 · 收尾句型：It's really about A first, and then B（把前面几点排成先后，收成一条线）
 类型 结构 ｜ 新建 2026-08-23（**她当场指定**）
@@ -12255,7 +12304,7 @@ not much of ＋ **a/an** ＋ 【单数可数名词】＝ "算不上一个…"
 
 ### 301 · enjoy ＋ 物主代词 ＋ time／stay（不说 enjoy the time）
 类型 搭配 ｜ 新建 2026-08-26（**补建**）
-状态 连对2 连错0 上次2026-10-21 ｜ **🎓 已毕业 2026-09-18** ｜ 题型 整句 ｜ **回潮 2026-09-11**（08-28 毕业 → 09-11 复检写成 `enjoy the time with him`，与 08-26 建号触发句一模一样，撤销毕业、连对清零）
+状态 连对2 连错0 上次2026-12-13 ｜ **🎓 已毕业 2026-09-18** ｜ 题型 整句 ｜ **回潮 2026-09-11**（08-28 毕业 → 09-11 复检写成 `enjoy the time with him`，与 08-26 建号触发句一模一样，撤销毕业、连对清零）
 
 **问题是什么**
 **enjoy ＋ 物主代词 ＋ time／stay**：enjoy 后面接"时光"类名词时，那个名词前面要**物主代词**，⛔ 不是 the。
@@ -12337,6 +12386,7 @@ enjoy 后面跟"一段时光／一次经历"时，那个名词前面要**物主�
   只点 enjoy 时 `I really enjoyed staying by the sea` 同样合法，绕开"物主代词 ＋ 时光名词"这一格 ⇒ 点名名词 stay，my／the 仍留给她
 - 2026-10-01 ✅ 复检 · 学习日 复检第 3 组 [6] · `I really enjoyed my stay at the beach this time.` —— enjoyed my stay（物主代词，没落成 the stay）
 - 2026-10-21 ✅ 复检 · 学习日 复检第 4 组 [9] · `I thoroughly enjoyed my stay at my grandma's for a week last time.` —— enjoyed my stay（物主代词 ✓；★ my week-long stay 更顺，只点出）
+- 2026-12-13 ✅ 复检第 2 组 [10] · `We really enjoyed our three-day stay at that homestay`
 
 
 ### 302 · something breaks（东西坏了／出故障，break 当不及物动词，不用 be broken）
@@ -14375,7 +14425,7 @@ know／tell／wonder／figure out 后面接嵌入成分时，**每一个成分�
 
 ### 330 · set one's mind to sth（下定决心要做的事）
 类型 词组 ｜ 新建 2026-09-09
-状态 连对2 连错0 上次2026-10-21 ｜ **🎓 已毕业 2026-09-18** ｜ 题型 整句
+状态 连对2 连错0 上次2026-12-13 ｜ **🎓 已毕业 2026-09-18** ｜ 题型 整句
 
 **问题是什么**
 **set one's mind to sth** ＝ 铁了心要做成某事（强调持续用力）；
@@ -14423,6 +14473,7 @@ know／tell／wonder／figure out 后面接嵌入成分时，**每一个成分�
   to 和它后面挂什么（09-13 掉的是 to do）仍留给她
 - 2026-10-01 ✅ 复检 · 学习日 复检第 3 组 [7] · `Once she sets her mind on something, she always makes it happen.` —— set one's mind on／to 同属本条（09-13 已定），后面挂名词，没落成 to do
 - 2026-10-21 ✅ 复检 · 学习日 复检第 4 组 [10] · `When my brother sets his mind on losing weight, he can drop twenty pounds in just three months.` —— sets his mind on（on／to 都在本条规则内，09-13 已定）
+- 2026-12-13 ✅ 复检第 3 组 [1] · `my mom set her mind on learning how to swim` —— set … on 在本条规则内
 
 ### 331 · look straight ahead（往正前方看）≠ look forward to（期待）
 类型 词组 ｜ 新建 2026-09-09
@@ -21827,7 +21878,7 @@ terrace 本身 ＝ 一级一级的台地／露台：`a terrace café`（露台�
 
 ### 538 · **right where sb stood／was**（就在原地：站着站着就倒下、原地不动；⛔ right while standing）
 类型 词组 ｜ 新建 2026-10-24
-状态 连对2 连错0 上次2026-11-13 ｜ **🎓 已毕业 2026-10-26** ｜ 题型 整句
+状态 连对2 连错0 上次2026-12-13 ｜ **🎓 已毕业 2026-10-26** ｜ 题型 整句
 
 **问题是什么**
 **right where ＋ 人 ＋ stood／was standing／was** ＝ 就在（他）原来站着／待着的那个地方：
@@ -21859,10 +21910,11 @@ terrace 本身 ＝ 一级一级的台地／露台：`a terrace café`（露台�
 - 2026-10-26 ✅ 学习日 在池第 1 组 [1] · `The tour guide had us wait right where we were so she could go buy the tickets.` —— right where we were ✓。连对 1 → 2 ⇒ 🎓 毕业
 - 2026-11-01 ✅ 学习日 复检第 2 组 [1] · `… so I decided to stay right where I stood until the crowd cleared.` —— right where I stood
 - 2026-11-13 ✅ 学习日 复检第 4 组 [7] · `they were right where I left them`
+- 2026-12-13 ✅ 复检第 2 组 [3] · `crouch down right where we were`
 
 ### 539 · **cash register**（收银机；⛔ cashier ＝ 收银员，是人）
 类型 词汇 ｜ 新建 2026-10-24
-状态 连对2 连错0 上次2026-11-13 ｜ **🎓 已毕业 2026-10-26** ｜ 题型 词组
+状态 连对2 连错0 上次2026-12-13 ｜ **🎓 已毕业 2026-10-26** ｜ 题型 词组
 
 **问题是什么**
 **cash register** ＝ 收银机（口语常省成 the register；英式 the till）：`made off with the cash register` · `open the register`。
@@ -21892,10 +21944,11 @@ terrace 本身 ＝ 一级一级的台地／露台：`a terrace café`（露台�
 - 2026-10-26 ✅ 学习日 在池第 1 组 [2] · `that legacy cash register on the counter of the corner shop` —— cash register ✓。连对 1 → 2 ⇒ 🎓 毕业 ｜ ⚠️ legacy ⇒ 新建 #548
 - 2026-11-01 ✅ 学习日 复检第 2 组 [2] · `that cash register at the bakery counter where the drawer pops open with a button press` —— cash register
 - 2026-11-13 ✅ 学习日 复检第 4 组 [1] 打包 b · `the cash register on the bubble tea shop counter`
+- 2026-12-13 ✅ 复检第 2 组 [4]a · `the cash register behind the counter`
 
 ### 540 · **munch on sth**（大口地嚼、咔嚓咔嚓地啃：munch on chips／an apple）
 类型 词组 ｜ 新建 2026-10-24 ｜ ⭐ 她点名要学
-状态 连对2 连错0 上次2026-11-13 ｜ **🎓 已毕业 2026-10-26** ｜ 题型 整句
+状态 连对2 连错0 上次2026-12-13 ｜ **🎓 已毕业 2026-10-26** ｜ 题型 整句
 
 **问题是什么**
 **munch on ＋ 吃的** ＝ 一口一口地嚼（吃得香、有声音，多说零食、水果）：`munching on chips` · `munch on an apple` · `the squirrel was munching on a pinecone`。
@@ -21925,10 +21978,11 @@ terrace 本身 ＝ 一级一级的台地／露台：`a terrace café`（露台�
 - 2026-10-26 ✅ 学习日 在池第 1 组 [3] · `During lunch break, my coworker sat at her station munching on a pack of biscuits.` —— munching on ✓。连对 1 → 2 ⇒ 🎓 毕业 ｜ ⚠️ station ⇒ 新建 #549
 - 2026-11-01 ✅ 学习日 复检第 2 组 [3] · `As soon as our bunny gets a carrot, it keeps munching on it without stopping.` —— munching on it
 - 2026-11-13 ✅ 学习日 复检第 4 组 [8] · `happily munching on a bone`
+- 2026-12-13 ✅ 复检第 2 组 [5] · `kept munching on popcorn the whole time`
 
 ### 541 · **put one's hair in a ponytail**（把头发扎成马尾；ponytail ＝ 马尾辫）
 类型 词组 ｜ 新建 2026-10-25 ｜ ⭐ 她点名要学
-状态 连对2 连错0 上次2026-11-13 ｜ **🎓 已毕业 2026-10-27** ｜ 题型 整句
+状态 连对2 连错0 上次2026-12-13 ｜ **🎓 已毕业 2026-10-27** ｜ 题型 整句
 
 **问题是什么**
 **ponytail** ＝ 马尾辫（脑后扎起来的那一束）；扎马尾 ＝ **put one's hair (up) in a ponytail**：`She put her hair in a ponytail.` · `put it up in a ponytail` · `wear her hair in a ponytail`（平时梳着马尾）。
@@ -21960,10 +22014,11 @@ terrace 本身 ＝ 一级一级的台地／露台：`a terrace café`（露台�
 - 2026-10-27 ✅ 付息日 在池第 1 组 [1] · `Our yoga instructor always puts her hair in a ponytail before starting every class.` —— 点名只给 put，puts her hair in a ponytail ✓（ponytail 与 in 自己调出）。连对 1 → 2 ⇒ 🎓 毕业
 - 2026-11-02 ✅ 学习日 复检第 2 组 [1] · `Before every soccer game, my daughter always gets me to put her hair into a ponytail.` —— put her hair into a ponytail（into／in 都合法）
 - 2026-11-13 ✅ 学习日 复检第 4 组 [9] · `I just put my hair in a ponytail`
+- 2026-12-13 ✅ 复检第 2 组 [6] · `put my hair up in a ponytail`
 
 ### 542 · **backstory**（背景故事：一个人／角色在眼下这件事之前的经历；⛔ background story）
 类型 词汇 ｜ 新建 2026-10-25
-状态 连对2 连错0 上次2026-11-13 ｜ **🎓 已毕业 2026-10-27** ｜ 题型 整句
+状态 连对2 连错0 上次2026-12-13 ｜ **🎓 已毕业 2026-10-27** ｜ 题型 整句
 
 **问题是什么**
 **backstory** ＝ 一个人、一个角色"之前发生过什么"的那段经历（一个词）：`the villain's backstory` · `Every contestant has a sad backstory.` · `The show spends ages on their backstories.`
@@ -21993,6 +22048,7 @@ background story 能懂，但"背景故事"英语有现成的一个词 backstory
 - 2026-10-27 ✅ 付息日 在池第 1 组 [2] · `Every character in this game has their own detailed backstory.` —— their own backstory ✓。连对 1 → 2 ⇒ 🎓 毕业
 - 2026-11-02 ✅ 学习日 复检第 2 组 [2] · `The novel's first three chapters focus entirely on the main character's backstory, …` —— backstory
 - 2026-11-13 ✅ 学习日 复检第 4 组 [10] · `That side character's backstory`
+- 2026-12-13 ✅ 复检第 2 组 [7] · `sharing a bit of the guest's backstory`
 
 ### 543 · **bumper-to-bumper**（车一辆挨一辆、堵成长龙：The traffic was bumper-to-bumper.）
 类型 词组 ｜ 新建 2026-10-25 ｜ ⭐ 她点名要背
@@ -22063,7 +22119,7 @@ background story 能懂，但"背景故事"英语有现成的一个词 backstory
 
 ### 545 · **quarter-final**（四分之一决赛：八强赛；the quarter-finals）
 类型 词汇 ｜ 新建 2026-10-25 ｜ ⭐ 她点名要学
-状态 连对2 连错0 上次2026-11-13 ｜ **🎓 已毕业 2026-10-27** ｜ 题型 词组
+状态 连对2 连错0 上次2026-12-13 ｜ **🎓 已毕业 2026-10-27** ｜ 题型 词组
 
 **问题是什么**
 **quarter-final** ＝ 四分之一决赛（还剩八个队／八个人的那一轮，中文常说八强赛）；那一轮有四场 ⇒ 常用复数 **the quarter-finals**（也写 quarterfinals）：`knocked out in the quarter-finals` · `make it to the quarter-finals`。
@@ -22094,6 +22150,7 @@ background story 能懂，但"背景故事"英语有现成的一个词 backstory
 - 2026-10-27 ✅ 付息日 在池第 1 组 [5] · `the women's singles quarter-finals at the Tennis Open` —— quarter-finals ✓。连对 1 → 2 ⇒ 🎓 毕业
 - 2026-11-02 ✅ 学习日 复检第 2 组 [5]a · `the quarter-finals of the college debate competition` —— quarter-finals
 - 2026-11-13 ✅ 学习日 复检第 4 组 [1] 打包 c · `the quarterfinals of the school basketball tournament`
+- 2026-12-13 ✅ 复检第 2 组 [4]b · `the Champions League quarterfinals`
 
 ### 546 · **find a middle ground**（找个折中、两头之间取中间；strike 常配 a balance／a happy medium）
 类型 搭配 ｜ 新建 2026-10-25 ｜ ⭐ 她点名要学
@@ -22131,7 +22188,7 @@ background story 能懂，但"背景故事"英语有现成的一个词 backstory
 
 ### 547 · **like-minded**（志同道合的、想法爱好一样的：like-minded people）
 类型 词汇 ｜ 新建 2026-10-25 ｜ ⭐ 她点名要学
-状态 连对2 连错0 上次2026-11-13 ｜ **🎓 已毕业 2026-10-27** ｜ 题型 词组
+状态 连对2 连错0 上次2026-12-13 ｜ **🎓 已毕业 2026-10-27** ｜ 题型 词组
 
 **问题是什么**
 **like-minded** ＝ 兴趣、想法、立场一样的（放在人前面）：`like-minded people` · `meet like-minded friends` · `a group of like-minded fans`。
@@ -22161,6 +22218,7 @@ background story 能懂，但"背景故事"英语有现成的一个词 backstory
 - 2026-10-27 ✅ 付息日 在池第 1 组 [7] · `those like-minded running buddies in the running club` —— like-minded ✓。连对 1 → 2 ⇒ 🎓 毕业
 - 2026-11-02 ✅ 学习日 复检第 2 组 [5]b · `like-minded coworkers in the company's photography club` —— like-minded
 - 2026-11-13 ✅ 学习日 复检第 4 组 [1] 打包 d · `those like-minded friends I met in the guitar club`
+- 2026-12-13 ✅ 复检第 2 组 [4]c · `those like-minded hiking buddies`
 
 ### 548 · **old-fashioned**（老式的、旧款的：an old-fashioned cash register；⛔ legacy）
 类型 词汇 ｜ 新建 2026-10-26
@@ -22197,7 +22255,7 @@ background story 能懂，但"背景故事"英语有现成的一个词 backstory
 
 ### 549 · **at one's desk**（办公室的"工位" ＝ desk：sat at her desk；⛔ station）
 类型 词汇 ｜ 新建 2026-10-26
-状态 连对2 连错0 上次2026-11-13 ｜ **🎓 已毕业 2026-10-30** ｜ 题型 词组
+状态 连对2 连错0 上次2026-12-13 ｜ **🎓 已毕业 2026-10-30** ｜ 题型 词组
 
 **问题是什么**
 办公室里的"工位" ＝ **desk**（每人一张的那张办公桌）：`sit at my desk` · `eat lunch at my desk` · `She's not at her desk.`（她不在工位上）。
@@ -22227,6 +22285,7 @@ background story 能懂，但"背景故事"英语有现成的一个词 backstory
 - 2026-10-30 ✅ 学习日 在池第 1 组 [2] · `that desk of mine in the open office that I went back to when the boss passed by` —— that desk of mine ✓（"赶紧"漏译只进 diff-2）。连对 1 → 2 ⇒ 🎓 毕业
 - 2026-11-03 ✅ 付息日 a2 段复检第 3 组 [2]a · `my new desk after the company moved into the new location` —— my new desk
 - 2026-11-13 ✅ 学习日 复检第 4 组 [1] 打包 e · `my desk piled high with paperwork`
+- 2026-12-13 ✅ 复检第 2 组 [4]d · `the workstation I came back from a business trip to find a coworker had taken over` —— workstation 合法（正文已写明），没落 station
 
 ### 550 · **lay out ＋ 一套东西**（把计划／来龙去脉一条条摆出来讲清楚：lay out the backstory）
 类型 词组 ｜ 新建 2026-10-26 ｜ ⭐ 她点名要学
@@ -22263,7 +22322,7 @@ background story 能懂，但"背景故事"英语有现成的一个词 backstory
 
 ### 551 · **villain**（反派、坏人角色：play the villain）
 类型 词汇 ｜ 新建 2026-10-26 ｜ ⭐ 她点名要背
-状态 连对2 连错0 上次2026-11-13 ｜ **🎓 已毕业 2026-10-30** ｜ 题型 词组
+状态 连对2 连错0 上次2026-12-13 ｜ **🎓 已毕业 2026-10-30** ｜ 题型 词组
 
 **问题是什么**
 **villain** ＝ 故事里跟主角作对的坏人、反派：`the villain of the movie` · `He always plays the villain.` · `the villain's backstory`。
@@ -22293,6 +22352,7 @@ background story 能懂，但"背景故事"英语有现成的一个词 backstory
 - 2026-10-30 ✅ 学习日 在池第 1 组 [4] · `that main villain in the animated show who keeps trying to capture the princess` —— villain ✓。连对 1 → 2 ⇒ 🎓 毕业
 - 2026-11-03 ✅ 付息日 a2 段复检第 3 组 [2]b · `the big villain who gets busted in the end of the action movie` —— villain；同一处 busted ⇒ 新建 #590，in the end of ⇒ 新建 #591
 - 2026-11-13 ✅ 学习日 复检第 4 组 [1] 打包 f · `that sneaky main villain in the kung fu movie`
+- 2026-12-13 ✅ 复检第 2 组 [4]e · `the villain in a kids' play`
 
 ### 552 · **crouch down**（蹲下：crouch down to tie my shoelaces）
 类型 词组 ｜ 新建 2026-10-26 ｜ ⭐ 她点名要学
@@ -27032,7 +27092,7 @@ around 在这里不是"周围"，是"有这些人在场的时候"。
 
 ### 691 · **stash away ＋ 钱／东西**（偷偷藏起来、一点点攒着：stash away money · a secret stash）
 类型 词组 ｜ 新建 2026-11-22 ｜ ⭐ 她点名要学
-状态 连对2 连错0 上次2026-11-28 ｜ 题型 整句 ｜ **🎓 已毕业 2026-11-25**
+状态 连对2 连错0 上次2026-12-13 ｜ 题型 整句 ｜ **🎓 已毕业 2026-11-25**
 
 **问题是什么**
 **stash away** ＋ 钱／东西 ＝ 偷偷藏起来、背着人一点点攒着：`He's been stashing away money for years.`；away 可以放在宾语后面：`stash some cash away`；只说 stash 也行：`She stashed the candy in her drawer.`
@@ -27062,6 +27122,7 @@ around 在这里不是"周围"，是"有这些人在场的时候"。
 - 2026-11-23 ✅ 付息日 在池第 1 组 [7] · `My son stashed away all his Chinese New Year red envelope money in a shoebox under his bed.` —— 连错 1 → 连对 1；下次点名降回 stash
 - 2026-11-25 ✅ 学习日 在池第 1 组 [4] · `My mom always stashes away her secret money inside old books.`
 - 2026-11-28 ✅ 付息日 复检第 3 组 [1] · `My dad stashed away a few bottles of good wine in the garage`
+- 2026-12-13 ✅ 复检第 2 组 [2] · `stash the spare change she saved up inside the rice jar`
 
 ### 692 · **brighten up ＋ 地方**（植物、花、装饰让屋子好看、有生气：Plants really brighten up a room.）
 类型 词组 ｜ 新建 2026-11-22
@@ -28309,7 +28370,7 @@ everyday food 是题干里的类别词，不是能 grab 的一样东西；eat fa
 
 ### 730 · **your recommendations**（推荐列表、给你推荐的那一栏；⛔ recommended list）
 类型 词汇 ｜ 新建 2026-12-03
-状态 连对2 连错0 上次2026-12-07 ｜ **🎓 已毕业 2026-12-07** ｜ 题型 整句
+状态 连对2 连错0 上次2026-12-13 ｜ **🎓 已毕业 2026-12-07** ｜ 题型 整句
 
 **问题是什么**
 购物网站／视频网站上"给你推荐的那一栏"英语就叫 **your recommendations**：`I saw it in my recommendations.` · `It showed up in my recommendations.`
@@ -28337,3 +28398,36 @@ recommended list 是"推荐列表"直译，可懂但英语不这么叫 ⇒ ⚠�
 - 2026-12-03 ❌ 首犯 · 学习日 ③ 重答 bank:1086 S5 · ⚠️ 建号 · 原话 `Or you spot an outfit in your recommended list`
 - 2026-12-06 ✅ 学习日 在池第 1 组 [10] · `I found a cooking channel in my YouTube recommendations.` —— recommendations。连错 1 → 连对 1
 - 2026-12-07 ✅ 在池第 1 组 · `my younger sister has been constantly coming across all kinds of cat videos in her Bilibili recommendations`
+- 2026-12-13 ✅ 复检第 2 组 [1] · `through my Spotify recommendations`
+
+### 731 · **clingy**（黏人：a clingy dog／cat／kid）
+类型 词汇 ｜ 新建 2026-12-10 ｜ ⭐ 她点名要学
+状态 连对2 连错0 上次2026-12-13 ｜ **🎓 已毕业 2026-12-13** ｜ 题型 整句
+
+**问题是什么**
+**clingy** ＝ 黏人、老缠着你、离不开你（宠物／小孩／伴侣都能用），常带一点"有点烦"的味道：`My cat is super clingy.` · `a clingy toddler`
+同一格里的邻居（别串）：🎓#442 affectionate（亲人、爱亲近，纯褒义）· cuddly（抱起来软乎乎、爱被抱）
+判据一句话：想说"老跟着你、离不开你"⇒ clingy；只是"亲人、爱蹭"⇒ affectionate。
+★ 题型判整句：中文"黏人"能落到 clingy／affectionate／needy 一串，词组题又不许给英文提示 ⇒ 整句 ＋ 正向点名（同 🎓#683 等她点名学的词先例）。
+★ 与 🎓#442 题面互斥：本条题面落"跟着你、离不开你"，#442 落"亲人、一进门就蹭"。
+
+**怎么发现的**
+2026-12-10 学习日 复检第 3 组 [10]（#118 题面"只有真正养过狗，你才知道它们有多黏人。"）· 原话
+`Only when you've actually owned a dog do you realize how clingy(这个词学下) they can be.`
+她写对了 clingy，但自己标「这个词学下」⇒ §2③ 她说要学 ⇒ 建号，判 ❌（同 #683 #675 #679 先例）。
+判重三步：
+　① 目标形式 dedup "clingy" ⇒ 🎓#442 affectionate（正文邻居说明里提到 clingy、历史里出现过）⇒ 否，那条的目标词是 affectionate，不是 clingy；🎓#486 one … another（只是旧答原话里出现 clingy）⇒ 否，目标是 one／another 句型
+　② 中文 dedup "黏人" ⇒ 只命中 🎓#442（正文字样）⇒ 否，理由同上；"粘人" ⇒ 零命中
+　③ 保留新建（⛔ 建号当天不测）
+
+**我错在哪**
+她的：写对了 `how clingy they can be`，但词不在手边（自己标学下）　　目标：同她原句
+找法：说到"黏人、老跟着你"⇒ clingy。
+
+**题面**
+"我家的猫特别黏人，我走到哪儿它就跟到哪儿。"（"黏人"用 **clingy** 说）
+★ 目标形式（教练看，⛔ 不进发题稿）：My cat is super clingy—it follows me everywhere I go.
+
+- 2026-12-10 ❌ 首犯 · 学习日 复检第 3 组 [10]（#118 题里）· 她标「这个词学下」· 原话 `how clingy they can be`
+- 2026-12-12 ✅ 学习日 在池第 1 组 [3] · `My cat is super clingy—she follows me around wherever I go.`
+- 2026-12-13 ✅ 在池第 1 组 · `he's super clingy with his mom`

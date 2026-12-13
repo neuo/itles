@@ -298,51 +298,6 @@
 - 2026-10-08 ⚪ 付息日 a 段在池第 1 组 [7]（#418 题里）· `She was sitting on the idea for this novel for ten years` —— 后面挂着 for ten years ⇒ had been sitting；形态类只记录
 - 2026-11-06 ⚪ 学习日 ③ 重答 bank:489 S4 · `If cars just run red lights whenever they feel like it, the intersection gets totally jammed up and nobody could move.` —— 一般规律真实条件，gets 用对、could 滑（→ can）；同句做对过现在时 ⇒ §3.4 只记 ⚪
 
-### 46 · 主语复数，表语也要复数（hobbies are things you choose）
-类型 语法 ｜ 旧号 B68
-状态 连对1 连错0 上次2026-12-12 未毕业 ｜ **回潮 2026-12-10**（09-09 毕业 → 12-10 学习日 复检第 3 组 [7] `All this old furniture is things my grandma left behind.`：不可数单数主语配复数表语 things，撤销毕业、连对清零）｜ 题型 整句
-
-**问题是什么**
-**主语复数，表语也要复数**：hobbies **are things** you choose —— 表语用**名词**说。
-同一格里的邻居（别串）：`hobbies are what you choose` 完全合法，但它把表语换成了 what 从句、绕开考点
-⇒ 题面正向点名表语那个名词的原形 thing，复数留给她自己变。
-判据一句话：主语是复数 ⇒ 表语那个名词也得是复数（things，不是 thing）。
-
-**怎么发现的**
-旧 B 表迁移（B68，2026-08-18），原始触发原话未存；最早记录 2026-08-11 ❌。
-2026-08-16 ◎ 加"事"想逼出名词位、无效；2026-08-17 ◎ 她照样合法绕开（hobbies are what you choose）→ 改点名。
-2026-08-19 ✅ 点名 · `hobbies are things you choose, but the job isn't`（复数表语 ＋ 名词位，一次到位）⇒ 08-20 毕业。
-2026-09-05 ❌ 复检 · `hobbies are what you choose youself, but jobs are not.` —— 用了 what 从句、考位没测到 ⇒ **回潮**。
-2026-09-07 ✅ `Hobbies are things you choose youself, but jobs aren't`；2026-09-09 ⚡ 自评免测 ⇒ 第二次毕业。
-
-**我错在哪**
-她的：`hobbies are what you choose youself, but jobs are not.`（2026-09-05 复检）
-正确：`Hobbies are things you choose yourself, but jobs are not.`
-找法：主语一复数，表语那个名词就跟着复数；⛔ 别拿 what 从句把名词位躲掉。
-
-**题面**
-"我这些爱好都是我自己选的事，上班可不是。"（"事"用 **thing** 说）
-
-- 2026-08-11 ❌
-- 2026-08-12 ✅
-- 2026-08-16 ◎ 加"事"想逼出名词位，无效
-- 2026-08-17 ◎ 她照样合法绕开（hobbies are what you choose）→ 改点名
-- 2026-08-19 ✅ 点名 · `hobbies are things you choose, but the job isn't`（复数表语＋名词位，一次到位）
-- 2026-09-05 ❌ 复检 · a2 第 2 组（09-05 判定 · 09-07 补记入档）· 题面点名"表语用名词说，不用 what 从句"，
-  她用了 what 从句 ⇒ 考位没测到
-  原句 `hobbies are what you choose youself, but jobs are not.`
-  最小改 `Hobbies are things you choose yourself, but jobs are not.`
-- 2026-09-07 ✅ 复检 · 第 3 组 · `Hobbies are things you choose youself, but jobs aren't`
-  —— 主语复数 ⇒ 表语也复数（things），⛔ 没再用 what 从句（09-05 掉的正是这一格）；youself 拼写不算错
-- 2026-09-09 ⚡ 自评免测 · 在池第 1 组（她原话："这 10 个题直接过吧，算对"）
-- 2026-09-15 ⚡ 自评免测 · 复检第 3 组（她原话："除了 7 全都直接过"）
-- 2026-09-27 ⚡ 自评免测 · 复检第 2 组（她原话："2.d 忘了，其他直接过"）
-- 2026-09-29 📝 题面整改（§6 换场景 ＋ 正向点名）
-  去掉"不用 what 从句"负向写法，改成点名表语名词的原形 thing，复数留给她；换成"我这些爱好"场景
-- 2026-10-16 ✅ 复检 · 学习日 复检第 4 组 [6] · `These old photos are things I could never bring myself to(这个词组学下) throw away.` —— These old photos are things（bring myself to 她标学下 ⇒ 新建 #494）。🎓 rc2 → rc3
-- 2026-12-10 ❌ 复检第 3 组 [7] · `All this old furniture is things my grandma left behind.` —— 不可数单数主语配复数表语 ⇒ **回潮**（最小改 `All these old pieces of furniture are things my grandma left behind.`；主语留 furniture 就说 `is stuff`）
-- 2026-12-12 ✅ 学习日 在池第 1 组 [2] · `These apps on my phone are things I rely on every single day.`
-
 ### 56 · visual effects 恒复数；可数名词单数必须带限定词
 类型 语法 ｜ 旧号 B79
 状态 连对1 连错0 上次2026-08-17 未毕业 ｜ **形态类·不召回** ｜ ⚪ **只记录·不出题**（她 2026-08-27 定："标记下就行了，不出题，只记录"）｜ 题型 整句
@@ -753,40 +708,9 @@ others ＝ **代词**（＝ other people／other ones），单独站着时用它
 - 2026-09-15 📝 产出验机制取消 ⇒ 题型格回默认「整句」；形态类标记与状态行其余各格一律不动，仍⛔不进召回队列（行为零变化）
 - ⇒ 形态类：⛔ 永不出题（§3.4①），以后在任何地方掉了只追加一行 ⚪
 
-### 731 · **clingy**（黏人：a clingy dog／cat／kid）
-类型 词汇 ｜ 新建 2026-12-10 ｜ ⭐ 她点名要学
-状态 连对1 连错0 上次2026-12-12 未毕业 ｜ 题型 整句
-
-**问题是什么**
-**clingy** ＝ 黏人、老缠着你、离不开你（宠物／小孩／伴侣都能用），常带一点"有点烦"的味道：`My cat is super clingy.` · `a clingy toddler`
-同一格里的邻居（别串）：🎓#442 affectionate（亲人、爱亲近，纯褒义）· cuddly（抱起来软乎乎、爱被抱）
-判据一句话：想说"老跟着你、离不开你"⇒ clingy；只是"亲人、爱蹭"⇒ affectionate。
-★ 题型判整句：中文"黏人"能落到 clingy／affectionate／needy 一串，词组题又不许给英文提示 ⇒ 整句 ＋ 正向点名（同 🎓#683 等她点名学的词先例）。
-★ 与 🎓#442 题面互斥：本条题面落"跟着你、离不开你"，#442 落"亲人、一进门就蹭"。
-
-**怎么发现的**
-2026-12-10 学习日 复检第 3 组 [10]（#118 题面"只有真正养过狗，你才知道它们有多黏人。"）· 原话
-`Only when you've actually owned a dog do you realize how clingy(这个词学下) they can be.`
-她写对了 clingy，但自己标「这个词学下」⇒ §2③ 她说要学 ⇒ 建号，判 ❌（同 #683 #675 #679 先例）。
-判重三步：
-　① 目标形式 dedup "clingy" ⇒ 🎓#442 affectionate（正文邻居说明里提到 clingy、历史里出现过）⇒ 否，那条的目标词是 affectionate，不是 clingy；🎓#486 one … another（只是旧答原话里出现 clingy）⇒ 否，目标是 one／another 句型
-　② 中文 dedup "黏人" ⇒ 只命中 🎓#442（正文字样）⇒ 否，理由同上；"粘人" ⇒ 零命中
-　③ 保留新建（⛔ 建号当天不测）
-
-**我错在哪**
-她的：写对了 `how clingy they can be`，但词不在手边（自己标学下）　　目标：同她原句
-找法：说到"黏人、老跟着你"⇒ clingy。
-
-**题面**
-"我家的猫特别黏人，我走到哪儿它就跟到哪儿。"（"黏人"用 **clingy** 说）
-★ 目标形式（教练看，⛔ 不进发题稿）：My cat is super clingy—it follows me everywhere I go.
-
-- 2026-12-10 ❌ 首犯 · 学习日 复检第 3 组 [10]（#118 题里）· 她标「这个词学下」· 原话 `how clingy they can be`
-- 2026-12-12 ✅ 学习日 在池第 1 组 [3] · `My cat is super clingy—she follows me around wherever I go.`
-
 ### 732 · **zone out**（走神、发呆；⛔ drift off ＝ 迷迷糊糊睡着）
 类型 词组 ｜ 新建 2026-12-12
-状态 连对0 连错0 上次— 未毕业 ｜ 题型 整句
+状态 连对1 连错0 上次2026-12-13 未毕业 ｜ 题型 整句
 
 **问题是什么**
 **zone out** ＝ 走神、发呆、人在心不在（注意力飘走，人还醒着）：`I totally zoned out in the meeting.` · `Students zone out in class.`
@@ -812,10 +736,11 @@ others ＝ **代词**（＝ other people／other ones），单独站着时用它
 ★ 目标形式（教练看，⛔ 不进发题稿）：I zoned out halfway through my boss's talk, so I didn't even hear his question.
 
 - 2026-12-12 新建 · 学习日 在池第 1 组 [1]（#2 题里）· 原话 `much more likely to drift off in class`
+- 2026-12-13 ✅ 在池第 1 组 · `I totally zoned out`
 
 ### 733 · **bench players**（替补球员；坐替补席 ＝ be on the bench）
 类型 词组 ｜ 新建 2026-12-12 ｜ ⭐ 她点名要学
-状态 连对0 连错1 上次2026-12-12 未毕业 ｜ 题型 整句
+状态 连对1 连错0 上次2026-12-13 未毕业 ｜ 题型 整句
 
 **问题是什么**
 **bench players** ＝ 替补球员（板凳球员）：`The coach finally put in the bench players.`
@@ -842,10 +767,11 @@ others ＝ **代词**（＝ other people／other ones），单独站着时用它
 ★ 目标形式（教练看，⛔ 不进发题稿）：The starters were resting today, so the coach let the bench players play the whole game.
 
 - 2026-12-12 ❌ 首犯 · 学习日 复检第 3 组 [3]（#685 题里）· 她标「背一下」· 原话 `Those bench（背一下) players`
+- 2026-12-13 ✅ 在池第 1 组 · `the coach let the bench players play the whole game`
 
 ### 734 · **get stuck between floors**（电梯卡在两层之间；⛔ stopped mid-air）
 类型 词组 ｜ 新建 2026-12-12
-状态 连对0 连错0 上次— 未毕业 ｜ 题型 整句
+状态 连对1 连错0 上次2026-12-13 未毕业 ｜ 题型 整句
 
 **问题是什么**
 电梯"停在半空／卡住了"＝ **get stuck between floors**（卡在两层楼之间）：`The elevator got stuck between floors.`
@@ -871,6 +797,64 @@ others ＝ **代词**（＝ other people／other ones），单独站着时用它
 ★ 目标形式（教练看，⛔ 不进发题稿）：The elevator at work got stuck between the seventh and eighth floors yesterday, and we were trapped for half an hour.
 
 - 2026-12-12 新建 · 学习日 复检第 4 组 [5]（#329 题里）· 原话 `The elevator suddenly stopped mid-air`
+- 2026-12-13 ✅ 在池第 1 组 · `Our office elevator got stuck between floors yesterday`
+
+### 735 · **variety show**（综艺节目；⛔ 别串 reality show／talk show）
+类型 词汇 ｜ 新建 2026-12-13
+状态 连对0 连错0 上次— 未毕业 ｜ 题型 词组
+
+**问题是什么**
+中文"综艺／综艺节目" ＝ **variety show**（明星做游戏、聊天、表演、搞笑的娱乐节目）：`a popular variety show` · `She's on a variety show this weekend.`
+同一格里的邻居（别串）：reality show（真人秀：拍真实生活、比赛淘汰）· talk show（访谈节目）· game show（答题闯关、有奖品）
+判据一句话：明星轮着上、做游戏、表演搞笑 ⇒ variety show；拍真实生活、有淘汰 ⇒ reality show。
+
+**怎么发现的**
+2026-12-13 学习日 复检第 2 组 [7]（#542 题面"这个综艺每期都会先讲一段嘉宾的背景故事。"）· 原话
+`Every episode of this variety show（综艺学下) starts off by sharing a bit of the guest's backstory.`
+考点 backstory ✅（#542 照记）；她在 variety show 后面标「综艺学下」⇒ 她点名要学（§2③）⇒ 建号。
+判重三步：
+　① 目标形式 dedup "variety show"／"reality show"／"talk show"／"TV show" ⇒ 零命中（TV show 只命中 🎓#428 be featured in，否：考点是"被刊登"）
+　② 中文 dedup "综艺" ⇒ 零命中；"节目" ⇒ 🎓#428 #436 #449 #542 ⇒ 都只是题面里出现"节目"二字，考点分别是 be featured in／downstairs from／knocked out／backstory ⇒ 否
+　③ 保留新建（⛔ 建号当天不测）
+
+**我错在哪**
+她的：variety show（写对了，但标了「学下」＝ 不是自己稳稳调出来的）　　目标：variety show
+找法：说到"综艺"先落 variety show，再问一句——是拍真实生活的吗？是 ⇒ reality show。
+
+**题面**
+"周末晚上全家一起看的那档综艺节目"（明星做游戏、聊天、搞笑的那种电视节目）
+★ 目标形式（教练看，⛔ 不进发题稿）：the variety show the whole family watches on weekend nights
+
+- 2026-12-13 新建 · 学习日 复检第 2 组 [7]（#542 题里）· 她标「综艺学下」· 原话 `Every episode of this variety show（综艺学下) starts off by sharing a bit of the guest's backstory.`
+
+### 736 · **take sth seriously**（重视、把…当回事；⛔ treat sth seriously 少说）
+类型 搭配 ｜ 新建 2026-12-13
+状态 连对0 连错1 上次2026-12-13 未毕业 ｜ 题型 整句
+
+**问题是什么**
+"重视、当回事、当真" ＝ **take sth seriously**（宾语夹在中间）：`take security seriously` · `He never takes my advice seriously.` · `Don't take it so seriously.`（别太当真）
+同一格里的邻居（别串）：treat sb/sth **with** respect／care（treat 后面挂 with ＋ 态度名词）· take sth to heart（往心里去、介意）
+判据一句话：说"重视／当回事／当真"⇒ take … seriously；说"用某种态度对待"⇒ treat … with ＋ 名词。
+★ treat … seriously 语法成立但偏书面、口语里少说 ⇒ 档位 ⚠️，不是 ❌。
+
+**怎么发现的**
+2026-12-13 学习日 ③ 重答 bank:490（P3 · What are the rules people should obey at work?）· 原话
+`you have to test a system before launching it, and always treat security issues seriously.`
+diff-2 ⚠️：固定搭配是 take security issues seriously ⇒ §3.2b 能学的表达（搭配）⇒ 建号（同 #549 先例：diff-2 ⚠️ 建号记 ❌ 首犯）。
+判重三步：
+　① 目标形式 dedup "seriously" ⇒ 🎓#282 take ownership · 🎓#647 be sick of ⇒ 都只是历史句里出现 seriously，考点分别是 ownership／sick of ⇒ 否
+　② 中文 dedup "当回事" ⇒ 除本条外只命中 🎓#282（历史句"把自己的事当回事"）⇒ 否：#282 的目标是 take ownership（自己扛起来），不是"重视"
+　③ 保留新建（⛔ 建号当天不测）
+
+**我错在哪**
+她的：always **treat** security issues seriously　　更地道：always **take** security issues seriously
+找法：说出 treat … seriously 先停一下 —— 意思是"重视／当回事"吗？是就换成 take。
+
+**题面**
+"我爸血压高，可他从来不把医生的话当回事。"（"当回事"用 **take** 说）
+★ 目标形式（教练看，⛔ 不进发题稿）：My dad has high blood pressure, but he never takes the doctor's advice seriously.
+
+- 2026-12-13 ❌ 首犯 · 学习日 ③ 重答 bank:490 · diff-2 ⚠️ · 原话 `always treat security issues seriously` ⇒ 更好版 take security issues seriously
 
 ## 迁移说明（2026-08-18）
 

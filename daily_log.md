@@ -8018,3 +8018,19 @@ c 段两件已排好：**#261 按 §3.2c③ 单拆顽固成员 action** · 09-05
 **校验**：`check --all` ERROR 0（存量提示 16）｜ `deliver`（全节 ＋ 复检节）ERROR 0 ｜ `migrate` 1⇄0
 
 **下一场 ＝ 周期 21 · L3**：pick --type learn；② lookback --pending（bank:285）；④ redo 第 1 行
+
+## 2026-12-13（周日）· 口语 L3（周期 21 第 3 个学习日）
+
+**数字**（全部 `lab.py stats`／`count`）：全档 712 ＝ problems.md 15 ＋ graduated.md 697 ｜ 🎓 697 ｜ 未毕业 15 ｜ 可出题 5 ｜ ⚡ 累计 263 条、掉过 20 ｜ 重答队列 68 道 / 未重答过 24 道
+
+- 在池 1 组 5 题 / 5 条：**✅5** ⇒ **毕业 2**（#46 复数表语 · #731 clingy）；#732 #733 #734 连对 1
+- 复检 2 组（1 ＋ 下溢 2，pick 只排出 2 组）12 题 / 16 条：**✅16 ❌0**
+- ② 回看 bank:285
+- ③ 重答 bank:490（首答 09-01）：0 真错（09-01 是 1 ❌ login in ＋ 2 ⚪）；结构 通用 → 为什么 → 本行业 → 来源；退步 = 线上事故那个例子和机制句丢了
+- 新建 2：#735 variety show（她标「综艺学下」）· #736 take sth seriously（treat … seriously）
+
+**教练犯规**：#736 判重先写「未单独跑」再补跑改正 ｜ ④ 逐维度比是按 12-12 教训补的
+
+**校验**：`check --all` ERROR 0（存量提示 16）｜ `deliver`（全节 ＋ 复检节）ERROR 0 ｜ `migrate` 2⇄0
+
+**下一场 ＝ 周期 21 · R（付息日）**：pick --type review；⓪ lookback --cycle；d 段 redo
