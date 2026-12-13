@@ -1,6 +1,6 @@
 {
   "n": 13,
-  "date": null,
+  "date": "2026-12-13",
   "stage": "P",
   "newRule": "P6",
   "note": "复检和练习都不提示每题用哪条规则。题面写成「原词 + 后缀」的，大写的是原词重读的音节；括号里写的是这个词在这里的词性。选读音的题，选项里 ˈ 标在哪个音节前面，哪个音节就重读，重音是给好的；选拼写的题，先点「听」。",
@@ -64,5 +64,16 @@
       "options": ["ˈtaɪ.dl", "ˈtɪ.dl"], "answer": 1, "ipa": "ˈtaɪ.dl", "rule": "P6",
       "explain": "切成 ti-dal：重读的 ti 以元音结尾，是开音节 → i 读长音 aɪ。" }
   ],
-  "review": null
+  "review": {
+    "done": true,
+    "items": {
+      "r3": { "note": "她选 tʃ，正确 k：archaic 带希腊词根 arch(i)-（古、首），和 architect 一样读 k。两种可能：多半是 P2 正文的例外里写了「arch 单独读 tʃ」，看到 arch 就想到了这个；也可能没认出 arch- 是希腊词根，就按默认读了 tʃ。待她确认（见反馈里的问题）。P2 三次复检里错的都是靠词根认的词（orchid、archaic），靠拼写记号的 chr-、chl- 两次都对了。" }
+    },
+    "summary": [
+      "复检 8/9，练习 10/10。",
+      "新规则 P6 六题全对，开音节读长音，包括 lu-nar 在 l 后面读 uː。上次忘了的 S6 三题全对；S1 的 Canadian 也没跟着原词重音走。唯一一道错在 P2：archaic 选了 tʃ。",
+      "判别办法：arch 单独成词（拱）和日常词 archer 读 tʃ；学术词里的 arch(i)-（architect、archive、archaic）是希腊词根，读 k。"
+    ],
+    "qa": []
+  }
 }

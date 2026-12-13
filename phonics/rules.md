@@ -29,7 +29,7 @@
 | P3 | ph 读 f；gh 在词首读 ɡ，其余默认不发音，只有 ough、augh 里可能读 f | phone · ghost · laugh · night | 第 10 次 |
 | P4 | 闭音节（元音后面有辅音收尾）读短音，y 和 i 一样读 ɪ（重点） | hot · cup · gym | 第 11 次 |
 | P5 | 元音 + 辅音 + 不发音的 e 读长音，y 和 i 一样读 aɪ（重点） | time · type · huge | 第 12 次 |
-| P6 | 开音节（元音在音节末尾）默认读长音（重点） | tiger · paper · music | 未讲 |
+| P6 | 开音节（元音在音节末尾）默认读长音（重点） | tiger · paper · music | 第 13 次 |
 | P7 | 成对的拼写定长短：双写辅音、-dge、-tch、-ck 前读短音；单写辅音、-ge、-ke 前读长音（重点） | dinner / diner · bridge / page | 未讲 |
 | P8 | 词尾的 y：单音节词读 aɪ，多音节词读 i（重点） | my · happy | 未讲 |
 | P9 | 常见元音组合：ai / ay → eɪ · ee / ea → iː · oa → əʊ · ie / igh → aɪ | rain · see · boat · pie | 未讲 |
@@ -424,7 +424,7 @@ ecoNOMically：剥掉 -ly 剩 economical，-ical 是 S1 的后缀 → 重读 NOM
 **为什么**：英语本土的 ch 一直读 `tʃ`。希腊语里有个 `k` 音的字母，拉丁语转写成 ch，英语照搬了拼写，读音还是 `k`。法语的 ch 早年也读 `tʃ`，那时借进来的词（chair、chief）读 `tʃ`；后来法语变成读 `ʃ`，晚些借进来的词（chef、machine）就读 `ʃ`。
 
 **常见例外**：
-- 长得像但读法不同：chef `ʃef` 和 chief `tʃiːf` 都从法语来，chief 借得早，读 `tʃ`；arch `ɑːrtʃ` 单独读 `tʃ`，在 architect 里读 `k`。
+- 长得像但读法不同：chef `ʃef` 和 chief `tʃiːf` 都从法语来，chief 借得早，读 `tʃ`；arch `ɑːrtʃ`（拱）单独读 `tʃ`，从它来的日常词也读 `tʃ`（archer `ˈɑːrtʃər`）；学术词里的 arch(i)- 是希腊词根，读 `k`：architect · archive `ˈɑːrkaɪv` · archaeology `ˌɑːrkiˈɑːlədʒi`。
 - choir `ˈkwaɪər`：ch 读 `kw`，只能记。
 - ache `eɪk` 读 `k`，可它不是学术词，只能记。
 - 看着像法语词、却读 `tʃ` 的也有：avalanche `ˈævəlæntʃ`。
@@ -531,7 +531,7 @@ ecoNOMically：剥掉 -ly 剩 economical，-ical 是 S1 的后缀 → 重读 NOM
 - a_e 读 `æ`：have `hæv`。
 - gone `ɡɔːn`。
 
-### P6 · 开音节读长音
+### P6 · 开音节读长音（第 13 次讲）
 
 **规则**：元音在音节的**末尾**、后面没有辅音收尾（「开音节」），这个元音默认读**长音**，也就是字母本身的名字。和 P5 一样，只管重读音节。
 
