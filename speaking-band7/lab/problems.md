@@ -738,37 +738,6 @@ others ＝ **代词**（＝ other people／other ones），单独站着时用它
 - 2026-12-12 新建 · 学习日 在池第 1 组 [1]（#2 题里）· 原话 `much more likely to drift off in class`
 - 2026-12-13 ✅ 在池第 1 组 · `I totally zoned out`
 
-### 733 · **bench players**（替补球员；坐替补席 ＝ be on the bench）
-类型 词组 ｜ 新建 2026-12-12 ｜ ⭐ 她点名要学
-状态 连对1 连错0 上次2026-12-13 未毕业 ｜ 题型 整句
-
-**问题是什么**
-**bench players** ＝ 替补球员（板凳球员）：`The coach finally put in the bench players.`
-同一格里的邻居（别串）：be **on the bench** ＝ 坐在替补席上（没上场）· subs／substitutes ＝ 替补（换人时上场的那个）· starters ＝ 首发
-判据一句话：说"替补"这个身份 ⇒ bench players（或 subs）；说"坐替补席"这个位置 ⇒ on the bench。
-★ 与 🎓#685（on the sidelines）分工：那条是"在场边（没参与）"这个位置，本条是"替补"这个身份 ⇒ 两个表达。
-★ 题型判整句：中文"替补球员"能落到 bench players／subs／substitutes 一串，词组题又不许给英文提示 ⇒ 整句 ＋ 正向点名（同 #731 她点名学的词先例）。
-
-**怎么发现的**
-2026-12-12 学习日 复检第 3 组 [3]（#685 题面"那几个替补球员整个下半场都坐在场边。"）· 原话
-`Those bench（背一下) players sat on the sidelines for the entire second half.`
-她写对了 bench players，但自己标「背一下」⇒ §2③ 她说要学 ⇒ 建号，判 ❌（同 #731 #683 先例）。
-判重三步：
-　① 目标形式 dedup "bench" ⇒ 只命中 🎓#685 on the sidelines（正文邻居说明里提到 on the bench）⇒ 否，那条的目标是 sidelines，不是 bench
-　② 中文 dedup "替补" ⇒ 只命中 🎓#685（正文字样）⇒ 否，理由同上；补查 "substitute"／"subs" ⇒ 零命中
-　③ 保留新建（⛔ 建号当天不测）
-
-**我错在哪**
-她的：写对了 `bench players`，但词不在手边（自己标背一下）　　目标：同她原句
-找法：说到"替补"⇒ bench players；说到"坐替补席"⇒ on the bench。
-
-**题面**
-"今天主力都休息，教练让替补球员打了全场。"（"替补球员"用 **bench** 说）
-★ 目标形式（教练看，⛔ 不进发题稿）：The starters were resting today, so the coach let the bench players play the whole game.
-
-- 2026-12-12 ❌ 首犯 · 学习日 复检第 3 组 [3]（#685 题里）· 她标「背一下」· 原话 `Those bench（背一下) players`
-- 2026-12-13 ✅ 在池第 1 组 · `the coach let the bench players play the whole game`
-
 ### 734 · **get stuck between floors**（电梯卡在两层之间；⛔ stopped mid-air）
 类型 词组 ｜ 新建 2026-12-12
 状态 连对1 连错0 上次2026-12-13 未毕业 ｜ 题型 整句
@@ -801,7 +770,7 @@ others ＝ **代词**（＝ other people／other ones），单独站着时用它
 
 ### 735 · **variety show**（综艺节目；⛔ 别串 reality show／talk show）
 类型 词汇 ｜ 新建 2026-12-13
-状态 连对0 连错0 上次— 未毕业 ｜ 题型 词组
+状态 连对1 连错0 上次2026-12-14 未毕业 ｜ 题型 词组
 
 **问题是什么**
 中文"综艺／综艺节目" ＝ **variety show**（明星做游戏、聊天、表演、搞笑的娱乐节目）：`a popular variety show` · `She's on a variety show this weekend.`
@@ -826,10 +795,11 @@ others ＝ **代词**（＝ other people／other ones），单独站着时用它
 ★ 目标形式（教练看，⛔ 不进发题稿）：the variety show the whole family watches on weekend nights
 
 - 2026-12-13 新建 · 学习日 复检第 2 组 [7]（#542 题里）· 她标「综艺学下」· 原话 `Every episode of this variety show（综艺学下) starts off by sharing a bit of the guest's backstory.`
+- 2026-12-14 ✅ 在池第 1 组 · `that variety show the whole family watches together on weekend nights`
 
 ### 736 · **take sth seriously**（重视、把…当回事；⛔ treat sth seriously 少说）
 类型 搭配 ｜ 新建 2026-12-13
-状态 连对0 连错1 上次2026-12-13 未毕业 ｜ 题型 整句
+状态 连对1 连错0 上次2026-12-14 未毕业 ｜ 题型 整句
 
 **问题是什么**
 "重视、当回事、当真" ＝ **take sth seriously**（宾语夹在中间）：`take security seriously` · `He never takes my advice seriously.` · `Don't take it so seriously.`（别太当真）
@@ -855,6 +825,36 @@ diff-2 ⚠️：固定搭配是 take security issues seriously ⇒ §3.2b 能学
 ★ 目标形式（教练看，⛔ 不进发题稿）：My dad has high blood pressure, but he never takes the doctor's advice seriously.
 
 - 2026-12-13 ❌ 首犯 · 学习日 ③ 重答 bank:490 · diff-2 ⚠️ · 原话 `always treat security issues seriously` ⇒ 更好版 take security issues seriously
+- 2026-12-14 ✅ 在池第 1 组 · `he never takes what the doctor says seriously`
+
+### 737 · **by then**（到那时候——将来；⛔ back then 只指过去）
+类型 词组 ｜ 新建 2026-12-14
+状态 连对0 连错1 上次2026-12-14 未毕业 ｜ 题型 整句
+
+**问题是什么**
+**by then** ＝ 到（将来某个）那时候：`In ten years, the kids will be all grown up by then.` · `I'll be asking my son about whatever's popular by then.`
+同一格里的邻居（别串）：**back then** ＝ 当年、那时候（只指过去：`Back then, we didn't have smartphones.`）· at that time（过去将来都能用，偏书面）· then（单用也行：whatever's popular then）
+判据一句话：那个时间点在今天**之后** ⇒ by then；在今天**之前** ⇒ back then。
+★ 题型判整句：过去／将来只有在句子里才现形，孤立翻"到那时候"永远对 ⇒ 整句 ＋ 点名 then。
+
+**怎么发现的**
+2026-12-14 付息日 d 段重答 bank:831（P3 · When would old people ask young people for advice?）· 原话
+`though I guess in twenty years, I'll probably be asking my son about whatever's popular back then.`
+二十年后是将来，back then 只指过去 ⇒ ❌。
+判重三步：
+　① 目标形式 dedup "back then" ⇒ 🎓#309 must have · 🎓#724 makes me cringe ⇒ 都只是历史句里出现 back then，考点分别是推测过去／cringe ⇒ 否；dedup "by then" ⇒ 零命中
+　② 中文 dedup "那时候" ⇒ 🎓#309 #144 题面里的字样，考点分别是 must have／so…that ⇒ 否
+　③ 保留新建（⛔ 建号当天不测）
+
+**我错在哪**
+她的：whatever's popular **back** then　　正确：whatever's popular **by** then
+找法：说"那时候"先问一句 —— 过去还是将来？将来 ⇒ by then，⛔ 不带 back。
+
+**题面**
+"等我退休的时候，孩子们到那时候应该都成家了。"（"到那时候"用 **then** 说）
+★ 目标形式（教练看，⛔ 不进发题稿）：When I retire, the kids should all be married by then.
+
+- 2026-12-14 ❌ 首犯 · 付息日 d 段重答 bank:831 · 原话 `I'll probably be asking my son about whatever's popular back then`
 
 ## 迁移说明（2026-08-18）
 

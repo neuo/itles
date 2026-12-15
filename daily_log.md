@@ -8034,3 +8034,20 @@ c 段两件已排好：**#261 按 §3.2c③ 单拆顽固成员 action** · 09-05
 **校验**：`check --all` ERROR 0（存量提示 16）｜ `deliver`（全节 ＋ 复检节）ERROR 0 ｜ `migrate` 2⇄0
 
 **下一场 ＝ 周期 21 · R（付息日）**：pick --type review；⓪ lookback --cycle；d 段 redo
+
+## 2026-12-14（周一）· 口语 R（周期 21 付息日）
+
+**数字**（全部 `lab.py stats`／`count`）：全档 713 ＝ problems.md 15 ＋ graduated.md 698 ｜ 🎓 698 ｜ 未毕业 15 ｜ 可出题 5 ｜ ⚡ 累计 263 条、掉过 20 ｜ 重答队列 68 道 / 未重答过 23 道
+
+- a 在池 1 组 3 题 / 3 条：**✅3** ⇒ **毕业 1**（#733 bench players）；#735 #736 连对 1
+- ⓪ 回看 bank:254 · bank:285 · bank:490
+- a2 复检 4 组（配额 3 ＋ 下溢 4，到期只够排 4 组）36 题 / 37 条：**✅37 ❌0**
+- c 段：无合并；种子补点名 #656 #699 #346（三处她合法绕开考点）
+- d 段重答 bank:831（首答 09-03）：1 ❌ back then → by then；ask … how to use 自己用上、收尾升层；退步 = 具体场景少了
+- 新建 1：#737 by then
+
+**教练犯规**：#346 绕开测试判错（零提示可绕开）｜ #656 #699 新题面点名缩松了
+
+**校验**：`check --all` ERROR 0（存量提示 16）｜ `deliver`（全节 ＋ 复检节）ERROR 0 ｜ `migrate` 1⇄0
+
+**下一场 ＝ 周期 22 · L1**：pick --type learn；② lookback --pending（bank:831）；④ redo 第 1 行
