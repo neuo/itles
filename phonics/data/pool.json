@@ -1,5 +1,5 @@
 {
-  "session": 13,
+  "session": 14,
   "ladder": [
     1,
     2,
@@ -236,11 +236,11 @@
     },
     {
       "id": "S7",
-      "box": 4,
+      "box": 1,
       "added": 7,
-      "lastReview": 10,
-      "nextDue": 14,
-      "rechecks": 2,
+      "lastReview": 14,
+      "nextDue": 15,
+      "rechecks": 3,
       "log": [
         {
           "n": 8,
@@ -251,6 +251,14 @@
           "n": 10,
           "kind": "recheck",
           "result": "ok"
+        },
+        {
+          "n": 14,
+          "kind": "recheck",
+          "result": "wrong",
+          "words": [
+            "dorlage"
+          ]
         }
       ]
     },
@@ -278,9 +286,9 @@
       "id": "P2",
       "box": 1,
       "added": 9,
-      "lastReview": 13,
-      "nextDue": 14,
-      "rechecks": 3,
+      "lastReview": 14,
+      "nextDue": 15,
+      "rechecks": 4,
       "log": [
         {
           "n": 10,
@@ -302,6 +310,14 @@
           "result": "wrong",
           "words": [
             "archaic"
+          ]
+        },
+        {
+          "n": 14,
+          "kind": "recheck",
+          "result": "wrong",
+          "words": [
+            "monarch"
           ]
         }
       ]
@@ -328,16 +344,24 @@
     },
     {
       "id": "P4",
-      "box": 2,
+      "box": 1,
       "added": 11,
-      "lastReview": 12,
-      "nextDue": 14,
-      "rechecks": 1,
+      "lastReview": 14,
+      "nextDue": 15,
+      "rechecks": 2,
       "log": [
         {
           "n": 12,
           "kind": "recheck",
           "result": "ok"
+        },
+        {
+          "n": 14,
+          "kind": "recheck",
+          "result": "wrong",
+          "words": [
+            "goblin"
+          ]
         }
       ]
     },
@@ -358,10 +382,25 @@
     },
     {
       "id": "P6",
-      "box": 1,
+      "box": 2,
       "added": 13,
+      "lastReview": 14,
+      "nextDue": 16,
+      "rechecks": 1,
+      "log": [
+        {
+          "n": 14,
+          "kind": "recheck",
+          "result": "ok"
+        }
+      ]
+    },
+    {
+      "id": "P7",
+      "box": 1,
+      "added": 14,
       "lastReview": null,
-      "nextDue": 14,
+      "nextDue": 15,
       "rechecks": 0,
       "log": []
     }

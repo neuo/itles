@@ -30,7 +30,7 @@
 | P4 | 闭音节（元音后面有辅音收尾）读短音，y 和 i 一样读 ɪ（重点） | hot · cup · gym | 第 11 次 |
 | P5 | 元音 + 辅音 + 不发音的 e 读长音，y 和 i 一样读 aɪ（重点） | time · type · huge | 第 12 次 |
 | P6 | 开音节（元音在音节末尾）默认读长音（重点） | tiger · paper · music | 第 13 次 |
-| P7 | 成对的拼写定长短：双写辅音、-dge、-tch、-ck 前读短音；单写辅音、-ge、-ke 前读长音（重点） | dinner / diner · bridge / page | 未讲 |
+| P7 | 成对的拼写定长短：双写辅音、-dge、-tch、-ck 前读短音；单写辅音、-ge、-ke 前读长音（重点） | dinner / diner · bridge / page | 第 14 次 |
 | P8 | 词尾的 y：单音节词读 aɪ，多音节词读 i（重点） | my · happy | 未讲 |
 | P9 | 常见元音组合：ai / ay → eɪ · ee / ea → iː · oa → əʊ · ie / igh → aɪ | rain · see · boat · pie | 未讲 |
 | P10 | ou、ow 默认读 aʊ；ow 也常读 əʊ，ou 还有 ʌ 等读法（重点） | out · now · snow · touch | 未讲 |
@@ -424,7 +424,7 @@ ecoNOMically：剥掉 -ly 剩 economical，-ical 是 S1 的后缀 → 重读 NOM
 **为什么**：英语本土的 ch 一直读 `tʃ`。希腊语里有个 `k` 音的字母，拉丁语转写成 ch，英语照搬了拼写，读音还是 `k`。法语的 ch 早年也读 `tʃ`，那时借进来的词（chair、chief）读 `tʃ`；后来法语变成读 `ʃ`，晚些借进来的词（chef、machine）就读 `ʃ`。
 
 **常见例外**：
-- 长得像但读法不同：chef `ʃef` 和 chief `tʃiːf` 都从法语来，chief 借得早，读 `tʃ`；arch `ɑːrtʃ`（拱）单独读 `tʃ`，从它来的日常词也读 `tʃ`（archer `ˈɑːrtʃər`）；学术词里的 arch(i)- 是希腊词根，读 `k`：architect · archive `ˈɑːrkaɪv` · archaeology `ˌɑːrkiˈɑːlədʒi`。
+- 长得像但读法不同：chef `ʃef` 和 chief `tʃiːf` 都从法语来，chief 借得早，读 `tʃ`；arch `ɑːrtʃ`（拱）单独读 `tʃ`，从它来的日常词也读 `tʃ`（archer `ˈɑːrtʃər`）；学术词里的 arch(i)- 是希腊词根，读 `k`：architect · archive `ˈɑːrkaɪv` · archaeology `ˌɑːrkiˈɑːlədʒi`；这个词根放在词尾（-arch、-archy，意思是「统治」）也读 `k`：monarch `ˈmɑːnərk` · patriarch `ˈpeɪtriɑːrk` · hierarchy `ˈhaɪərɑːrki` · anarchy `ˈænərki`。
 - choir `ˈkwaɪər`：ch 读 `kw`，只能记。
 - ache `eɪk` 读 `k`，可它不是学术词，只能记。
 - 看着像法语词、却读 `tʃ` 的也有：avalanche `ˈævəlæntʃ`。
@@ -554,7 +554,7 @@ ecoNOMically：剥掉 -ly 剩 economical，-ical 是 S1 的后缀 → 重读 NOM
 - 读短音的两音节词：habit `ˈhæbɪt` · river `ˈrɪvər` · never `ˈnevər` · lemon `ˈlemən` · seven `ˈsevn` · visit `ˈvɪzɪt` · robin `ˈrɑːbɪn`。
 - 重音落在**倒数第三音节**时，开音节也常读短音。同一个词族里对比最明显：na-tion `ˈneɪʃn` → na-tion-al `ˈnæʃnəl`；na-ture `ˈneɪtʃər` → na-tu-ral `ˈnætʃrəl`。
 
-### P7 · 成对的拼写定长短
+### P7 · 成对的拼写定长短（第 14 次讲）
 
 **规则**：元音后面的辅音写成「一对」的样子，元音默认读**短音**；写成「单个」的样子，默认读**长音**。三组成对的拼写：
 
@@ -573,6 +573,22 @@ ecoNOMically：剥掉 -ly 剩 economical，-ical 是 S1 的后缀 → 重读 NOM
 **为什么**：双写的那个辅音一半归前面的音节，把元音关住，前面就成了闭音节（P4，短音）。-dge、-ck、-tch 也是同一个思路：多写的 d、c、t 不发音，只用来把前面的元音关住。
 
 **和 P4、P6 一起看**：P6 的例外很多（habit、river），但只要中间写成了双写辅音，就基本不会读长音。这条比 P6 可靠。
+
+**「辅音 + r」和 ch、sh、th、ph 算不算单个辅音**（第 14 次，她问）：
+- 切音节时算单个辅音，归后面那一块：a-pron、me-thod。
+- 但它们没法双写，所以这条规则用不上，前面的元音长短没有拼写记号，只能按 P6 默认读长音，例外很多：
+
+| | 读长音（P6 默认） | 读短音（例外） |
+|---|---|---|
+| 辅音 + r | apron `ˈeɪprən` · matrix `ˈmeɪtrɪks` | metric `ˈmetrɪk` · citrus `ˈsɪtrəs` |
+| th、sh | ether `ˈiːθər` | method `ˈmeθəd` · bishop `ˈbɪʃəp` |
+
+- 唯一能「双写」的是 ch → tch：前面读短音（-tch 那一行）。
+
+**只有一个元音的单音节词**（第 14 次，她问）：不用新规则，看元音后面有没有辅音：
+- 后面有辅音收尾 ⇒ 闭音节，读短音（P4）：bash `bæʃ` · fish `fɪʃ` · cat `kæt`。
+- 元音在词尾 ⇒ 开音节，读长音（P6）：go `ɡəʊ` · no `nəʊ` · she `ʃiː`。
+- 例外照 P4：-ind、-old、-ost 前读长音（kind、old、most）；w 后面的 a 读 `ɑː`（wash `wɑːʃ`）；put、pull 的 u 读 `ʊ`。
 
 **常见例外**：
 - 双写 ll、ss 前面读长音：roll `rəʊl` · toll `təʊl` · gross `ɡrəʊs`。
