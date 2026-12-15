@@ -553,3 +553,29 @@ ecoNOMically：剥掉 -ly 剩 economical，-ical 是 S1 的后缀 → 重读 NOM
 **常见例外**：这条的命中率比 P4、P5 低，两音节词里大约三分之一读短音，常用的要记：
 - 读短音的两音节词：habit `ˈhæbɪt` · river `ˈrɪvər` · never `ˈnevər` · lemon `ˈlemən` · seven `ˈsevn` · visit `ˈvɪzɪt` · robin `ˈrɑːbɪn`。
 - 重音落在**倒数第三音节**时，开音节也常读短音。同一个词族里对比最明显：na-tion `ˈneɪʃn` → na-tion-al `ˈnæʃnəl`；na-ture `ˈneɪtʃər` → na-tu-ral `ˈnætʃrəl`。
+
+### P7 · 成对的拼写定长短
+
+**规则**：元音后面的辅音写成「一对」的样子，元音默认读**短音**；写成「单个」的样子，默认读**长音**。三组成对的拼写：
+
+| 读短音（P4） | 读长音（P5、P6） | 例词 |
+|---|---|---|
+| 双写辅音：-nn-、-tt-、-pp-…… | 单写辅音 | din-ner `ˈdɪnər` / di-ner `ˈdaɪnər` · lat-ter `ˈlætər` / la-ter `ˈleɪtər` |
+| -dge | -ge | badge `bædʒ` / cage `keɪdʒ` · bridge `brɪdʒ` / page `peɪdʒ` |
+| -ck | -ke | back `bæk` / bake `beɪk` · lick `lɪk` / like `laɪk` |
+| -tch | ch（前面是长元音或辅音时） | catch `kætʃ` / coach `kəʊtʃ` |
+
+**怎么用**：
+1. 看元音后面：双写辅音、-dge、-ck、-tch ⇒ 读短音。
+2. 只有一个辅音，后面还有元音（含不发音的 e）⇒ 读长音：两个元音之间的单个辅音归后面，前一个音节成了开音节（P6）；词尾是 -e 的照 P5。
+3. 反过来拼（听音写词）：听到短元音，后面接 `k` 写 ck、接 `dʒ` 写 dge、接 `tʃ` 写 tch；要加后缀时把辅音双写，才能把短元音关住。听到长元音，就写单个辅音。
+
+**为什么**：双写的那个辅音一半归前面的音节，把元音关住，前面就成了闭音节（P4，短音）。-dge、-ck、-tch 也是同一个思路：多写的 d、c、t 不发音，只用来把前面的元音关住。
+
+**和 P4、P6 一起看**：P6 的例外很多（habit、river），但只要中间写成了双写辅音，就基本不会读长音。这条比 P6 可靠。
+
+**常见例外**：
+- 双写 ll、ss 前面读长音：roll `rəʊl` · toll `təʊl` · gross `ɡrəʊs`。
+- 短元音后面写单个 ch，不写 tch（最常用的几个，要记）：such `sʌtʃ` · rich `rɪtʃ` · which `wɪtʃ` · touch `tʌtʃ`。
+- 单个辅音读短音的两音节词照 P6 的例外：habit、river、never。
+- 不重读的 -age 照 S7 弱读成 `ɪdʒ`，不读长音。
