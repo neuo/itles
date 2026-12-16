@@ -595,3 +595,24 @@ ecoNOMically：剥掉 -ly 剩 economical，-ical 是 S1 的后缀 → 重读 NOM
 - 短元音后面写单个 ch，不写 tch（最常用的几个，要记）：such `sʌtʃ` · rich `rɪtʃ` · which `wɪtʃ` · touch `tʌtʃ`。
 - 单个辅音读短音的两音节词照 P6 的例外：habit、river、never。
 - 不重读的 -age 照 S7 弱读成 `ɪdʒ`，不读长音。
+
+### P8 · 词尾的 y
+
+**规则**：y 在词尾当元音用。默认按音节数分：
+
+| | 读 | 例词 |
+|---|---|---|
+| 单音节词 | `aɪ`（长 i） | shy `ʃaɪ` · sky `skaɪ` · dry `draɪ` · cry `kraɪ` · fly `flaɪ` |
+| 多音节词，词尾 y 不重读 | `i`（不带长音符号） | happy `ˈhæpi` · city `ˈsɪti` · baby `ˈbeɪbi` · lady `ˈleɪdi` |
+
+**怎么用**：
+1. 数音节：只有一个音节 ⇒ `aɪ`。
+2. 多音节 ⇒ 看词尾 y 所在那一块重不重读：不重读读 `i`；重读读 `aɪ`（见例外）。
+3. 前面那块的元音照 P4、P6、P7 判：hap-py 双写 pp，读短音；ba-by 是开音节，读长音。
+
+**为什么**：单音节词里 y 就是唯一的元音，一定重读，读长音 `aɪ`（和开音节的 i 一样，P6）。多音节词的词尾一般不重读，照 S7 弱读成 `i`。
+
+**常见例外**（都是「词尾那一块重读，或者带次重音」）：
+- 动词词尾 -fy 读 `aɪ`：satisfy `ˈsætɪsfaɪ` · identify `aɪˈdentɪfaɪ`。
+- 重音落在最后一块的词，y 读 `aɪ`，多是动词：apply `əˈplaɪ` · deny `dɪˈnaɪ` · rely `rɪˈlaɪ` · supply `səˈplaɪ`；名词 July `dʒuˈlaɪ`。
+- 词尾写 -ey 的不归这条：key `kiː`，monkey `ˈmʌŋki`。
