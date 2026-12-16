@@ -1,5 +1,5 @@
 {
-  "session": 14,
+  "session": 15,
   "ladder": [
     1,
     2,
@@ -264,11 +264,11 @@
     },
     {
       "id": "P1",
-      "box": 4,
+      "box": 8,
       "added": 8,
-      "lastReview": 11,
-      "nextDue": 15,
-      "rechecks": 2,
+      "lastReview": 15,
+      "nextDue": 23,
+      "rechecks": 3,
       "log": [
         {
           "n": 9,
@@ -279,6 +279,11 @@
           "n": 11,
           "kind": "recheck",
           "result": "ok"
+        },
+        {
+          "n": 15,
+          "kind": "recheck",
+          "result": "ok"
         }
       ]
     },
@@ -287,7 +292,7 @@
       "box": 1,
       "added": 9,
       "lastReview": 14,
-      "nextDue": 15,
+      "nextDue": 16,
       "rechecks": 4,
       "log": [
         {
@@ -319,6 +324,14 @@
           "words": [
             "monarch"
           ]
+        },
+        {
+          "n": 15,
+          "kind": "practice",
+          "result": "wrong",
+          "words": [
+            "psychic"
+          ]
         }
       ]
     },
@@ -344,11 +357,11 @@
     },
     {
       "id": "P4",
-      "box": 1,
+      "box": 2,
       "added": 11,
-      "lastReview": 14,
-      "nextDue": 15,
-      "rechecks": 2,
+      "lastReview": 15,
+      "nextDue": 17,
+      "rechecks": 3,
       "log": [
         {
           "n": 12,
@@ -362,19 +375,29 @@
           "words": [
             "goblin"
           ]
+        },
+        {
+          "n": 15,
+          "kind": "recheck",
+          "result": "ok"
         }
       ]
     },
     {
       "id": "P5",
-      "box": 2,
+      "box": 4,
       "added": 12,
-      "lastReview": 13,
-      "nextDue": 15,
-      "rechecks": 1,
+      "lastReview": 15,
+      "nextDue": 19,
+      "rechecks": 2,
       "log": [
         {
           "n": 13,
+          "kind": "recheck",
+          "result": "ok"
+        },
+        {
+          "n": 15,
           "kind": "recheck",
           "result": "ok"
         }
@@ -397,10 +420,25 @@
     },
     {
       "id": "P7",
-      "box": 1,
+      "box": 2,
       "added": 14,
+      "lastReview": 15,
+      "nextDue": 17,
+      "rechecks": 1,
+      "log": [
+        {
+          "n": 15,
+          "kind": "recheck",
+          "result": "ok"
+        }
+      ]
+    },
+    {
+      "id": "P8",
+      "box": 1,
+      "added": 15,
       "lastReview": null,
-      "nextDue": 15,
+      "nextDue": 16,
       "rechecks": 0,
       "log": []
     }

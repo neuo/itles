@@ -31,7 +31,7 @@
 | P5 | 元音 + 辅音 + 不发音的 e 读长音，y 和 i 一样读 aɪ（重点） | time · type · huge | 第 12 次 |
 | P6 | 开音节（元音在音节末尾）默认读长音（重点） | tiger · paper · music | 第 13 次 |
 | P7 | 成对的拼写定长短：双写辅音、-dge、-tch、-ck 前读短音；单写辅音、-ge、-ke 前读长音（重点） | dinner / diner · bridge / page | 第 14 次 |
-| P8 | 词尾的 y：单音节词读 aɪ，多音节词读 i（重点） | my · happy | 未讲 |
+| P8 | 词尾的 y：单音节词读 aɪ，多音节词读 i（重点） | my · happy | 第 15 次 |
 | P9 | 常见元音组合：ai / ay → eɪ · ee / ea → iː · oa → əʊ · ie / igh → aɪ | rain · see · boat · pie | 未讲 |
 | P10 | ou、ow 默认读 aʊ；ow 也常读 əʊ，ou 还有 ʌ 等读法（重点） | out · now · snow · touch | 未讲 |
 | P11 | oo 读 uː 或 ʊ；ew、ue 读 uː（重点） | moon · book · new · blue | 未讲 |
@@ -596,7 +596,7 @@ ecoNOMically：剥掉 -ly 剩 economical，-ical 是 S1 的后缀 → 重读 NOM
 - 单个辅音读短音的两音节词照 P6 的例外：habit、river、never。
 - 不重读的 -age 照 S7 弱读成 `ɪdʒ`，不读长音。
 
-### P8 · 词尾的 y
+### P8 · 词尾的 y（第 15 次讲）
 
 **规则**：y 在词尾当元音用。默认按音节数分：
 
