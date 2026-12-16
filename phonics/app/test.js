@@ -158,6 +158,18 @@ test('到期太多：复检次数少 → 等得久 → 课表靠前，最多 4 �
   assert.deepEqual(r.overflow, ['S3', 'S1']);
 });
 
+test('第 17 次起：等得最久的先上 → 上次复检早的 → 课表靠前，最多 8 条', () => {
+  const pool = { rules: [
+    { id: 'S1', nextDue: 12, rechecks: 6, lastReview: 10, added: 1 }, { id: 'S2', nextDue: 15, rechecks: 4, lastReview: 11, added: 2 },
+    { id: 'P9', nextDue: 17, rechecks: 0, lastReview: null, added: 16 }, { id: 'P7', nextDue: 17, rechecks: 1, lastReview: 15, added: 14 },
+    { id: 'P3', nextDue: 17, rechecks: 2, lastReview: 13, added: 10 }, { id: 'S4', nextDue: 16, rechecks: 4, lastReview: 12, added: 4 },
+    { id: 'P2', nextDue: 16, rechecks: 4, lastReview: 15, added: 9 }, { id: 'S3', nextDue: 17, rechecks: 4, lastReview: 16, added: 3 },
+    { id: 'P4', nextDue: 17, rechecks: 2, lastReview: 14, added: 11 }, { id: 'S6', nextDue: 18, rechecks: 3, lastReview: 16, added: 6 }] };
+  const r = core.duePick(pool, 17, ['S1', 'S2', 'S3', 'S4', 'S6', 'P2', 'P3', 'P4', 'P7', 'P9']);
+  assert.deepEqual(r.picked, ['S1', 'S2', 'S4', 'P2', 'P3', 'P4', 'P7', 'S3']);
+  assert.deepEqual(r.overflow, ['P9']);
+});
+
 // ---------- 闸门与状态 ----------
 
 test('闸门：没有复检题 = none', () => assert.equal(core.gateOf(sess(1, { newRule: 'S1', practice: P10('S1') })), 'none'));

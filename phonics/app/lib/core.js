@@ -8,7 +8,8 @@ const { toEspeak, syllableCount, stressIndex } = require('./ipa.js');
 const PARTS = ['recheck', 'practice'];
 const PART_LABEL = { recheck: '复检', practice: '练习' };
 const LADDER = [1, 2, 4, 8];
-const RECHECK_CAP = 4; // 一次最多复检几条规则
+const RECHECK_CAP = 8; // 一次最多复检几条规则
+const POLICY2_FROM = 17; // 从第 17 次起：等得最久的先上、最多 8 条；之前的场次按旧口径（复检次数少的先上、最多 4 条）校验
 const pad = (n) => String(n).padStart(3, '0');
 
 function createStore(root) {
@@ -287,14 +288,17 @@ function poolDelta(sessions, n) {
   return lines;
 }
 
-// 第 n 次该复检哪几条：到期的里面，复检次数少的 → 等得久的 → 课表靠前的，最多 RECHECK_CAP 条
+// 第 n 次该复检哪几条：到期的里面，到期得最早的（等得最久）→ 上次复检得最早的 → 课表靠前的，最多 RECHECK_CAP 条
 function duePick(pool, n, order = []) {
   const rank = (id) => { const i = order.indexOf(id); return i < 0 ? 1e9 : i; };
+  const last = (r) => r.lastReview ?? r.added;
+  const legacy = n < POLICY2_FROM;
+  const cap = legacy ? 4 : RECHECK_CAP;
   const due = pool.rules.filter((r) => r.nextDue <= n).sort((a, b) =>
-    a.rechecks - b.rechecks ||
-    (a.lastReview ?? a.added) - (b.lastReview ?? b.added) ||
+    (legacy ? a.rechecks - b.rechecks : a.nextDue - b.nextDue) ||
+    last(a) - last(b) ||
     rank(a.id) - rank(b.id) || a.id.localeCompare(b.id));
-  return { picked: due.slice(0, RECHECK_CAP).map((r) => r.id), overflow: due.slice(RECHECK_CAP).map((r) => r.id) };
+  return { picked: due.slice(0, cap).map((r) => r.id), overflow: due.slice(cap).map((r) => r.id) };
 }
 
 // 复检时一条规则出几题：默认 2；它最近一次是错的（池里最后一条记录是 wrong）就出 3
