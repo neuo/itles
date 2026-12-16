@@ -616,3 +616,27 @@ ecoNOMically：剥掉 -ly 剩 economical，-ical 是 S1 的后缀 → 重读 NOM
 - 动词词尾 -fy 读 `aɪ`：satisfy `ˈsætɪsfaɪ` · identify `aɪˈdentɪfaɪ`。
 - 重音落在最后一块的词，y 读 `aɪ`，多是动词：apply `əˈplaɪ` · deny `dɪˈnaɪ` · rely `rɪˈlaɪ` · supply `səˈplaɪ`；名词 July `dʒuˈlaɪ`。
 - 词尾写 -ey 的不归这条：key `kiː`，monkey `ˈmʌŋki`。
+
+### P9 · 常见元音组合
+
+**规则**：两个字母合起来表示一个长元音，默认读第一个字母的名字（「两个元音走路，第一个说话」）：
+
+| 组合 | 读 | 位置 | 例词 |
+|---|---|---|---|
+| ai / ay | `eɪ` | ai 在词中间，ay 在词尾 | train `treɪn` · day `deɪ` · play `pleɪ` · stay `steɪ` |
+| ee / ea | `iː` | 哪里都行 | tree `triː` · sea `siː` · teach `tiːtʃ` · steal `stiːl` |
+| oa | `əʊ` | 词中间 | road `rəʊd` · coat `kəʊt` |
+| ie / igh | `aɪ` | ie 多在单音节词尾，igh 后面常跟 t | tie `taɪ` · lie `laɪ` · light `laɪt` |
+
+**怎么用**：
+1. 看到这几个组合，先把两个字母当成一个元音，读上表的长音。
+2. 这个元音照样占一个音节，切音节时不拆开。
+3. 反过来拼（听音写词）：听到词中间的 `eɪ` 写 ai，词尾的 `eɪ` 写 ay（英语单词一般不以 i 结尾）。`iː` 写 ee 还是 ea 看不出来，只能记。
+
+**为什么**：中古英语里 ai、ee、oa 这些本来就是长元音的拼法。后来元音的读法整体变了，拼写没跟着变，就留下了这几套对应。
+
+**常见例外**：
+- ea 读短音 `e`：head `hed` · bread `bred`。
+- ea 读 `eɪ`：great `ɡreɪt` · break `breɪk`。
+- ie 读 `iː`（多在词中间）：field `fiːld` · piece `piːs` · chief。
+- ai 读 `e`：said `sed`。
