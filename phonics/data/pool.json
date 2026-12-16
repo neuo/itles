@@ -1,5 +1,5 @@
 {
-  "session": 15,
+  "session": 16,
   "ladder": [
     1,
     2,
@@ -102,10 +102,10 @@
     },
     {
       "id": "S3",
-      "box": 4,
+      "box": 1,
       "added": 3,
       "lastReview": 12,
-      "nextDue": 16,
+      "nextDue": 17,
       "rechecks": 4,
       "log": [
         {
@@ -135,6 +135,14 @@
           "n": 12,
           "kind": "recheck",
           "result": "ok"
+        },
+        {
+          "n": 16,
+          "kind": "practice",
+          "result": "wrong",
+          "words": [
+            "brandeer"
+          ]
         }
       ]
     },
@@ -203,11 +211,11 @@
     },
     {
       "id": "S6",
-      "box": 2,
+      "box": 4,
       "added": 6,
-      "lastReview": 13,
-      "nextDue": 15,
-      "rechecks": 3,
+      "lastReview": 16,
+      "nextDue": 20,
+      "rechecks": 4,
       "log": [
         {
           "n": 7,
@@ -231,16 +239,21 @@
           "n": 13,
           "kind": "recheck",
           "result": "ok"
+        },
+        {
+          "n": 16,
+          "kind": "recheck",
+          "result": "ok"
         }
       ]
     },
     {
       "id": "S7",
-      "box": 1,
+      "box": 2,
       "added": 7,
-      "lastReview": 14,
-      "nextDue": 15,
-      "rechecks": 3,
+      "lastReview": 16,
+      "nextDue": 18,
+      "rechecks": 4,
       "log": [
         {
           "n": 8,
@@ -259,6 +272,11 @@
           "words": [
             "dorlage"
           ]
+        },
+        {
+          "n": 16,
+          "kind": "recheck",
+          "result": "ok"
         }
       ]
     },
@@ -405,14 +423,19 @@
     },
     {
       "id": "P6",
-      "box": 2,
+      "box": 4,
       "added": 13,
-      "lastReview": 14,
-      "nextDue": 16,
-      "rechecks": 1,
+      "lastReview": 16,
+      "nextDue": 20,
+      "rechecks": 2,
       "log": [
         {
           "n": 14,
+          "kind": "recheck",
+          "result": "ok"
+        },
+        {
+          "n": 16,
           "kind": "recheck",
           "result": "ok"
         }
@@ -435,10 +458,25 @@
     },
     {
       "id": "P8",
-      "box": 1,
+      "box": 2,
       "added": 15,
+      "lastReview": 16,
+      "nextDue": 18,
+      "rechecks": 1,
+      "log": [
+        {
+          "n": 16,
+          "kind": "recheck",
+          "result": "ok"
+        }
+      ]
+    },
+    {
+      "id": "P9",
+      "box": 1,
+      "added": 16,
       "lastReview": null,
-      "nextDue": 16,
+      "nextDue": 17,
       "rechecks": 0,
       "log": []
     }

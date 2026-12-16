@@ -1,0 +1,123 @@
+{
+  "n": 16,
+  "answers": {
+    "r1": {
+      "choice": 2,
+      "unsure": false,
+      "via": "web",
+      "at": "2026-12-16T13:24:31.925Z"
+    },
+    "r2": {
+      "choice": 2,
+      "unsure": false,
+      "via": "web",
+      "at": "2026-12-16T13:24:31.925Z"
+    },
+    "r3": {
+      "choice": 1,
+      "unsure": false,
+      "via": "web",
+      "at": "2026-12-16T13:24:31.925Z"
+    },
+    "r4": {
+      "choice": 2,
+      "unsure": false,
+      "via": "web",
+      "at": "2026-12-16T13:24:31.925Z"
+    },
+    "r5": {
+      "choice": 2,
+      "unsure": false,
+      "via": "web",
+      "at": "2026-12-16T13:24:31.925Z"
+    },
+    "r6": {
+      "choice": 2,
+      "unsure": false,
+      "via": "web",
+      "at": "2026-12-16T13:24:31.925Z"
+    },
+    "r7": {
+      "choice": 2,
+      "unsure": false,
+      "via": "web",
+      "at": "2026-12-16T13:24:31.925Z"
+    },
+    "r8": {
+      "choice": 1,
+      "unsure": false,
+      "via": "web",
+      "at": "2026-12-16T13:24:31.925Z"
+    },
+    "r9": {
+      "choice": 1,
+      "unsure": false,
+      "via": "web",
+      "at": "2026-12-16T13:24:31.925Z"
+    },
+    "p1": {
+      "choice": 1,
+      "unsure": false,
+      "via": "web",
+      "at": "2026-12-16T13:38:33.081Z"
+    },
+    "p2": {
+      "choice": 2,
+      "unsure": false,
+      "via": "web",
+      "at": "2026-12-16T13:38:33.081Z"
+    },
+    "p3": {
+      "choice": 2,
+      "unsure": false,
+      "via": "web",
+      "at": "2026-12-16T13:38:33.081Z"
+    },
+    "p4": {
+      "choice": 2,
+      "unsure": false,
+      "via": "web",
+      "at": "2026-12-16T13:38:33.081Z"
+    },
+    "p5": {
+      "choice": 1,
+      "unsure": false,
+      "via": "web",
+      "at": "2026-12-16T13:38:33.081Z"
+    },
+    "p6": {
+      "choice": 2,
+      "unsure": false,
+      "via": "web",
+      "at": "2026-12-16T13:38:33.081Z"
+    },
+    "p7": {
+      "choice": 1,
+      "unsure": false,
+      "via": "web",
+      "at": "2026-12-16T13:38:33.081Z"
+    },
+    "p8": {
+      "choice": 2,
+      "unsure": false,
+      "via": "web",
+      "at": "2026-12-16T13:38:33.081Z"
+    },
+    "p9": {
+      "choice": 1,
+      "unsure": false,
+      "via": "web",
+      "at": "2026-12-16T13:38:33.081Z"
+    },
+    "p10": {
+      "choice": 2,
+      "unsure": false,
+      "via": "web",
+      "at": "2026-12-16T13:38:33.081Z"
+    }
+  },
+  "submitted": {
+    "recheck": "2026-12-16T13:24:31.925Z",
+    "practice": "2026-12-16T13:38:33.081Z"
+  }
+}

@@ -32,7 +32,7 @@
 | P6 | 开音节（元音在音节末尾）默认读长音（重点） | tiger · paper · music | 第 13 次 |
 | P7 | 成对的拼写定长短：双写辅音、-dge、-tch、-ck 前读短音；单写辅音、-ge、-ke 前读长音（重点） | dinner / diner · bridge / page | 第 14 次 |
 | P8 | 词尾的 y：单音节词读 aɪ，多音节词读 i（重点） | my · happy | 第 15 次 |
-| P9 | 常见元音组合：ai / ay → eɪ · ee / ea → iː · oa → əʊ · ie / igh → aɪ | rain · see · boat · pie | 未讲 |
+| P9 | 常见元音组合：ai / ay → eɪ · ee / ea → iː · oa → əʊ · ie / igh → aɪ | rain · see · boat · pie | 第 16 次 |
 | P10 | ou、ow 默认读 aʊ；ow 也常读 əʊ，ou 还有 ʌ 等读法（重点） | out · now · snow · touch | 未讲 |
 | P11 | oo 读 uː 或 ʊ；ew、ue 读 uː（重点） | moon · book · new · blue | 未讲 |
 | P12 | au / aw 读 ɔː · oi / oy 读 ɔɪ | law · coin · boy | 未讲 |
@@ -419,7 +419,7 @@ ecoNOMically：剥掉 -ly 剩 economical，-ical 是 S1 的后缀 → 重读 NOM
 3. 词尾是 S2 那批后缀：-logy、-graphy、-nomy、-cracy 都是希腊来的，带它们的词里 ch 读 `k`（technology、psychology）。
 4. 常见的希腊词根记下来：tech-（技术）· chem-（化学）· mech-（机械）· psych-（心理）· chron-（时间）· orch-、chor-（音乐、舞蹈）· arch(i)-（建筑、首领）。
 
-**怎么认「法语来的词」**：没有可靠的拼写记号。常用的就一小批，直接记：chef · machine · brochure · parachute · chalet · chandelier。考假词时不会让你靠「像不像法语」来判。
+**怎么认「法语来的词」**：没有可靠的拼写记号。常用的就一小批，直接记：chef · machine · brochure · parachute · chalet · chandelier · chic `ʃiːk`（时髦）。考假词时不会让你靠「像不像法语」来判。
 
 **为什么**：英语本土的 ch 一直读 `tʃ`。希腊语里有个 `k` 音的字母，拉丁语转写成 ch，英语照搬了拼写，读音还是 `k`。法语的 ch 早年也读 `tʃ`，那时借进来的词（chair、chief）读 `tʃ`；后来法语变成读 `ʃ`，晚些借进来的词（chef、machine）就读 `ʃ`。
 
@@ -617,7 +617,7 @@ ecoNOMically：剥掉 -ly 剩 economical，-ical 是 S1 的后缀 → 重读 NOM
 - 重音落在最后一块的词，y 读 `aɪ`，多是动词：apply `əˈplaɪ` · deny `dɪˈnaɪ` · rely `rɪˈlaɪ` · supply `səˈplaɪ`；名词 July `dʒuˈlaɪ`。
 - 词尾写 -ey 的不归这条：key `kiː`，monkey `ˈmʌŋki`。
 
-### P9 · 常见元音组合
+### P9 · 常见元音组合（第 16 次讲）
 
 **规则**：两个字母合起来表示一个长元音，默认读第一个字母的名字（「两个元音走路，第一个说话」）：
 
