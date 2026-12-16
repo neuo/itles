@@ -708,66 +708,6 @@ others ＝ **代词**（＝ other people／other ones），单独站着时用它
 - 2026-09-15 📝 产出验机制取消 ⇒ 题型格回默认「整句」；形态类标记与状态行其余各格一律不动，仍⛔不进召回队列（行为零变化）
 - ⇒ 形态类：⛔ 永不出题（§3.4①），以后在任何地方掉了只追加一行 ⚪
 
-### 732 · **zone out**（走神、发呆；⛔ drift off ＝ 迷迷糊糊睡着）
-类型 词组 ｜ 新建 2026-12-12
-状态 连对1 连错0 上次2026-12-13 未毕业 ｜ 题型 整句
-
-**问题是什么**
-**zone out** ＝ 走神、发呆、人在心不在（注意力飘走，人还醒着）：`I totally zoned out in the meeting.` · `Students zone out in class.`
-同一格里的邻居（别串）：drift off ＝ 迷迷糊糊睡着（≈ doze off／nod off）· get distracted ＝ 被别的东西分了心（有个外部干扰）
-判据一句话：人还醒着、只是脑子飘了 ⇒ zone out；眼皮打架快睡着 ⇒ drift off／doze off。
-★ 题型判整句：中文"走神"能落到 zone out／get distracted／my mind wanders 一串，词组题又不许给英文提示 ⇒ 整句 ＋ 正向点名。
-
-**怎么发现的**
-2026-12-12 学习日 在池第 1 组 [1]（#2 题面"没吃早饭的学生上课更容易走神。"）· 原话
-`Students who skip breakfast are much more likely to drift off in class.`
-考点（who 从句）✅；层2 drift off 单用偏"打瞌睡"，"走神"的意思没落准 ⇒ 选词偏了（⛔ 不是同级近义词）⇒ §3.2b 能学的表达 ⇒ 建号。
-判重三步：
-　① 目标形式 dedup "zone out" ⇒ 零命中；"mind wander" ⇒ 零命中
-　② 中文 dedup "走神" ⇒ 零命中；补查 "drift" ⇒ 只命中 🎓#486（one … another … a third 句型，历史原话里出现 drift）⇒ 否，目标是列举句型，不是"走神"
-　③ 保留新建（⛔ 建号当天不测）
-
-**我错在哪**
-她的：much more likely to **drift off** in class　　更好：much more likely to **zone out** in class
-找法：说"走神"先问自己 —— 是睡着了还是脑子飘了？脑子飘了 ⇒ zone out。
-
-**题面**
-"老板讲到一半我就走神了，他问我问题我都没听见。"（"走神"用 **zone out** 说）
-★ 目标形式（教练看，⛔ 不进发题稿）：I zoned out halfway through my boss's talk, so I didn't even hear his question.
-
-- 2026-12-12 新建 · 学习日 在池第 1 组 [1]（#2 题里）· 原话 `much more likely to drift off in class`
-- 2026-12-13 ✅ 在池第 1 组 · `I totally zoned out`
-
-### 734 · **get stuck between floors**（电梯卡在两层之间；⛔ stopped mid-air）
-类型 词组 ｜ 新建 2026-12-12
-状态 连对1 连错0 上次2026-12-13 未毕业 ｜ 题型 整句
-
-**问题是什么**
-电梯"停在半空／卡住了"＝ **get stuck between floors**（卡在两层楼之间）：`The elevator got stuck between floors.`
-同一格里的邻居（别串）：(in) mid-air ＝ 空中、半空（飞的东西、跳起来的人：caught the ball in mid-air）· stuck **in** an elevator ＝ 人被困在电梯里（🎓#247）
-判据一句话：电梯在井道里走，中文的"半空"其实是两层楼之间 ⇒ between floors；mid-air 只留给真在空中的东西。
-★ 与 🎓#247（stuck IN）分工：那条是介词规则（人被困在空间里用 in），本条是"电梯卡在两层之间"这个固定说法。
-
-**怎么发现的**
-2026-12-12 学习日 复检第 4 组 [5]（#329 题面"电梯突然停在半空，灯也灭了，我女儿吓坏了。"）· 原话
-`The elevator suddenly stopped mid-air and the lights went out, so my daughter was totally terrified.`
-考点（terrified）✅；层2 stopped mid-air 能懂，但电梯不在空中，英语固定说法是 got stuck between floors ⇒ §3.2b 能学的表达 ⇒ 建号。
-判重三步：
-　① 目标形式 dedup "between floors"／"mid-air" ⇒ 零命中
-　② 中文 dedup "半空" ⇒ 只命中 🎓#448 elevated highway（高架路）⇒ 否，目标是高架路；"电梯"／"stuck" ⇒ 🎓#247 stuck IN · 🎓#248 stuck ON · 🎓#73 stuck WITH ⇒ 否，三条都是 stuck 后面接哪个介词的规则，目标不是 between floors
-　③ 保留新建（⛔ 建号当天不测）
-
-**我错在哪**
-她的：The elevator suddenly **stopped mid-air**　　更好：The elevator suddenly **got stuck between floors**
-找法：说电梯"停在半空／卡住了"⇒ 先想"它是不是夹在两层之间"⇒ got stuck between floors。
-
-**题面**
-"我们公司的电梯昨天卡在七楼和八楼中间，困了我们半个小时。"（"卡在…中间"用 **stuck between floors** 说）
-★ 目标形式（教练看，⛔ 不进发题稿）：The elevator at work got stuck between the seventh and eighth floors yesterday, and we were trapped for half an hour.
-
-- 2026-12-12 新建 · 学习日 复检第 4 组 [5]（#329 题里）· 原话 `The elevator suddenly stopped mid-air`
-- 2026-12-13 ✅ 在池第 1 组 · `Our office elevator got stuck between floors yesterday`
-
 ### 735 · **variety show**（综艺节目；⛔ 别串 reality show／talk show）
 类型 词汇 ｜ 新建 2026-12-13
 状态 连对1 连错0 上次2026-12-14 未毕业 ｜ 题型 词组
@@ -797,39 +737,9 @@ others ＝ **代词**（＝ other people／other ones），单独站着时用它
 - 2026-12-13 新建 · 学习日 复检第 2 组 [7]（#542 题里）· 她标「综艺学下」· 原话 `Every episode of this variety show（综艺学下) starts off by sharing a bit of the guest's backstory.`
 - 2026-12-14 ✅ 在池第 1 组 · `that variety show the whole family watches together on weekend nights`
 
-### 736 · **take sth seriously**（重视、把…当回事；⛔ treat sth seriously 少说）
-类型 搭配 ｜ 新建 2026-12-13
-状态 连对1 连错0 上次2026-12-14 未毕业 ｜ 题型 整句
-
-**问题是什么**
-"重视、当回事、当真" ＝ **take sth seriously**（宾语夹在中间）：`take security seriously` · `He never takes my advice seriously.` · `Don't take it so seriously.`（别太当真）
-同一格里的邻居（别串）：treat sb/sth **with** respect／care（treat 后面挂 with ＋ 态度名词）· take sth to heart（往心里去、介意）
-判据一句话：说"重视／当回事／当真"⇒ take … seriously；说"用某种态度对待"⇒ treat … with ＋ 名词。
-★ treat … seriously 语法成立但偏书面、口语里少说 ⇒ 档位 ⚠️，不是 ❌。
-
-**怎么发现的**
-2026-12-13 学习日 ③ 重答 bank:490（P3 · What are the rules people should obey at work?）· 原话
-`you have to test a system before launching it, and always treat security issues seriously.`
-diff-2 ⚠️：固定搭配是 take security issues seriously ⇒ §3.2b 能学的表达（搭配）⇒ 建号（同 #549 先例：diff-2 ⚠️ 建号记 ❌ 首犯）。
-判重三步：
-　① 目标形式 dedup "seriously" ⇒ 🎓#282 take ownership · 🎓#647 be sick of ⇒ 都只是历史句里出现 seriously，考点分别是 ownership／sick of ⇒ 否
-　② 中文 dedup "当回事" ⇒ 除本条外只命中 🎓#282（历史句"把自己的事当回事"）⇒ 否：#282 的目标是 take ownership（自己扛起来），不是"重视"
-　③ 保留新建（⛔ 建号当天不测）
-
-**我错在哪**
-她的：always **treat** security issues seriously　　更地道：always **take** security issues seriously
-找法：说出 treat … seriously 先停一下 —— 意思是"重视／当回事"吗？是就换成 take。
-
-**题面**
-"我爸血压高，可他从来不把医生的话当回事。"（"当回事"用 **take** 说）
-★ 目标形式（教练看，⛔ 不进发题稿）：My dad has high blood pressure, but he never takes the doctor's advice seriously.
-
-- 2026-12-13 ❌ 首犯 · 学习日 ③ 重答 bank:490 · diff-2 ⚠️ · 原话 `always treat security issues seriously` ⇒ 更好版 take security issues seriously
-- 2026-12-14 ✅ 在池第 1 组 · `he never takes what the doctor says seriously`
-
 ### 737 · **by then**（到那时候——将来；⛔ back then 只指过去）
 类型 词组 ｜ 新建 2026-12-14
-状态 连对0 连错1 上次2026-12-14 未毕业 ｜ 题型 整句
+状态 连对1 连错0 上次2026-12-16 未毕业 ｜ 题型 整句
 
 **问题是什么**
 **by then** ＝ 到（将来某个）那时候：`In ten years, the kids will be all grown up by then.` · `I'll be asking my son about whatever's popular by then.`
@@ -855,6 +765,7 @@ diff-2 ⚠️：固定搭配是 take security issues seriously ⇒ §3.2b 能学
 ★ 目标形式（教练看，⛔ 不进发题稿）：When I retire, the kids should all be married by then.
 
 - 2026-12-14 ❌ 首犯 · 付息日 d 段重答 bank:831 · 原话 `I'll probably be asking my son about whatever's popular back then`
+- 2026-12-16 ✅ 在池第 1 组 [2] · `the kids should all have families of their own by then` —— by then 用对；前半句 By the time 与 by then 叠了一层（题面带的，只进 diff-2）
 
 ## 迁移说明（2026-08-18）
 

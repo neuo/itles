@@ -68,7 +68,7 @@
 
 ### 2 · 修饰语必须紧贴它修饰的那个东西（从句贴先行词／补语贴名词／状语贴动词）
 类型 结构 ｜ 旧号 B2b＋B194
-状态 连对2 连错0 上次2026-12-12 ｜ **🎓 已毕业 2026-12-12** ｜ **回潮 2026-12-07**（08-21 毕业 → 12-07 付息日 复检第 4 组 #537 题里写成 `… by our class monitor all by themselves, who collected all the photos.`，who 从句没贴先行词，撤销毕业、连对清零）｜ 题型 整句
+状态 连对2 连错0 上次2026-12-16 ｜ **🎓 已毕业 2026-12-12** ｜ **回潮 2026-12-07**（08-21 毕业 → 12-07 付息日 复检第 4 组 #537 题里写成 `… by our class monitor all by themselves, who collected all the photos.`，who 从句没贴先行词，撤销毕业、连对清零）｜ 题型 整句
 
 **问题是什么**
 **修饰语必须紧贴它修饰的那个东西**，三种形态是同一件事：
@@ -108,6 +108,7 @@
 - 2026-12-07 📝 付息日 复检第 5 组 [3]（🎓#81 题里，考点外）· `I got to know quite a few people who love mystery novels just like me at the book club.` —— at the book club 停在句尾、紧挨 just like me，轻微歧义 ⇒ ⚠️ 不判 ❌；更顺 `At the book club, I got to know …`
 - 2026-12-10 ✅ 在池第 1 组 · `The neighbor who fixed my computer for me is actually a retired engineer.` ／ `Back in my hometown, people are super welcoming to visitors from out of town.` —— who 从句紧贴 The neighbor；地点状语放句首
 - 2026-12-12 ✅ 学习日 在池第 1 组 [1] · ① `Students who skip breakfast are much more likely to drift off in class.` ② `In our neighborhood, everyone speaks really highly of the new security guard.`
+- 2026-12-16 ✅ 复检第 2 组 [1] · ① `The girl who runs the coffee shop downstairs is my high school classmate.` ② `At our school, parents have a lot of complaints about the new principal's changes.`
 - 备注 三种形态是同一件事：从句贴先行词 ／ 名词补语贴名词（地点/时间状语挪句首）／ 时间副词贴动词
 - 备注 合并 2026-08-19：#111（名词的补语必须紧贴名词）并入本条
 
@@ -15251,7 +15252,7 @@ delicious／tasty／tastes good 说的是**吃的东西**。中文"在家做饭�
 
 ### 349 · "网上／通过网络" ＝ online（⛔ through the internet）
 类型 词组 ｜ 新建 2026-09-19
-状态 连对2 连错0 上次2026-10-24 ｜ **🎓 已毕业 2026-09-22** ｜ 题型 词组
+状态 连对2 连错0 上次2026-12-16 ｜ **🎓 已毕业 2026-09-22** ｜ 题型 词组
 
 **问题是什么**
 "网上／通过网络／在网上就能…" 口语就是 **online**，一个副词，挂在句首或动词后面：
@@ -15284,6 +15285,7 @@ You can do pretty much anything online. ／ I booked it online.
   去掉"一个词 ＋ ⛔ internet"，改中文释义；换成网上挂号场景
 - 2026-10-05 ✅ 复检 · 学习日 复检第 4 组 [8]（打包）· `book a flight online` —— online
 - 2026-10-24 ✅ 复检 · 学习日 复检第 4 组 [4]d（打包）· `paying electricity and water bills online` —— online
+- 2026-12-16 ✅ 复检第 2 组 [6] · `buying train tickets online`
 
 ### 350 · let your imagination run wild（让想象力放开跑）
 类型 词组 ｜ 新建 2026-09-19
@@ -24480,7 +24482,7 @@ grand 对了；"看着普普通通"写成 looks plain as day ⇒ 习语意思用
 
 ### 614 · **monkey see, monkey do**（有样学样；独立成句当评语，⛔ 当动词接在 gonna 后面）
 类型 词组 ｜ 新建 2026-11-06
-状态 连对2 连错0 上次2026-11-15 ｜ **🎓 已毕业 2026-11-08** ｜ 题型 整句
+状态 连对2 连错0 上次2026-12-16 ｜ **🎓 已毕业 2026-11-08** ｜ 题型 整句
 
 **问题是什么**
 **monkey see, monkey do** ＝ "有样学样嘛"，是一句**独立的评语**，挂在主句后面单独说：`Kids copy everything their parents do—monkey see, monkey do.`
@@ -24511,6 +24513,7 @@ grand 对了；"看着普普通通"写成 looks plain as day ⇒ 习语意思用
 - 2026-11-08 ✅ 付息日 在池第 1 组 [8] · `The older sister tried putting on mom's lipstick, and the younger one copied her immediately—monkey see, monkey do.` —— 独立成句当评语 ✓。连对 1 → 2 ⇒ 🎓 毕业
 - 2026-11-13 ✅ 学习日 复检第 4 组 [6] · `—total monkey see, monkey do.` —— 单独当评语
 - 2026-11-15 ✅ 自发命中 · 学习日 ③ 重答 bank:1371 S5 · `it's really just monkey see, monkey do.`
+- 2026-12-16 ✅ 复检第 2 组 [5] · `it's totally monkey see, monkey do`
 
 ### 615 · **palm**（手掌、手心：my palms were sweating · sweaty palms）
 类型 词汇 ｜ 新建 2026-11-07 ｜ ⭐ 她点名要学
@@ -27255,7 +27258,7 @@ diff-2 ⚠️：light up their place 读起来像"照亮"，植物让家里好�
 
 ### 695 · **follow sb's tour ／ follow sb on tour**（追巡演、一站站跟着看）
 类型 搭配 ｜ 新建 2026-11-23
-状态 连对2 连错0 上次2026-12-03 ｜ **🎓 已毕业 2026-11-27** ｜ 题型 整句
+状态 连对2 连错0 上次2026-12-16 ｜ **🎓 已毕业 2026-11-27** ｜ 题型 整句
 
 **问题是什么**
 **follow sb's tour** ／ **follow sb on tour** ＝ 粉丝跟着歌手、乐队的巡演一站站去看：`She followed the band's tour all over Europe.` · `He followed them on tour for a whole summer.`
@@ -27283,6 +27286,7 @@ diff-2 ⚠️：travel … with her tour 读起来像她是巡演队伍里的人
 - 2026-11-25 ✅ 学习日 在池第 2 组 [5] · `She followed that band's tour for three years straight`
 - 2026-11-27 ✅ 学习日 在池第 2 组 [2] · `just to follow Jay Chou's tour` —— 连对 1 → 2 ⇒ 毕业
 - 2026-12-03 ✅ 学习日 复检第 3 组 [1] · `My roommate took a week off work just to follow her favorite singer's tour.`
+- 2026-12-16 ✅ 复检第 2 组 [2] · `followed a band's tour for six months`
 
 ### 696 · **porridge**（粥：a bowl of porridge · make porridge）
 类型 词汇 ｜ 新建 2026-11-23 ｜ ⭐ 她点名要学
@@ -27586,7 +27590,7 @@ sit tight 的意思是"原地等着"，她要说的是"闲着不干" ⇒ 选词�
 
 ### 705 · **to the point where ＋ 句子**（到了…的地步：nervous, to the point where I stutter）
 类型 句型 ｜ 新建 2026-11-25 ｜ ⭐ 她点名要学
-状态 连对2 连错0 上次2026-12-03 ｜ **🎓 已毕业 2026-11-27** ｜ 题型 整句
+状态 连对2 连错0 上次2026-12-16 ｜ **🎓 已毕业 2026-11-27** ｜ 题型 整句
 
 **问题是什么**
 **…, to the point where ＋ 完整句** ＝ 程度深到出现了后面那个结果（"…到了…的地步"）：`I get so nervous around my boss, to the point where I stutter.` · `He was exhausted, to the point where he fell asleep at his desk.`
@@ -27616,10 +27620,11 @@ where 后面接**完整句**（有主语有谓语）；也可以说 to the point
 - 2026-11-26 ✅ 学习日 在池第 2 组 [5] · `He's been under a ton of stress at work lately, to the point where he can't even sleep at night.` —— 连错 1 → 连对 1
 - 2026-11-27 ✅ 学习日 在池第 1 组 [2] · `My little brother has gotten totally hooked on video games lately, to the point where he doesn't even want to eat.` —— 连对 1 → 2 ⇒ 毕业
 - 2026-12-03 ✅ 学习日 复检第 3 组 [2] · `She was super nervous the first time she went on stage, to the point where her hands wouldn't stop shaking.`
+- 2026-12-16 ✅ 复检第 2 组 [3] · `to the point where she doesn't even have the energy to walk`
 
 ### 706 · **slack off**（偷懒、摸鱼：slack off on the job · slack off at work）
 类型 词组 ｜ 新建 2026-11-25 ｜ ⭐ 她点名要学
-状态 连对2 连错0 上次2026-12-03 ｜ **🎓 已毕业 2026-11-27** ｜ 题型 整句
+状态 连对2 连错0 上次2026-12-16 ｜ **🎓 已毕业 2026-11-27** ｜ 题型 整句
 
 **问题是什么**
 **slack off** ＝ 该干活的时候不好好干、偷懒（"摸鱼"）：`Some employees slack off when the boss isn't around.` · `Don't slack off on your studies.`
@@ -27649,6 +27654,7 @@ where 后面接**完整句**（有主语有谓语）；也可以说 to the point
 - 2026-11-26 ✅ 学习日 在池第 2 组 [6] · `so you really need to stop slacking off.` —— 连错 1 → 连对 1
 - 2026-11-27 ✅ 学习日 在池第 1 组 [3] · `the students started slacking off` —— 连对 1 → 2 ⇒ 毕业
 - 2026-12-03 ✅ 学习日 复检第 3 组 [3] · `The second the new manager went out of town on a business trip, the whole department started slacking off again.`
+- 2026-12-16 ✅ 复检第 2 组 [4] · `they started slacking off`
 
 ### 707 · **word of mouth**（口碑、口口相传：through word of mouth）
 类型 词组 ｜ 新建 2026-11-26 ｜ ⭐ 她点名要学
@@ -28472,6 +28478,37 @@ recommended list 是"推荐列表"直译，可懂但英语不这么叫 ⇒ ⚠�
 - 2026-12-12 ✅ 学习日 在池第 1 组 [3] · `My cat is super clingy—she follows me around wherever I go.`
 - 2026-12-13 ✅ 在池第 1 组 · `he's super clingy with his mom`
 
+### 732 · **zone out**（走神、发呆；⛔ drift off ＝ 迷迷糊糊睡着）
+类型 词组 ｜ 新建 2026-12-12
+状态 连对2 连错0 上次2026-12-16 ｜ **🎓 已毕业 2026-12-16** ｜ 题型 整句
+
+**问题是什么**
+**zone out** ＝ 走神、发呆、人在心不在（注意力飘走，人还醒着）：`I totally zoned out in the meeting.` · `Students zone out in class.`
+同一格里的邻居（别串）：drift off ＝ 迷迷糊糊睡着（≈ doze off／nod off）· get distracted ＝ 被别的东西分了心（有个外部干扰）
+判据一句话：人还醒着、只是脑子飘了 ⇒ zone out；眼皮打架快睡着 ⇒ drift off／doze off。
+★ 题型判整句：中文"走神"能落到 zone out／get distracted／my mind wanders 一串，词组题又不许给英文提示 ⇒ 整句 ＋ 正向点名。
+
+**怎么发现的**
+2026-12-12 学习日 在池第 1 组 [1]（#2 题面"没吃早饭的学生上课更容易走神。"）· 原话
+`Students who skip breakfast are much more likely to drift off in class.`
+考点（who 从句）✅；层2 drift off 单用偏"打瞌睡"，"走神"的意思没落准 ⇒ 选词偏了（⛔ 不是同级近义词）⇒ §3.2b 能学的表达 ⇒ 建号。
+判重三步：
+　① 目标形式 dedup "zone out" ⇒ 零命中；"mind wander" ⇒ 零命中
+　② 中文 dedup "走神" ⇒ 零命中；补查 "drift" ⇒ 只命中 🎓#486（one … another … a third 句型，历史原话里出现 drift）⇒ 否，目标是列举句型，不是"走神"
+　③ 保留新建（⛔ 建号当天不测）
+
+**我错在哪**
+她的：much more likely to **drift off** in class　　更好：much more likely to **zone out** in class
+找法：说"走神"先问自己 —— 是睡着了还是脑子飘了？脑子飘了 ⇒ zone out。
+
+**题面**
+"老板讲到一半我就走神了，他问我问题我都没听见。"（"走神"用 **zone out** 说）
+★ 目标形式（教练看，⛔ 不进发题稿）：I zoned out halfway through my boss's talk, so I didn't even hear his question.
+
+- 2026-12-12 新建 · 学习日 在池第 1 组 [1]（#2 题里）· 原话 `much more likely to drift off in class`
+- 2026-12-13 ✅ 在池第 1 组 · `I totally zoned out`
+- 2026-12-16 ✅ 在池第 1 组 [3] · `I totally zoned out`
+
 ### 733 · **bench players**（替补球员；坐替补席 ＝ be on the bench）
 类型 词组 ｜ 新建 2026-12-12 ｜ ⭐ 她点名要学
 状态 连对2 连错0 上次2026-12-14 ｜ **🎓 已毕业 2026-12-14** ｜ 题型 整句
@@ -28503,3 +28540,65 @@ recommended list 是"推荐列表"直译，可懂但英语不这么叫 ⇒ ⚠�
 - 2026-12-12 ❌ 首犯 · 学习日 复检第 3 组 [3]（#685 题里）· 她标「背一下」· 原话 `Those bench（背一下) players`
 - 2026-12-13 ✅ 在池第 1 组 · `the coach let the bench players play the whole game`
 - 2026-12-14 ✅ 在池第 1 组 · `the coach put all the bench players in`
+
+### 734 · **get stuck between floors**（电梯卡在两层之间；⛔ stopped mid-air）
+类型 词组 ｜ 新建 2026-12-12
+状态 连对2 连错0 上次2026-12-16 ｜ **🎓 已毕业 2026-12-16** ｜ 题型 整句
+
+**问题是什么**
+电梯"停在半空／卡住了"＝ **get stuck between floors**（卡在两层楼之间）：`The elevator got stuck between floors.`
+同一格里的邻居（别串）：(in) mid-air ＝ 空中、半空（飞的东西、跳起来的人：caught the ball in mid-air）· stuck **in** an elevator ＝ 人被困在电梯里（🎓#247）
+判据一句话：电梯在井道里走，中文的"半空"其实是两层楼之间 ⇒ between floors；mid-air 只留给真在空中的东西。
+★ 与 🎓#247（stuck IN）分工：那条是介词规则（人被困在空间里用 in），本条是"电梯卡在两层之间"这个固定说法。
+
+**怎么发现的**
+2026-12-12 学习日 复检第 4 组 [5]（#329 题面"电梯突然停在半空，灯也灭了，我女儿吓坏了。"）· 原话
+`The elevator suddenly stopped mid-air and the lights went out, so my daughter was totally terrified.`
+考点（terrified）✅；层2 stopped mid-air 能懂，但电梯不在空中，英语固定说法是 got stuck between floors ⇒ §3.2b 能学的表达 ⇒ 建号。
+判重三步：
+　① 目标形式 dedup "between floors"／"mid-air" ⇒ 零命中
+　② 中文 dedup "半空" ⇒ 只命中 🎓#448 elevated highway（高架路）⇒ 否，目标是高架路；"电梯"／"stuck" ⇒ 🎓#247 stuck IN · 🎓#248 stuck ON · 🎓#73 stuck WITH ⇒ 否，三条都是 stuck 后面接哪个介词的规则，目标不是 between floors
+　③ 保留新建（⛔ 建号当天不测）
+
+**我错在哪**
+她的：The elevator suddenly **stopped mid-air**　　更好：The elevator suddenly **got stuck between floors**
+找法：说电梯"停在半空／卡住了"⇒ 先想"它是不是夹在两层之间"⇒ got stuck between floors。
+
+**题面**
+"我们公司的电梯昨天卡在七楼和八楼中间，困了我们半个小时。"（"卡在…中间"用 **stuck between floors** 说）
+★ 目标形式（教练看，⛔ 不进发题稿）：The elevator at work got stuck between the seventh and eighth floors yesterday, and we were trapped for half an hour.
+
+- 2026-12-12 新建 · 学习日 复检第 4 组 [5]（#329 题里）· 原话 `The elevator suddenly stopped mid-air`
+- 2026-12-13 ✅ 在池第 1 组 · `Our office elevator got stuck between floors yesterday`
+- 2026-12-16 ✅ 在池第 1 组 [4] · `The mall elevator suddenly got stuck between floors`
+
+### 736 · **take sth seriously**（重视、把…当回事；⛔ treat sth seriously 少说）
+类型 搭配 ｜ 新建 2026-12-13
+状态 连对2 连错0 上次2026-12-16 ｜ **🎓 已毕业 2026-12-16** ｜ 题型 整句
+
+**问题是什么**
+"重视、当回事、当真" ＝ **take sth seriously**（宾语夹在中间）：`take security seriously` · `He never takes my advice seriously.` · `Don't take it so seriously.`（别太当真）
+同一格里的邻居（别串）：treat sb/sth **with** respect／care（treat 后面挂 with ＋ 态度名词）· take sth to heart（往心里去、介意）
+判据一句话：说"重视／当回事／当真"⇒ take … seriously；说"用某种态度对待"⇒ treat … with ＋ 名词。
+★ treat … seriously 语法成立但偏书面、口语里少说 ⇒ 档位 ⚠️，不是 ❌。
+
+**怎么发现的**
+2026-12-13 学习日 ③ 重答 bank:490（P3 · What are the rules people should obey at work?）· 原话
+`you have to test a system before launching it, and always treat security issues seriously.`
+diff-2 ⚠️：固定搭配是 take security issues seriously ⇒ §3.2b 能学的表达（搭配）⇒ 建号（同 #549 先例：diff-2 ⚠️ 建号记 ❌ 首犯）。
+判重三步：
+　① 目标形式 dedup "seriously" ⇒ 🎓#282 take ownership · 🎓#647 be sick of ⇒ 都只是历史句里出现 seriously，考点分别是 ownership／sick of ⇒ 否
+　② 中文 dedup "当回事" ⇒ 除本条外只命中 🎓#282（历史句"把自己的事当回事"）⇒ 否：#282 的目标是 take ownership（自己扛起来），不是"重视"
+　③ 保留新建（⛔ 建号当天不测）
+
+**我错在哪**
+她的：always **treat** security issues seriously　　更地道：always **take** security issues seriously
+找法：说出 treat … seriously 先停一下 —— 意思是"重视／当回事"吗？是就换成 take。
+
+**题面**
+"我爸血压高，可他从来不把医生的话当回事。"（"当回事"用 **take** 说）
+★ 目标形式（教练看，⛔ 不进发题稿）：My dad has high blood pressure, but he never takes the doctor's advice seriously.
+
+- 2026-12-13 ❌ 首犯 · 学习日 ③ 重答 bank:490 · diff-2 ⚠️ · 原话 `always treat security issues seriously` ⇒ 更好版 take security issues seriously
+- 2026-12-14 ✅ 在池第 1 组 · `he never takes what the doctor says seriously`
+- 2026-12-16 ✅ 在池第 1 组 [1] · `he never took it seriously`

@@ -8051,3 +8051,19 @@ c 段两件已排好：**#261 按 §3.2c③ 单拆顽固成员 action** · 09-05
 **校验**：`check --all` ERROR 0（存量提示 16）｜ `deliver`（全节 ＋ 复检节）ERROR 0 ｜ `migrate` 1⇄0
 
 **下一场 ＝ 周期 22 · L1**：pick --type learn；② lookback --pending（bank:831）；④ redo 第 1 行
+
+## 2026-12-16（周三）· 口语 L1（周期 22 第 1 个学习日）
+
+**数字**（全部 `lab.py stats`／`count`）：全档 713 ＝ problems.md 12 ＋ graduated.md 701 ｜ 🎓 701 ｜ 未毕业 12 ｜ 可出题 2 ｜ ⚡ 累计 263 条、掉过 20 ｜ 重答队列 68 道 / 未重答过 22 道
+
+- ① 在池 1 组 4 题 / 4 条：**✅4** ⇒ **毕业 3**（#732 zone out · #734 stuck between floors · #736 take sth seriously）；#737 by then 连对 1
+- ①b 复检 1 组（配额 1 ＋ 下溢 2，到期只够 1 组）6 题 / 6 条：**✅6 ❌0**
+- ② 回看 bank:831
+- ③ 重答 bank:549（首答 09-04）：零 ❌；加 online friends 一类 ＋ 原因；the same 三处全对；⚠️ complete strangers → … in real life；退步 = 收尾停在例子上
+- 新建 0
+
+**教练犯规**：复检组题号接着编成 5–10 ｜ 第 1 组记录错位进复检节（deliver 拦下）｜ #349 初稿负向排除（verify 拦下）｜ #737 题面中文叠两层时间
+
+**校验**：`check --all` ERROR 0（存量提示 16）｜ `deliver` ERROR 0 ｜ `migrate` 3⇄0
+
+**下一场 ＝ 周期 22 · L2**：pick --type learn；② lookback --pending（bank:549）；④ redo 第 1 行
