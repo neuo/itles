@@ -33,7 +33,7 @@ report() {
   if ! loaded; then echo "没装。装上：phonics/app/service.sh install"; return 1; fi
   pid="$(launchctl print "$DOMAIN/$LABEL" | awk '/^[[:space:]]*pid = /{print $3; exit}')"
   code="$(http)"
-  echo "launchd：已装（$LABEL）· 进程 ${pid:-没在跑}"
+  echo "launchd：已装（${LABEL}）· 进程 ${pid:-没在跑}"
   echo "网页：$URL → ${code:-连不上}"
   [ "$code" = 200 ]
 }

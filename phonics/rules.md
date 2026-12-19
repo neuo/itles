@@ -640,3 +640,23 @@ ecoNOMically：剥掉 -ly 剩 economical，-ical 是 S1 的后缀 → 重读 NOM
 - ea 读 `eɪ`：great `ɡreɪt` · break `breɪk`。
 - ie 读 `iː`（多在词中间）：field `fiːld` · piece `piːs` · chief。
 - ai 读 `e`：said `sed`。
+
+### P10 · ou 和 ow 的几种读法
+
+**规则**：ou 在很多词里读 `aʊ`；ow 常读 `aʊ` 或 `əʊ`，仅凭拼写不能总分清。把常见读法和词一起记。
+
+| 拼写 | 读音 | 例词 |
+|---|---|---|
+| ou | `aʊ` | cloud `klaʊd` · shout `ʃaʊt` |
+| ow | `aʊ` | brown `braʊn` · town `taʊn` |
+| ow | `əʊ` | snow `snəʊ` · grow `ɡrəʊ` |
+| ou | `ʌ` | touch `tʌtʃ` · cousin `ˈkʌzn` |
+| ou | `uː` | soup `suːp` |
+| ou | `əʊ` | though `ðəʊ` |
+
+**怎么用**：
+1. 先把 ou / ow 当一组，别拆成两个元音。
+2. ou 先试 `aʊ`。ow 在词尾常读 `əʊ`，但也有 now 这样的 `aʊ`；词中也可能两种都出现（brown / shoulder）。不认识的词查词典。
+3. 听音写词时，`aʊ` 在词中常写 ou，词尾常写 ow；同样有例外，不能由声音唯一推出拼写。
+
+**常见例外**：见表里的 touch、cousin、soup、though。ou / ow 的读音不能靠词源或一个固定的辅音环境完全判定，生词要查证。
