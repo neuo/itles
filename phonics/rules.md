@@ -33,7 +33,7 @@
 | P7 | 成对的拼写定长短：双写辅音、-dge、-tch、-ck 前读短音；单写辅音、-ge、-ke 前读长音（重点） | dinner / diner · bridge / page | 第 14 次 |
 | P8 | 词尾的 y：单音节词读 aɪ，多音节词读 i（重点） | my · happy | 第 15 次 |
 | P9 | 常见元音组合：ai / ay → eɪ · ee / ea → iː · oa → əʊ · ie / igh → aɪ | rain · see · boat · pie | 第 16 次 |
-| P10 | ou、ow 默认读 aʊ；ow 也常读 əʊ，ou 还有 ʌ 等读法（重点） | out · now · snow · touch | 未讲 |
+| P10 | ou 常读 aʊ，另有例外；ow 常读 aʊ 或 əʊ，生词需查证（重点） | out · now · snow · touch | 第 17 次 |
 | P11 | oo 读 uː 或 ʊ；ew、ue 读 uː（重点） | moon · book · new · blue | 未讲 |
 | P12 | au / aw 读 ɔː · oi / oy 读 ɔɪ | law · coin · boy | 未讲 |
 | P13 | ar → ɑːr · or → ɔːr · er / ir / ur → ɜːr（三种拼写一个音）；美音 r 都要读（重点） | car · born · bird · fur | 未讲 |
@@ -660,3 +660,8 @@ ecoNOMically：剥掉 -ly 剩 economical，-ical 是 S1 的后缀 → 重读 NOM
 3. 听音写词时，`aʊ` 在词中常写 ou，词尾常写 ow；同样有例外，不能由声音唯一推出拼写。
 
 **常见例外**：见表里的 touch、cousin、soup、though。ou / ow 的读音不能靠词源或一个固定的辅音环境完全判定，生词要查证。
+
+**这条能帮你判断到哪一步**（第 17 次复核）：
+- 陌生词里的 ou 可以先试 aʊ，再查词典确认；这是猜读的起点，不能保证正确。
+- ow 的 aʊ 和 əʊ 都常见。像 crowd / growl 读 aʊ，snow / grow 读 əʊ，单看这两个字母不能定。学过的词可以直接认读；没学过的查读音。
+- 听到 aʊ 也不能唯一决定写 ou 还是 ow。拼写题要结合已学词的拼写，陌生词先查证。

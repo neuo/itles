@@ -1,5 +1,5 @@
 {
-  "session": 16,
+  "session": 17,
   "ladder": [
     1,
     2,
@@ -9,11 +9,11 @@
   "rules": [
     {
       "id": "S1",
-      "box": 2,
+      "box": 4,
       "added": 1,
-      "lastReview": 10,
-      "nextDue": 12,
-      "rechecks": 6,
+      "lastReview": 17,
+      "nextDue": 21,
+      "rechecks": 7,
       "log": [
         {
           "n": 2,
@@ -59,16 +59,21 @@
           "n": 10,
           "kind": "recheck",
           "result": "ok"
+        },
+        {
+          "n": 17,
+          "kind": "recheck",
+          "result": "ok"
         }
       ]
     },
     {
       "id": "S2",
-      "box": 4,
+      "box": 8,
       "added": 2,
-      "lastReview": 11,
-      "nextDue": 15,
-      "rechecks": 4,
+      "lastReview": 17,
+      "nextDue": 25,
+      "rechecks": 5,
       "log": [
         {
           "n": 3,
@@ -97,16 +102,21 @@
           "n": 11,
           "kind": "recheck",
           "result": "ok"
+        },
+        {
+          "n": 17,
+          "kind": "recheck",
+          "result": "ok"
         }
       ]
     },
     {
       "id": "S3",
-      "box": 1,
+      "box": 2,
       "added": 3,
-      "lastReview": 12,
-      "nextDue": 17,
-      "rechecks": 4,
+      "lastReview": 17,
+      "nextDue": 19,
+      "rechecks": 5,
       "log": [
         {
           "n": 4,
@@ -143,16 +153,21 @@
           "words": [
             "brandeer"
           ]
+        },
+        {
+          "n": 17,
+          "kind": "recheck",
+          "result": "ok"
         }
       ]
     },
     {
       "id": "S4",
-      "box": 4,
+      "box": 8,
       "added": 4,
-      "lastReview": 12,
-      "nextDue": 16,
-      "rechecks": 4,
+      "lastReview": 17,
+      "nextDue": 25,
+      "rechecks": 5,
       "log": [
         {
           "n": 5,
@@ -179,6 +194,11 @@
         },
         {
           "n": 12,
+          "kind": "recheck",
+          "result": "ok"
+        },
+        {
+          "n": 17,
           "kind": "recheck",
           "result": "ok"
         }
@@ -307,11 +327,11 @@
     },
     {
       "id": "P2",
-      "box": 1,
+      "box": 2,
       "added": 9,
-      "lastReview": 14,
-      "nextDue": 16,
-      "rechecks": 4,
+      "lastReview": 17,
+      "nextDue": 19,
+      "rechecks": 5,
       "log": [
         {
           "n": 10,
@@ -350,16 +370,21 @@
           "words": [
             "psychic"
           ]
+        },
+        {
+          "n": 17,
+          "kind": "recheck",
+          "result": "ok"
         }
       ]
     },
     {
       "id": "P3",
-      "box": 4,
+      "box": 8,
       "added": 10,
-      "lastReview": 13,
-      "nextDue": 17,
-      "rechecks": 2,
+      "lastReview": 17,
+      "nextDue": 25,
+      "rechecks": 3,
       "log": [
         {
           "n": 11,
@@ -370,16 +395,21 @@
           "n": 13,
           "kind": "recheck",
           "result": "ok"
+        },
+        {
+          "n": 17,
+          "kind": "recheck",
+          "result": "ok"
         }
       ]
     },
     {
       "id": "P4",
-      "box": 2,
+      "box": 4,
       "added": 11,
-      "lastReview": 15,
-      "nextDue": 17,
-      "rechecks": 3,
+      "lastReview": 17,
+      "nextDue": 21,
+      "rechecks": 4,
       "log": [
         {
           "n": 12,
@@ -396,6 +426,11 @@
         },
         {
           "n": 15,
+          "kind": "recheck",
+          "result": "ok"
+        },
+        {
+          "n": 17,
           "kind": "recheck",
           "result": "ok"
         }
@@ -443,14 +478,19 @@
     },
     {
       "id": "P7",
-      "box": 2,
+      "box": 4,
       "added": 14,
-      "lastReview": 15,
-      "nextDue": 17,
-      "rechecks": 1,
+      "lastReview": 17,
+      "nextDue": 21,
+      "rechecks": 2,
       "log": [
         {
           "n": 15,
+          "kind": "recheck",
+          "result": "ok"
+        },
+        {
+          "n": 17,
           "kind": "recheck",
           "result": "ok"
         }
@@ -477,6 +517,15 @@
       "added": 16,
       "lastReview": null,
       "nextDue": 17,
+      "rechecks": 0,
+      "log": []
+    },
+    {
+      "id": "P10",
+      "box": 1,
+      "added": 17,
+      "lastReview": null,
+      "nextDue": 18,
       "rechecks": 0,
       "log": []
     }
