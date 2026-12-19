@@ -1680,7 +1680,7 @@ give or take · sick and tired · safe and sound —— 词序焊死（back and 
 
 ### 46 · 主语复数，表语也要复数（hobbies are things you choose）
 类型 语法 ｜ 旧号 B68
-状态 连对2 连错0 上次2026-12-13 ｜ **回潮 2026-12-10**（09-09 毕业 → 12-10 学习日 复检第 3 组 [7] `All this old furniture is things my grandma left behind.`：不可数单数主语配复数表语 things，撤销毕业、连对清零）｜ **🎓 已毕业 2026-12-13**（连对2 ＝ 12-12 ＋ 12-13；12-10 回潮后第二次毕业）｜ 题型 整句
+状态 连对2 连错0 上次2026-12-18 ｜ **回潮 2026-12-10**（09-09 毕业 → 12-10 学习日 复检第 3 组 [7] `All this old furniture is things my grandma left behind.`：不可数单数主语配复数表语 things，撤销毕业、连对清零）｜ **🎓 已毕业 2026-12-13**（连对2 ＝ 12-12 ＋ 12-13；12-10 回潮后第二次毕业）｜ 题型 整句
 
 **问题是什么**
 **主语复数，表语也要复数**：hobbies **are things** you choose —— 表语用**名词**说。
@@ -1723,6 +1723,7 @@ give or take · sick and tired · safe and sound —— 词序焊死（back and 
 - 2026-12-10 ❌ 复检第 3 组 [7] · `All this old furniture is things my grandma left behind.` —— 不可数单数主语配复数表语 ⇒ **回潮**（最小改 `All these old pieces of furniture are things my grandma left behind.`；主语留 furniture 就说 `is stuff`）
 - 2026-12-12 ✅ 学习日 在池第 1 组 [2] · `These apps on my phone are things I rely on every single day.`
 - 2026-12-13 ✅ 在池第 1 组 · `All these weekend chores are the things I hate doing the most.`
+- 2026-12-18 ✅ 复检第 2 组 [1] · `Sorting receipts and doing my taxes are the two things I dread doing the most every year.`
 
 ### 47 · 反差句两边都要说完（连接词用 but/whereas，不用 and）
 类型 结构 ｜ 旧号 B69
@@ -14799,7 +14800,7 @@ get 直接带宾语是"拿到／得到"（get a ticket／get the message）—�
 
 ### 338 · end up ＋ -ing（⛔ end up to do／end up to -ing／end up with -ing）
 类型 词组 ｜ 新建 2026-09-13 ｜ 与 🎓#113 互斥（那条考"都要"那一层，本条考 end up 后面的形）
-状态 连对2 连错0 上次2026-11-16 ｜ 题型 整句 ｜ **回潮 2026-10-30**（09-15 毕业 → 10-30 学习日在池第 1 组 [10]（#557 题里）`ending up with smearing cream all over his face`：end up 和 -ing 中间夹了 with，撤销毕业、连对清零） ｜ **🎓 已毕业 2026-11-02**（回潮后重新毕业：11-01 ✅ ＋ 11-02 ✅）
+状态 连对2 连错0 上次2026-12-18 ｜ 题型 整句 ｜ **回潮 2026-10-30**（09-15 毕业 → 10-30 学习日在池第 1 组 [10]（#557 题里）`ending up with smearing cream all over his face`：end up 和 -ing 中间夹了 with，撤销毕业、连对清零） ｜ **🎓 已毕业 2026-11-02**（回潮后重新毕业：11-01 ✅ ＋ 11-02 ✅）
 
 **问题是什么**
 **end up ＋ -ing** ＝ 最后落到（做）某事：end up queuing ／ end up doing it myself ／ end up making a mess。
@@ -14843,6 +14844,7 @@ end up 后面**直接接 -ing**（或名词／介词短语：end up in hospital 
 - 2026-11-02 ✅ 学习日 在池第 1 组 [1] · `We originally just wanted to pop in and look around, but ended up buying a new refrigerator.` —— ended up buying（end up ＋ -ing）。连对 1 → 2 ⇒ 🎓 毕业
 - 2026-11-06 ✅ 复检 · 学习日 复检第 4 组 [1] · `…but I ended up carrying out three whole shopping bags.`
 - 2026-11-16 ✅ 复检 · 学习日 复检第 4 组 [1] · `I only meant to take a quick ten-minute nap, but I ended up sleeping straight through until dark.` —— ended up sleeping（她标 meant 和 want to 对比学下 ⇒ 另建 #688）
+- 2026-12-18 ✅ 复检第 3 组 [2] · `I ended up calling a cab`
 
 ### 339 · reach sb（联系上；直接带宾语，⛔ get reach sb）
 类型 词组 ｜ 新建 2026-09-13 ｜ 与 🎓#130 互斥（那条考 can／be able to，本条考 reach 的形）
@@ -15211,7 +15213,7 @@ For me, reading is more relaxing.（主语不是回指 X 的代词）· 🎓#135
 
 ### 348 · "好吃"挂在吃的东西上：the food tastes better（⛔ cooking is delicious）
 类型 搭配 ｜ 新建 2026-09-19
-状态 连对2 连错0 上次2026-10-25 ｜ **🎓 已毕业 2026-09-22** ｜ 题型 整句
+状态 连对2 连错0 上次2026-12-18 ｜ **🎓 已毕业 2026-09-22** ｜ 题型 整句
 
 **问题是什么**
 delicious／tasty／tastes good 说的是**吃的东西**。中文"在家做饭更好吃"把动作和做出来的饭说成一件事，
@@ -15249,6 +15251,7 @@ delicious／tasty／tastes good 说的是**吃的东西**。中文"在家做饭�
 - 2026-10-05 ✅ 复检 · 学习日 复检第 4 组 [6] · `My grandma's braised pork tastes so much better than what they serve at restaurants.` —— "好吃"挂在吃的东西上（tastes better）
   ★ 同句她标背 braised ⇒ 新建 #412，不算本条
 - 2026-10-25 ✅ 复检 · 学习日 复检第 4 组 [7] · `The dumplings in this shop are handmade, tasting so much better than frozen ones you buy at the store.` —— "好吃"挂在 dumplings 上、用 taste ✓（-ing 连接偏书面，★ 给了 so they taste，不建号）
+- 2026-12-18 ✅ 复检第 4 组 [1] · `The coffee I make myself tastes way better than what comes out of the office machine.`
 
 ### 349 · "网上／通过网络" ＝ online（⛔ through the internet）
 类型 词组 ｜ 新建 2026-09-19
@@ -15289,7 +15292,7 @@ You can do pretty much anything online. ／ I booked it online.
 
 ### 350 · let your imagination run wild（让想象力放开跑）
 类型 词组 ｜ 新建 2026-09-19
-状态 连对2 连错0 上次2026-10-25 ｜ **🎓 已毕业 2026-09-22** ｜ 题型 整句
+状态 连对2 连错0 上次2026-12-18 ｜ **🎓 已毕业 2026-09-22** ｜ 题型 整句
 
 **问题是什么**
 "让想象力自由发挥／放开想" ＝ **let your imagination run wild**（固定说法；run free 同样地道）。
@@ -15320,10 +15323,11 @@ You can do pretty much anything online. ／ I booked it online.
   点名 run，let … imagination … wild 怎么搭留给她；换成孩子放假场景
 - 2026-10-05 ✅ 复检 · 学习日 复检第 4 组 [7] · `… just let your imagination run wild.` —— let your imagination run wild
 - 2026-10-25 ✅ 复检 · 学习日 复检第 4 组 [8] · `This Lego set doesn't come with a manual, so the kids can just let their imagination run wild and build whatever comes to mind.` —— let their imagination run wild
+- 2026-12-18 ✅ 复检第 4 组 [2] · `let the audience's imagination run wild`
 
 ### 351 · feel ＋ 名词必须加 like（it feels **like** a mini-escape）
 类型 语法 ｜ 新建 2026-09-20
-状态 连对2 连错0 上次2026-10-25 ｜ **🎓 已毕业 2026-09-22** ｜ 题型 整句
+状态 连对2 连错0 上次2026-12-18 ｜ **🎓 已毕业 2026-09-22** ｜ 题型 整句
 
 **问题是什么**
 **feel 后面挂名词，中间必须有 like**：It feels **like** a mini-escape. ／ It feels **like** home. ／ That felt **like** a waste of time.
@@ -15357,10 +15361,11 @@ feel like ＋ **-ing** ＝ 想做某事（🎓#258 whenever they feel like it）
   去掉"像那个词不许省 ＋ ⛔ is／seems"，改零提示；换成咖啡馆像家场景 —— feel 直接挂名词这条路照旧开着
 - 2026-10-05 ✅ 复检 · 学习日 复检第 4 组 [9] · `Living in this small town almost feels like you're on vacation.` —— feels like ＋ 从句，like 没漏
 - 2026-10-25 ✅ 复检 · 学习日 复检第 4 组 [9] · `The Monday morning meeting lasted for three solid hours, so it felt like running a marathon.` —— felt like running a marathon（like 在 ✓）
+- 2026-12-18 ✅ 复检第 4 组 [3] · `feels just like hanging out at a friend's place`
 
 ### 352 · "亲眼看到真东西" ＝ seeing the real thing（⛔ the real-life feeling）
 类型 词组 ｜ 新建 2026-09-20
-状态 连对2 连错0 上次2026-10-25 ｜ **🎓 已毕业 2026-09-26** ｜ 题型 整句
+状态 连对2 连错0 上次2026-12-18 ｜ **🎓 已毕业 2026-09-26** ｜ 题型 整句
 
 **问题是什么**
 中文"真实感／实物感"别硬拼成一个名词（the real-life feeling）。英语把它说成**动作**：
@@ -15398,6 +15403,7 @@ feel like ＋ **-ing** ＝ 想做某事（🎓#258 whenever they feel like it）
 - 2026-09-29 📝 补题面（上一批 🎓#352 状态行改了整句、题面节替换没落上，本行补记新场景：照片比不上亲眼看）
 - 2026-10-06 ✅ 学习日 复检第 3 组 [6]（题面"在博物馆看到真迹，跟在书上看图片完全不是一回事"）· `Seeing the real deal in a museum is a completely different story from looking at pictures in a book.` —— the real deal 与 the real thing 同义，合法且贴题面
 - 2026-10-25 ✅ 复检 · 学习日 复检第 4 组 [10] · `I've watched giant pandas on video countless times, but nothing beats seeing the real thing in person in Chengdu.` —— seeing the real thing
+- 2026-12-18 ✅ 复检第 4 组 [4] · `nothing beats seeing them in real life`
 
 ### 353 · vibe 是【地方带的】，人不待在 vibe 里（a place with a different vibe）
 类型 搭配 ｜ 新建 2026-09-20
@@ -22720,7 +22726,7 @@ background story 能懂，但"背景故事"英语有现成的一个词 backstory
 
 ### 562 · **the next／past few days**（"这几天"（眼下短期）＝ for the next few days／the past few days；⛔ these days）
 类型 词组 ｜ 新建 2026-10-27
-状态 连对2 连错0 上次2026-11-16 ｜ **🎓 已毕业 2026-11-03** ｜ 题型 整句
+状态 连对2 连错0 上次2026-12-18 ｜ **🎓 已毕业 2026-11-03** ｜ 题型 整句
 
 **问题是什么**
 中文"这几天"说的是**眼下短短几天**：往后几天 ⇒ **for the next few days**／over the next few days；过去几天 ⇒ **for the past few days**／the last few days（一般配完成时：`It's been raining for the past few days.`）。
@@ -22754,10 +22760,11 @@ background story 能懂，但"背景故事"英语有现成的一个词 backstory
 - 2026-11-03 ✅ 付息日 a 段在池第 1 组 [1] · `I'm out of town on business for the next few days, so just drop me a message on WeChat if you need anything.` —— for the next few days。连对 1 → 2 ⇒ 🎓 毕业
 - 2026-11-07 ✅ 复检 · 学习日 复检第 3 组 [1] · `I've had a sore throat for the last few days, and it's even hard to talk.` —— for the last few days ✓
 - 2026-11-16 ✅ 复检 · 学习日 复检第 4 组 [4] · `I've been moving over the past few days, and I'm so sore I can barely stand up straight.` —— over the past few days
+- 2026-12-18 ✅ 复检第 3 组 [3] · `For the next few days, I have to look after my neighbor's cat`
 
 ### 563 · **stall**（车熄火：the car stalled · stall the car；⛔ 与 market stall 摊位串）
 类型 词汇 ｜ 新建 2026-10-30 ｜ ⭐ 她点名要学
-状态 连对2 连错0 上次2026-11-16 ｜ **🎓 已毕业 2026-11-02** ｜ 题型 整句
+状态 连对2 连错0 上次2026-12-18 ｜ **🎓 已毕业 2026-11-02** ｜ 题型 整句
 
 **问题是什么**
 **stall** ＝ （发动机）熄火、开着开着自己憋灭了：`The car stalled at the lights.` · `I kept stalling the car.`（人当主语也行：我把车弄熄火了）。
@@ -22787,10 +22794,11 @@ background story 能懂，但"背景故事"英语有现成的一个词 backstory
 - 2026-11-02 ✅ 学习日 在池第 1 组 [3] · `Back when I was just learning to drive, I'd panic at intersections and stall the engine.` —— stall the engine（人当主语）。连对 1 → 2 ⇒ 🎓 毕业
 - 2026-11-06 ✅ 复检 · 学习日 复检第 4 组 [2] · `…it stalled right after I pulled out.`
 - 2026-11-16 ✅ 复检 · 学习日 复检第 4 组 [2] · `Our old tractor stalled halfway down the road, and we couldn't get it to start again no matter what.` —— Our old tractor stalled
+- 2026-12-18 ✅ 复检第 3 组 [4] · `My used car stalled in the parking lot yesterday`
 
 ### 564 · **hail**（冰雹，不可数；一场冰雹 ＝ a hailstorm）
 类型 词汇 ｜ 新建 2026-10-30 ｜ ⭐ 她点名要学
-状态 连对2 连错0 上次2026-11-16 ｜ **🎓 已毕业 2026-11-03** ｜ 题型 整句
+状态 连对2 连错0 上次2026-12-18 ｜ **🎓 已毕业 2026-11-03** ｜ 题型 整句
 
 **问题是什么**
 **hail** ＝ 冰雹（不可数）：`There was hail the size of golf balls.`；一场冰雹 ＝ **a hailstorm**（一个词）；一颗颗冰雹 ＝ hailstones；动词 `It's hailing.` ＝ 正在下冰雹。
@@ -22825,10 +22833,11 @@ background story 能懂，但"背景故事"英语有现成的一个词 backstory
 - 2026-11-03 ✅ 付息日 a 段在池第 1 组 [2] · `Last summer, a sudden hailstorm knocked nearly all the apples off the trees in our orchard.` —— a sudden hailstorm（点名只给 hail）。连对 1 → 2 ⇒ 🎓 毕业
 - 2026-11-07 ✅ 复检 · 学习日 复检第 3 组 [2] · `There was a sudden hailstorm on the highway yesterday, so everyone parked under the overpass.` —— a sudden hailstorm ✓
 - 2026-11-16 ✅ 复检 · 学习日 复检第 4 组 [5] · `The day we went hiking, it suddenly started to hail halfway up, and the hailstones actually hurt my head.` —— it suddenly started to hail · the hailstones（hail 当动词，合法；她标 halfway 学下 ⇒ 另建 #689）
+- 2026-12-18 ✅ 复检第 3 组 [5] · `it suddenly started hailing`
 
 ### 565 · **grand**（口语：一千块；thirty grand ＝ 三万，⛔ grands）
 类型 词汇 ｜ 新建 2026-10-30 ｜ ⭐ 她点名要学
-状态 连对2 连错0 上次2026-11-16 ｜ **🎓 已毕业 2026-11-02** ｜ 题型 整句
+状态 连对2 连错0 上次2026-12-18 ｜ **🎓 已毕业 2026-11-02** ｜ 题型 整句
 
 **问题是什么**
 **grand** ＝ 口语里的"一千（块钱）"：`thirty grand` ＝ 三万 · `It cost me five grand.`；复数不加 s（⛔ thirty grands）。
@@ -22858,10 +22867,11 @@ background story 能懂，但"背景故事"英语有现成的一个词 backstory
 - 2026-11-02 ✅ 学习日 在池第 1 组 [5] · `They spent nearly fifty grand back and forth just remodeling their kitchen.` —— fifty grand（不加 s）。连对 1 → 2 ⇒ 🎓 毕业；同句 back and forth ⇒ 新建 #570
 - 2026-11-06 ✅ 复检 · 学习日 复检第 4 组 [3] · `…but it actually cost like twenty grand.`（同句 looks plain as day 另建 #612）
 - 2026-11-16 ✅ 复检 · 学习日 复检第 4 组 [3] · `The summer camp my daughter went to cost five grand, though she had a blast.` —— cost five grand
+- 2026-12-18 ✅ 复检第 3 组 [6] · `That used motorcycle of his cost four grand.`
 
 ### 566 · **street vendor**（路边摊贩：buy／get sth FROM a street vendor；摊子本身 ＝ a street stall）
 类型 词汇 ｜ 新建 2026-11-01 ｜ ⭐ 她点名要学
-状态 连对2 连错0 上次2026-11-16 ｜ **🎓 已毕业 2026-11-03** ｜ 题型 整句
+状态 连对2 连错0 上次2026-12-18 ｜ **🎓 已毕业 2026-11-03** ｜ 题型 整句
 
 **问题是什么**
 **street vendor** ＝ 在路边摆摊卖东西的人（卖小吃、卖水果的那种）；东西是从人手里买的 ⇒ `buy／get sth from a street vendor`：`I grabbed some dumplings from a street vendor.`
@@ -22892,10 +22902,11 @@ background story 能懂，但"背景故事"英语有现成的一个词 backstory
 - 2026-11-03 ✅ 付息日 a 段在池第 1 组 [3] · `I grabbed a stick of grilled squid from a local vendor at the night market.` —— from a local vendor（点名只给 vendor）。连对 1 → 2 ⇒ 🎓 毕业；同句新建 #581 #582 #583
 - 2026-11-07 ✅ 复检 · 学习日 复检第 3 组 [3] · `Back when I was little, I loved getting candied haws from the street vendor outside our school.` —— from the street vendor ✓
 - 2026-11-16 ✅ 复检 · 学习日 复检第 4 组 [6] · `There are a few street vendors right outside the train station selling roasted sweet potatoes.` —— a few street vendors
+- 2026-12-18 ✅ 复检第 3 组 [7] · `I bought a hat from a street vendor by the beach.`
 
 ### 567 · **make a point of ＋ -ing**（特意、专门去做某事：He made a point of booking a table with a view.）
 类型 词组 ｜ 新建 2026-11-01 ｜ ⭐ 她点名要学
-状态 连对2 连错0 上次2026-11-16 ｜ **🎓 已毕业 2026-11-03** ｜ 题型 整句
+状态 连对2 连错0 上次2026-12-18 ｜ **🎓 已毕业 2026-11-03** ｜ 题型 整句
 
 **问题是什么**
 **make a point of doing sth** ＝ 特意／专门去做（当成一件要紧事去做，常带"有心、用心"的意思）：
@@ -22928,10 +22939,11 @@ background story 能懂，但"背景故事"英语有现成的一个词 backstory
 - 2026-11-03 ✅ 付息日 a 段在池第 1 组 [4] · `Whenever my grandmother makes dumplings, she always makes a point of making a bigger batch for us to take back.` —— makes a point of making（点名只给 point）。连对 1 → 2 ⇒ 🎓 毕业；同句 take back ⇒ 新建 #584
 - 2026-11-07 ✅ 复检 · 学习日 复检第 3 组 [4] · `Whenever my roommate hits the grocery store, he makes a point of grabbing me my favorite yogurt.` —— makes a point of ＋ -ing ✓
 - 2026-11-16 ✅ 复检 · 学习日 复检第 4 组 [7] · `My mom makes a point of checking if the door is locked every single night before bed.` —— makes a point of checking
+- 2026-12-18 ✅ 复检第 3 组 [8] · `I always make a point of calling my grandma`
 
 ### 568 · **pitch a tent**（搭帐篷；也说 put up／set up a tent；⛔ build a tent）
 类型 词组 ｜ 新建 2026-11-01 ｜ ⭐ 她点名要学
-状态 连对2 连错0 上次2026-11-16 ｜ **🎓 已毕业 2026-11-03** ｜ 题型 整句
+状态 连对2 连错0 上次2026-12-18 ｜ **🎓 已毕业 2026-11-03** ｜ 题型 整句
 
 **问题是什么**
 **pitch a tent** ＝ 搭帐篷（露营时最常用的那个动词）：`We pitched our tent by the lake.`
@@ -22962,10 +22974,11 @@ background story 能懂，但"背景故事"英语有现成的一个词 backstory
 - 2026-11-03 ✅ 付息日 a 段在池第 1 组 [5] · `We picked a flat patch of ground by the lake and got the tent pitched in thirty minutes.` —— got the tent pitched（点名只给 pitch）。连对 1 → 2 ⇒ 🎓 毕业
 - 2026-11-07 ✅ 复检 · 学习日 复检第 3 组 [5] · `Since it was their first time camping, the kids insisted on pitching the tent all by themselves.` —— pitching the tent ✓
 - 2026-11-16 ✅ 复检 · 学习日 复检第 4 组 [8] · `It was super windy that day, and it took the three of us a whole hour just to pitch the tent.` —— pitch the tent
+- 2026-12-18 ✅ 复检第 3 组 [9] · `we quickly pitched our tent by the edge of the woods`
 
 ### 569 · **here in ＋ 地名**（here in Chengdu；⛔ here, Chengdu）
 类型 搭配 ｜ 新建 2026-11-01
-状态 连对2 连错0 上次2026-11-16 ｜ **🎓 已毕业 2026-11-03** ｜ 题型 整句
+状态 连对2 连错0 上次2026-12-18 ｜ **🎓 已毕业 2026-11-03** ｜ 题型 整句
 
 **问题是什么**
 说"就在这儿（某城市／某国）" ⇒ **here in ＋ 地名**：`a stadium here in Chengdu` · `here in China` · `back home in Sichuan`。
@@ -22995,6 +23008,7 @@ here 后面丢了 in，逗号直接挂地名 ⇒ ❌（08-16 首答同一处写�
 - 2026-11-03 ✅ 付息日 a 段在池第 1 组 [6] · `Subways come every three minutes or so here in Shanghai.` —— here in Shanghai。连对 1 → 2 ⇒ 🎓 毕业
 - 2026-11-07 ✅ 复检 · 学习日 复检第 3 组 [6] · `Here in Guangzhou, summer pretty much means rain every day.` —— Here in Guangzhou ✓
 - 2026-11-16 ✅ 复检 · 学习日 复检第 4 组 [9] · `Here in Beijing, we get sandstorms pretty often in the spring.` —— Here in Beijing
+- 2026-12-18 ✅ 复检第 3 组 [10] · `Here in Hangzhou, West Lake gets super crowded on weekends.`
 
 ### 570 · **in total**（前前后后／加起来一共；⛔ back and forth ＝ 来来回回）
 类型 词组 ｜ 新建 2026-11-02
@@ -27557,7 +27571,7 @@ sit tight 的意思是"原地等着"，她要说的是"闲着不干" ⇒ 选词�
 
 ### 704 · **around ＋ 节日／时间点**（那段时间前后：around Christmas · around Double Eleven）
 类型 搭配 ｜ 新建 2026-11-25
-状态 连对2 连错0 上次2026-12-06 ｜ **🎓 已毕业 2026-11-28** ｜ 题型 整句
+状态 连对2 连错0 上次2026-12-18 ｜ **🎓 已毕业 2026-11-28** ｜ 题型 整句
 
 **问题是什么**
 **around ＋ 节日／时间点** ＝ 那个节日（时间点）前后那几天：`Around Christmas, the malls are packed.` · `Prices always go up around Chinese New Year.`
@@ -27587,6 +27601,7 @@ sit tight 的意思是"原地等着"，她要说的是"闲着不干" ⇒ 选词�
 - 2026-11-26 ✅ 学习日 在池第 2 组 [8] · `Every year around the Mid-Autumn Festival, the price of mooncakes goes up.` —— 首测一次中 ⇒ 连对 1
 - 2026-11-28 ✅ 付息日 在池第 2 组 [2] · `Every year around Chinese New Year, train tickets are super hard to get.` —— 连对 1 → 2 ⇒ 🎓 毕业
 - 2026-12-06 ✅ 学习日 复检第 3 组 [1] · `Every year around my birthday, I take a few days off.` —— around。复检 ✅
+- 2026-12-18 ✅ 复检第 2 组 [3] · `I have to work overtime around Christmas every year.`
 
 ### 705 · **to the point where ＋ 句子**（到了…的地步：nervous, to the point where I stutter）
 类型 句型 ｜ 新建 2026-11-25 ｜ ⭐ 她点名要学
@@ -27658,7 +27673,7 @@ where 后面接**完整句**（有主语有谓语）；也可以说 to the point
 
 ### 707 · **word of mouth**（口碑、口口相传：through word of mouth）
 类型 词组 ｜ 新建 2026-11-26 ｜ ⭐ 她点名要学
-状态 连对2 连错0 上次2026-12-06 ｜ **🎓 已毕业 2026-11-28** ｜ 题型 整句
+状态 连对2 连错0 上次2026-12-18 ｜ **🎓 已毕业 2026-11-28** ｜ 题型 整句
 
 **问题是什么**
 **word of mouth** ＝ 靠熟人一个传一个的推荐（口碑）：`The shop grew through word of mouth.` · `Most of our customers come from word of mouth.`
@@ -27688,10 +27703,11 @@ where 后面接**完整句**（有主语有谓语）；也可以说 to the point
 - 2026-11-27 ✅ 学习日 在池第 1 组 [4] · `all their new members come purely through word of mouth` —— 连错 1 → 连对 1
 - 2026-11-28 ✅ 付息日 在池第 1 组 [1] · `its business relies completely on word of mouth` —— 连对 1 → 2 ⇒ 🎓 毕业
 - 2026-12-06 ✅ 学习日 复检第 3 组 [2] · `This guesthouse has never been listed online—guests only find out about it through word of mouth.` —— word of mouth。复检 ✅
+- 2026-12-18 ✅ 复检第 2 组 [4] · `The news spread super fast in our class—it was all by word of mouth.`
 
 ### 708 · **numb**（麻木、没知觉：my hands went numb · numb from the cold）
 类型 词汇 ｜ 新建 2026-11-26 ｜ ⭐ 她点名要学
-状态 连对2 连错0 上次2026-12-06 ｜ **🎓 已毕业 2026-11-28** ｜ 题型 整句
+状态 连对2 连错0 上次2026-12-18 ｜ **🎓 已毕业 2026-11-28** ｜ 题型 整句
 
 **问题是什么**
 **numb** ＝ 身体某处没感觉了、发木（冷、压着、打麻药）：`My fingers went numb.` · `My leg went numb from sitting cross-legged.`
@@ -27720,10 +27736,11 @@ where 后面接**完整句**（有主语有谓语）；也可以说 to the point
 - 2026-11-27 ✅ 学习日 在池第 1 组 [5] · `my legs went completely numb` —— 连错 1 → 连对 1
 - 2026-11-28 ✅ 付息日 在池第 1 组 [2] · `my fingers were completely numb from the cold` —— 连对 1 → 2 ⇒ 🎓 毕业
 - 2026-12-06 ✅ 学习日 复检第 3 组 [3] · `After the dentist numbed me up, half my face went completely numb.` —— numb。复检 ✅
+- 2026-12-18 ✅ 复检第 2 组 [5] · `the fingertips on my left hand went completely numb`
 
 ### 709 · **cubicle**（带隔板的格子间工位：in my cubicle）
 类型 词汇 ｜ 新建 2026-11-26 ｜ ⭐ 她点名要学
-状态 连对2 连错0 上次2026-12-06 ｜ **🎓 已毕业 2026-11-28** ｜ 题型 词组
+状态 连对2 连错0 上次2026-12-18 ｜ **🎓 已毕业 2026-11-28** ｜ 题型 词组
 
 **问题是什么**
 **cubicle** ＝ 开放式办公室里四周围着矮隔板的一小格：`I work in a tiny cubicle.` · `back in my cubicle`。被隔板围着 ⇒ 介词用 in。
@@ -27753,10 +27770,11 @@ where 后面接**完整句**（有主语有谓语）；也可以说 to the point
 - 2026-11-27 ✅ 学习日 在池第 1 组 [6] · `my little office cubicle with low dividers around it` —— 连错 1 → 连对 1
 - 2026-11-28 ✅ 付息日 在池第 1 组 [3] · `those little one-person office cubicles` —— 连对 1 → 2 ⇒ 🎓 毕业
 - 2026-12-06 ✅ 学习日 复检第 3 组 [4] 打包 · `the coworker's little cubicle next to mine` —— cubicle。复检 ✅
+- 2026-12-18 ✅ 复检第 2 组 [6] · `that cubicle in the corner of the office`
 
 ### 710 · **snore**（打呼噜：He snores like a train. · his snoring）
 类型 词汇 ｜ 新建 2026-11-26 ｜ ⭐ 她点名要学
-状态 连对2 连错0 上次2026-12-06 ｜ **🎓 已毕业 2026-11-28** ｜ 题型 整句
+状态 连对2 连错0 上次2026-12-18 ｜ **🎓 已毕业 2026-11-28** ｜ 题型 整句
 
 **问题是什么**
 **snore** ＝ 睡觉打呼噜、打鼾（动词）：`He snores like a train.` · `My roommate snores every night.`
@@ -27786,10 +27804,11 @@ where 后面接**完整句**（有主语有谓语）；也可以说 to the point
 - 2026-11-27 ✅ 学习日 在池第 1 组 [7] · `My dad snores so loud in his sleep that you can hear him right through the door.` —— 连错 1 → 连对 1
 - 2026-11-28 ✅ 付息日 在池第 1 组 [4] · `My roommate was snoring at night` —— 连对 1 → 2 ⇒ 🎓 毕业
 - 2026-12-06 ✅ 学习日 复检第 3 组 [5] · `My husband told me I was snoring last night, and I had no idea at all.` —— snore。复检 ✅
+- 2026-12-18 ✅ 复检第 2 组 [7] · `Our old dog snores when he's asleep too`
 
 ### 711 · **a checkup**（体检：go for a checkup · an annual checkup）
 类型 词汇 ｜ 新建 2026-11-26 ｜ ⭐ 她点名要学
-状态 连对2 连错0 上次2026-12-06 ｜ **🎓 已毕业 2026-11-28** ｜ 题型 整句
+状态 连对2 连错0 上次2026-12-18 ｜ **🎓 已毕业 2026-11-28** ｜ 题型 整句
 
 **问题是什么**
 **a checkup** ＝ 体检（可数）：`go for a checkup` · `get a checkup` · `an annual checkup` · `a dental checkup`。
@@ -27818,10 +27837,11 @@ where 后面接**完整句**（有主语有谓语）；也可以说 to the point
 - 2026-11-27 ✅ 学习日 在池第 1 组 [8] · `Our company sets up an annual checkup for all employees every year.` —— 连错 1 → 连对 1
 - 2026-11-28 ✅ 付息日 在池第 1 组 [5] · `goes to the hospital for a checkup every six months` —— 连对 1 → 2 ⇒ 🎓 毕业
 - 2026-12-06 ✅ 学习日 复检第 3 组 [6] · `I went in for a checkup last week, and the doctor told me to cut back on salt.` —— checkup。复检 ✅
+- 2026-12-18 ✅ 复检第 2 组 [8] · `I'm going to the hospital tomorrow for a routine checkup`
 
 ### 712 · **on the first try**（第一次就…、一次就成：passed on the first try）
 类型 词组 ｜ 新建 2026-11-26 ｜ ⭐ 她点名要学
-状态 连对2 连错0 上次2026-12-06 ｜ **🎓 已毕业 2026-11-28** ｜ 题型 整句
+状态 连对2 连错0 上次2026-12-18 ｜ **🎓 已毕业 2026-11-28** ｜ 题型 整句
 
 **问题是什么**
 **on the first try** ＝ 第一次尝试就（成了）：`I passed my driving test on the first try.` · `She got it right on her first try.`
@@ -27851,10 +27871,11 @@ where 后面接**完整句**（有主语有谓语）；也可以说 to the point
 - 2026-11-27 ✅ 学习日 在池第 1 组 [9] · `I passed the road test on the first try` —— 连错 1 → 连对 1
 - 2026-11-28 ✅ 付息日 在池第 1 组 [6] · `She got a 7 on her IELTS exam on her very first try`（点名已降到 lemma try）—— 连对 1 → 2 ⇒ 🎓 毕业
 - 2026-12-06 ✅ 学习日 复检第 3 组 [7] · `I nailed baking a cake on my very first try.` —— on the first try（点名已降回 first try）。复检 ✅
+- 2026-12-18 ✅ 复检第 2 组 [9] · `on her very first try`
 
 ### 713 · **sneak out of ＋ 地方**（偷偷溜出去：snuck out of class）
 类型 词组 ｜ 新建 2026-11-26 ｜ ⭐ 她点名要学
-状态 连对2 连错0 上次2026-12-06 ｜ **🎓 已毕业 2026-11-28** ｜ 题型 整句
+状态 连对2 连错0 上次2026-12-18 ｜ **🎓 已毕业 2026-11-28** ｜ 题型 整句
 
 **问题是什么**
 **sneak out (of ＋ 地方)** ＝ 偷偷溜出去：`He snuck out of class.` · `She used to sneak out of the house at night.`
@@ -27883,10 +27904,11 @@ where 后面接**完整句**（有主语有谓语）；也可以说 to the point
 - 2026-11-27 ✅ 学习日 在池第 1 组 [10] · `he snuck out the back door to take a phone call` —— 连错 1 → 连对 1
 - 2026-11-28 ✅ 付息日 在池第 1 组 [7] · `I once snuck out of the house in the middle of the night` —— 连对 1 → 2 ⇒ 🎓 毕业
 - 2026-12-06 ✅ 学习日 复检第 3 组 [8] · `Before the movie was even over, I snuck out of the theater.` —— sneak out of。复检 ✅
+- 2026-12-18 ✅ 复检第 2 组 [10] · `I snuck out of the house to grab a package`
 
 ### 714 · **catch sb in the act**（正干着坏事被撞见、逮个正着；⛔ 别混 on the spot／on site）
 类型 词组 ｜ 新建 2026-11-26 ｜ ⭐ 她点名要学 ｜ 与 🎓#590 场景互斥
-状态 连对2 连错0 上次2026-12-06 ｜ **🎓 已毕业 2026-11-28** ｜ 题型 整句
+状态 连对2 连错0 上次2026-12-18 ｜ **🎓 已毕业 2026-11-28** ｜ 题型 整句
 
 **问题是什么**
 **in the act** ＝ 正在干（坏事）的那一刻：`catch sb in the act` · `get busted in the act` · ＝ `caught red-handed`。
@@ -27917,6 +27939,7 @@ where 后面接**完整句**（有主语有谓语）；也可以说 to the point
 - 2026-11-27 ✅ 学习日 在池第 2 组 [1] · `my mom caught me right in the act` —— 连错 1 → 连对 1
 - 2026-11-28 ✅ 付息日 在池第 1 组 [8] · `the boss caught him right in the act` —— 连对 1 → 2 ⇒ 🎓 毕业
 - 2026-12-06 ✅ 学习日 复检第 3 组 [9] · `The thief was right in the middle of picking someone's pocket when the security guard caught him in the act.` —— catch sb in the act。复检 ✅
+- 2026-12-18 ✅ 复检第 3 组 [1] · `my mom caught me in the act`
 
 ### 715 · **furious**（气坏了、火冒三丈：be furious with sb · be furious about sth · look furious）
 类型 词汇 ｜ 新建 2026-11-27 ｜ ⭐ 她点名要学
@@ -28448,7 +28471,7 @@ recommended list 是"推荐列表"直译，可懂但英语不这么叫 ⇒ ⚠�
 
 ### 731 · **clingy**（黏人：a clingy dog／cat／kid）
 类型 词汇 ｜ 新建 2026-12-10 ｜ ⭐ 她点名要学
-状态 连对2 连错0 上次2026-12-13 ｜ **🎓 已毕业 2026-12-13** ｜ 题型 整句
+状态 连对2 连错0 上次2026-12-18 ｜ **🎓 已毕业 2026-12-13** ｜ 题型 整句
 
 **问题是什么**
 **clingy** ＝ 黏人、老缠着你、离不开你（宠物／小孩／伴侣都能用），常带一点"有点烦"的味道：`My cat is super clingy.` · `a clingy toddler`
@@ -28477,6 +28500,7 @@ recommended list 是"推荐列表"直译，可懂但英语不这么叫 ⇒ ⚠�
 - 2026-12-10 ❌ 首犯 · 学习日 复检第 3 组 [10]（#118 题里）· 她标「这个词学下」· 原话 `how clingy they can be`
 - 2026-12-12 ✅ 学习日 在池第 1 组 [3] · `My cat is super clingy—she follows me around wherever I go.`
 - 2026-12-13 ✅ 在池第 1 组 · `he's super clingy with his mom`
+- 2026-12-18 ✅ 复检第 2 组 [2] · `My ex-boyfriend was so clingy—he even wanted to tag along when I went grocery shopping.`
 
 ### 732 · **zone out**（走神、发呆；⛔ drift off ＝ 迷迷糊糊睡着）
 类型 词组 ｜ 新建 2026-12-12
@@ -28572,6 +28596,36 @@ recommended list 是"推荐列表"直译，可懂但英语不这么叫 ⇒ ⚠�
 - 2026-12-13 ✅ 在池第 1 组 · `Our office elevator got stuck between floors yesterday`
 - 2026-12-16 ✅ 在池第 1 组 [4] · `The mall elevator suddenly got stuck between floors`
 
+### 735 · **variety show**（综艺节目；⛔ 别串 reality show／talk show）
+类型 词汇 ｜ 新建 2026-12-13
+状态 连对2 连错0 上次2026-12-18 ｜ **🎓 已毕业 2026-12-18** ｜ 题型 词组
+
+**问题是什么**
+中文"综艺／综艺节目" ＝ **variety show**（明星做游戏、聊天、表演、搞笑的娱乐节目）：`a popular variety show` · `She's on a variety show this weekend.`
+同一格里的邻居（别串）：reality show（真人秀：拍真实生活、比赛淘汰）· talk show（访谈节目）· game show（答题闯关、有奖品）
+判据一句话：明星轮着上、做游戏、表演搞笑 ⇒ variety show；拍真实生活、有淘汰 ⇒ reality show。
+
+**怎么发现的**
+2026-12-13 学习日 复检第 2 组 [7]（#542 题面"这个综艺每期都会先讲一段嘉宾的背景故事。"）· 原话
+`Every episode of this variety show（综艺学下) starts off by sharing a bit of the guest's backstory.`
+考点 backstory ✅（#542 照记）；她在 variety show 后面标「综艺学下」⇒ 她点名要学（§2③）⇒ 建号。
+判重三步：
+　① 目标形式 dedup "variety show"／"reality show"／"talk show"／"TV show" ⇒ 零命中（TV show 只命中 🎓#428 be featured in，否：考点是"被刊登"）
+　② 中文 dedup "综艺" ⇒ 零命中；"节目" ⇒ 🎓#428 #436 #449 #542 ⇒ 都只是题面里出现"节目"二字，考点分别是 be featured in／downstairs from／knocked out／backstory ⇒ 否
+　③ 保留新建（⛔ 建号当天不测）
+
+**我错在哪**
+她的：variety show（写对了，但标了「学下」＝ 不是自己稳稳调出来的）　　目标：variety show
+找法：说到"综艺"先落 variety show，再问一句——是拍真实生活的吗？是 ⇒ reality show。
+
+**题面**
+"周末晚上全家一起看的那档综艺节目"（明星做游戏、聊天、搞笑的那种电视节目）
+★ 目标形式（教练看，⛔ 不进发题稿）：the variety show the whole family watches on weekend nights
+
+- 2026-12-13 新建 · 学习日 复检第 2 组 [7]（#542 题里）· 她标「综艺学下」· 原话 `Every episode of this variety show（综艺学下) starts off by sharing a bit of the guest's backstory.`
+- 2026-12-14 ✅ 在池第 1 组 · `that variety show the whole family watches together on weekend nights`
+- 2026-12-18 ✅ 在池第 1 组 [2] · `that celebrity game show she follows every Friday` —— 具体节目类型说法成立；variety show 为概括说法
+
 ### 736 · **take sth seriously**（重视、把…当回事；⛔ treat sth seriously 少说）
 类型 搭配 ｜ 新建 2026-12-13
 状态 连对2 连错0 上次2026-12-16 ｜ **🎓 已毕业 2026-12-16** ｜ 题型 整句
@@ -28602,3 +28656,34 @@ diff-2 ⚠️：固定搭配是 take security issues seriously ⇒ §3.2b 能学
 - 2026-12-13 ❌ 首犯 · 学习日 ③ 重答 bank:490 · diff-2 ⚠️ · 原话 `always treat security issues seriously` ⇒ 更好版 take security issues seriously
 - 2026-12-14 ✅ 在池第 1 组 · `he never takes what the doctor says seriously`
 - 2026-12-16 ✅ 在池第 1 组 [1] · `he never took it seriously`
+
+### 737 · **by then**（到那时候——将来；⛔ back then 只指过去）
+类型 词组 ｜ 新建 2026-12-14
+状态 连对2 连错0 上次2026-12-18 ｜ **🎓 已毕业 2026-12-18** ｜ 题型 整句
+
+**问题是什么**
+**by then** ＝ 到（将来某个）那时候：`In ten years, the kids will be all grown up by then.` · `I'll be asking my son about whatever's popular by then.`
+同一格里的邻居（别串）：**back then** ＝ 当年、那时候（只指过去：`Back then, we didn't have smartphones.`）· at that time（过去将来都能用，偏书面）· then（单用也行：whatever's popular then）
+判据一句话：那个时间点在今天**之后** ⇒ by then；在今天**之前** ⇒ back then。
+★ 题型判整句：过去／将来只有在句子里才现形，孤立翻"到那时候"永远对 ⇒ 整句 ＋ 点名 then。
+
+**怎么发现的**
+2026-12-14 付息日 d 段重答 bank:831（P3 · When would old people ask young people for advice?）· 原话
+`though I guess in twenty years, I'll probably be asking my son about whatever's popular back then.`
+二十年后是将来，back then 只指过去 ⇒ ❌。
+判重三步：
+　① 目标形式 dedup "back then" ⇒ 🎓#309 must have · 🎓#724 makes me cringe ⇒ 都只是历史句里出现 back then，考点分别是推测过去／cringe ⇒ 否；dedup "by then" ⇒ 零命中
+　② 中文 dedup "那时候" ⇒ 🎓#309 #144 题面里的字样，考点分别是 must have／so…that ⇒ 否
+　③ 保留新建（⛔ 建号当天不测）
+
+**我错在哪**
+她的：whatever's popular **back** then　　正确：whatever's popular **by** then
+找法：说"那时候"先问一句 —— 过去还是将来？将来 ⇒ by then，⛔ 不带 back。
+
+**题面**
+"等我退休的时候，孩子们到那时候应该都成家了。"（"到那时候"用 **then** 说）
+★ 目标形式（教练看，⛔ 不进发题稿）：When I retire, the kids should all be married by then.
+
+- 2026-12-14 ❌ 首犯 · 付息日 d 段重答 bank:831 · 原话 `I'll probably be asking my son about whatever's popular back then`
+- 2026-12-16 ✅ 在池第 1 组 [2] · `the kids should all have families of their own by then` —— by then 用对；前半句 By the time 与 by then 叠了一层（题面带的，只进 diff-2）
+- 2026-12-18 ✅ 在池第 1 组 [1] · `you should have gotten your visa by then`

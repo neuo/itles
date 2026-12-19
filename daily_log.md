@@ -8067,3 +8067,17 @@ c 段两件已排好：**#261 按 §3.2c③ 单拆顽固成员 action** · 09-05
 **校验**：`check --all` ERROR 0（存量提示 16）｜ `deliver` ERROR 0 ｜ `migrate` 3⇄0
 
 **下一场 ＝ 周期 22 · L2**：pick --type learn；② lookback --pending（bank:549）；④ redo 第 1 行
+
+## 2026-12-18（周五）· 口语 L2（周期 22 第 2 个学习日）
+
+**数字**（`lab.py stats`／`count`）全档 713 ＝ problems.md 10 ＋ graduated.md 703 ｜ 🎓 703 ｜ 未毕业 10 ｜ 可出题 0 ｜ ⚡ 累计 263 条、掉过 20 ｜ 重答队列 68 道 / 未重答过 21 道
+
+- ① 在池 1 组 2 题 / 2 条：✅2，毕业 2（#735 variety show · #737 by then）
+- ①b 复检 3 组 24 题 / 24 条：✅24，回潮 0
+- ② 回看 bank:549
+- ③ 重答 bank:875（首答 09-04）：成人语言表达的对比更完整；rarely touch it 可改为 rarely draw
+- 新建 0
+
+**校验**：`check --all` ERROR 0（存量提示 16）｜ `deliver` ERROR 0 ｜ migrate 2⇄0
+
+**下一场 ＝ 周期 22 · L3**：pick --type learn；② lookback --pending（bank:875）；④ redo 第 1 行
