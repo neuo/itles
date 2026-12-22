@@ -1,5 +1,5 @@
 {
-  "session": 17,
+  "session": 18,
   "ladder": [
     1,
     2,
@@ -269,11 +269,11 @@
     },
     {
       "id": "S7",
-      "box": 2,
+      "box": 4,
       "added": 7,
-      "lastReview": 16,
-      "nextDue": 18,
-      "rechecks": 4,
+      "lastReview": 18,
+      "nextDue": 22,
+      "rechecks": 5,
       "log": [
         {
           "n": 8,
@@ -295,6 +295,11 @@
         },
         {
           "n": 16,
+          "kind": "recheck",
+          "result": "ok"
+        },
+        {
+          "n": 18,
           "kind": "recheck",
           "result": "ok"
         }
@@ -498,14 +503,19 @@
     },
     {
       "id": "P8",
-      "box": 2,
+      "box": 4,
       "added": 15,
-      "lastReview": 16,
-      "nextDue": 18,
-      "rechecks": 1,
+      "lastReview": 18,
+      "nextDue": 22,
+      "rechecks": 2,
       "log": [
         {
           "n": 16,
+          "kind": "recheck",
+          "result": "ok"
+        },
+        {
+          "n": 18,
           "kind": "recheck",
           "result": "ok"
         }
@@ -513,19 +523,40 @@
     },
     {
       "id": "P9",
-      "box": 1,
+      "box": 2,
       "added": 16,
-      "lastReview": null,
-      "nextDue": 17,
-      "rechecks": 0,
-      "log": []
+      "lastReview": 18,
+      "nextDue": 20,
+      "rechecks": 1,
+      "log": [
+        {
+          "n": 18,
+          "kind": "recheck",
+          "result": "ok"
+        }
+      ]
     },
     {
       "id": "P10",
-      "box": 1,
+      "box": 2,
       "added": 17,
+      "lastReview": 18,
+      "nextDue": 20,
+      "rechecks": 1,
+      "log": [
+        {
+          "n": 18,
+          "kind": "recheck",
+          "result": "ok"
+        }
+      ]
+    },
+    {
+      "id": "P11",
+      "box": 1,
+      "added": 18,
       "lastReview": null,
-      "nextDue": 18,
+      "nextDue": 19,
       "rechecks": 0,
       "log": []
     }

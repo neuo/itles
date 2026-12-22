@@ -34,7 +34,7 @@
 | P8 | 词尾的 y：单音节词读 aɪ，多音节词读 i（重点） | my · happy | 第 15 次 |
 | P9 | 常见元音组合：ai / ay → eɪ · ee / ea → iː · oa → əʊ · ie / igh → aɪ | rain · see · boat · pie | 第 16 次 |
 | P10 | ou 常读 aʊ，另有例外；ow 常读 aʊ 或 əʊ，生词需查证（重点） | out · now · snow · touch | 第 17 次 |
-| P11 | oo 读 uː 或 ʊ；ew、ue 读 uː（重点） | moon · book · new · blue | 未讲 |
+| P11 | oo 读 uː 或 ʊ；ew、ue 读 uː（重点） | moon · book · new · blue | 第 18 次 |
 | P12 | au / aw 读 ɔː · oi / oy 读 ɔɪ | law · coin · boy | 未讲 |
 | P13 | ar → ɑːr · or → ɔːr · er / ir / ur → ɜːr（三种拼写一个音）；美音 r 都要读（重点） | car · born · bird · fur | 未讲 |
 | P14 | 元音 + r + e：are → er · ire → aɪər · ure → ʊr · ere → ɪr（重点） | care · fire · pure · here | 未讲 |
@@ -336,7 +336,7 @@ ecoNOMically：剥掉 -ly 剩 economical，-ical 是 S1 的后缀 → 重读 NOM
 | PO-li-tics `ˈpɑːlətɪks`：po 的 o → ɑː | po-LI-ti-cal `pəˈlɪtɪkl`：po 的 o → ə |
 | DE-mo-crat `ˈdeməkræt`：de 的 e → e | de-MO-cra-cy `dɪˈmɑːkrəsi`：de 的 e → ɪ |
 
-**拼写怎么找回来**：听到 ə，不知道写哪个字母 → 想一个同族词，这个元音在那里重读。重读时元音读足，听得出是哪个字母（或者那个词你本来就会拼），照着写。
+**拼写怎么找回来**：听到 ə，不知道写哪个字母 → 想一个同族词，这个元音在那里重读。先确认两个词里对应的是同一部分，再看它的拼写是否保留。重读能帮助听清元音，仍可能对应几种写法。同族词只提供线索。
 - PHO-to-graph 的 ə 写什么？pho-TO-gra-phy 里它重读 → o。
 - de-MO-cra-cy 的 ɪ 写什么？DE-mo-crat 里它重读 → e。
 

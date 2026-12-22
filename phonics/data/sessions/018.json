@@ -1,5 +1,5 @@
 {
-  "n": 18, "date": null, "stage": "P", "newRule": "P11",
+  "n": 18, "date": "2026-12-22", "stage": "P", "newRule": "P11",
   "note": "选读音时，重音已标好。拼写题先点「听」。题面给出的原词或拼写范围可以直接用。拿不准时勾「没把握」。",
   "items": [
     { "id":"r1","part":"recheck","type":"read","word":"coast","pseudo":false,
@@ -17,7 +17,7 @@
     { "id":"r7","part":"recheck","type":"read","word":"cloudy","pseudo":false,"prompt":"cloudy（由 cloud 加 -y 构成）",
       "options":["ˈklaʊ.di","ˈklʌ.di","ˈkluː.di"],"answer":1,"ipa":"ˈklaʊ.di","rule":"P10","explain":"cloud 里的 ou 读 aʊ。加 -y 后这个音保留。" },
     { "id":"r8","part":"recheck","type":"spell","word":"drenolation","pseudo":true,"prompt":"/ˌdrenəˈleɪʃn/　同族词 dreNOLE","promptAudio":true,
-      "options":["drenalation","drenelation","drenolation"],"answer":3,"ipa":"ˌdre.nə.ˈleɪ.ʃn","rule":"S7","explain":"第二个音节听到 ə，回看同族词中重读的 NOLE，保留 o。" },
+      "options":["drenalation","drenelation","drenolation"],"answer":3,"ipa":"ˌdre.nə.ˈleɪ.ʃn","rule":"S7","explain":"若约定 drenole 去掉末尾 e 再加 -ation，才可确定保留 o。题面只说同族，单听 ə 无法选定字母。" },
 
     { "id":"p1","part":"practice","type":"read","word":"moonlight","pseudo":false,"prompt":"moonlight（月光，由 moon 和 light 组成）",
       "options":["ˈmʊn.laɪt","ˈmuːn.laɪt"],"answer":2,"ipa":"ˈmuːn.laɪt","rule":"P11","explain":"moon 的 oo 读 uː，放进合成词仍读 uː。" },
@@ -40,5 +40,18 @@
     { "id":"p10","part":"practice","type":"spell","word":"seafood","pseudo":false,"prompt":"/ˈsiːfuːd/（海鲜，由「海」和本课学过的「食物」组成）","promptAudio":true,
       "options":["seafewd","seafued","seafood"],"answer":3,"ipa":"ˈsiː.fuːd","rule":"P11","explain":"第二部分是学过的 food，保留 oo。听到 uː 时，词义能帮你找回拼写。" }
   ],
-  "review":null
+  "review":{
+    "done":true,
+    "items":{
+      "r8":{"verdict":"warn","note":"她选 drenelation，指出 a、e、o 都可能弱读成 ə。dreNOLE 支持优先猜 o，但题面没规定假词构词时保留哪些字母。即使写出操作也会变成照抄。撤销扣分，不据此判断弱读还原能力。"},
+      "p10":{"note":"她选对 seafood。题面已把意思拆成海和食物，凭 food 的拼写即可选对。保留得分，不能据此判断能否听辨或独立拼出 uː。"}
+    },
+    "summary":["复检 7 题答对、1 题免扣，练习 10/10。","同族词能提供线索，弱读 ə 本身不能唯一还原拼写。seafood 只能说明认出了熟词拼写。后续让不同选项对应不同的音，避免靠照抄和猜拼写得分。"],
+    "qa":[
+      {"q":"符合做完了，你先看下 第 8 题","a":"预设答案是 drenolation，按保留原词 o 的假设得到。"},
+      {"q":"因为a/e/o 弱读都可以读这个","a":"对，听到 ə 不能唯一确定原字母。同族词提供线索，不能保证拼写一定保留。"},
+      {"q":"ʊ 和 uː 的音色也有区别，光把声音拖长还不够。能具体讲讲么","a":"已补进 P11。等时交替练习，发 ʊ 时舌面略降，嘴唇放松些。"},
+      {"q":"做完了么，我觉得第十题，和复核第 8 题一点都不好","a":"第 8 题把假设当成必然，第 10 题靠中文拆词就能选。第 8 题免扣，第 10 题保留答对记录。"}
+    ]
+  }
 }
