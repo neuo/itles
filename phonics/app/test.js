@@ -278,9 +278,10 @@ test('校验：summary 要数组、qa 要数组', () => {
   const a = base(); a[1].review.summary = '一句话'; hasError(mkRoot(a), /summary 要写成字符串数组/);
   const b = base(); delete b[1].review.qa; hasError(mkRoot(b), /qa 要写成数组/);
 });
-test('复检题数：默认 2，最近一次错了就 3', () => {
+test('复检题数：4 条以内每条 3 题，5 条起默认 2 题，最近错过的仍出 3 题', () => {
   const pool = core.replayPool([sess(1, { newRule: 'S1', practice: P10('S1') }), sess(2, { recheck: { S1: 'ox' }, newRule: 'S2', practice: P10('S2') })]);
-  assert.deepEqual([core.recheckCount(pool, 'S1'), core.recheckCount(pool, 'S2')], [3, 2]);
+  assert.deepEqual([core.recheckCount(pool, 'S1', 4), core.recheckCount(pool, 'S2', 4)], [3, 3]);
+  assert.deepEqual([core.recheckCount(pool, 'S1', 5), core.recheckCount(pool, 'S2', 5)], [3, 2]);
 });
 test('下一条新规则 = 课表里第一条没讲过的', () => {
   const store = mkRoot(base());

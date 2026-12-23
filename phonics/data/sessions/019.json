@@ -19,6 +19,15 @@
     {"id":"r8","part":"recheck","type":"read","word":"glide","pseudo":false,
       "options":["ɡlɪd","ɡlaɪd"],"answer":2,"ipa":"ɡlaɪd","rule":"P5","explain":"i 和词尾不发音的 e 中间只有 d，i 读长音 aɪ。"},
 
+    {"id":"r9","part":"recheck","type":"stress","word":"mavereer","pseudo":true,
+      "syllables":["ma","ve","reer"],"answer":3,"ipa":"ˌmæ.və.ˈrɪr","rule":"S3","explain":"-eer 后缀本身重读，落在最后一块 reer。"},
+    {"id":"r10","part":"recheck","type":"read","word":"trench","pseudo":false,
+      "options":["trentʃ","trenk","trenʃ"],"answer":1,"ipa":"trentʃ","rule":"P2","explain":"这里的 ch 在词尾，按常见读法读 tʃ。"},
+    {"id":"r11","part":"recheck","type":"spell","word":"sprode","pseudo":true,"prompt":"听音选拼写","promptAudio":true,
+      "options":["sprud","sprode","sprade"],"answer":2,"ipa":"sprəʊd","rule":"P5","explain":"听到 əʊ，选 o 加 d 加不发音的 e。另两项的元音分别是 ʌ 和 eɪ。"},
+    {"id":"r12","part":"recheck","type":"read","word":"plimblue","pseudo":true,
+      "options":["ˈplɪm.bljuː","ˈplɪm.blʊ","ˈplɪm.bluː"],"answer":3,"ipa":"ˈplɪm.bluː","rule":"P11","explain":"ue 紧跟 l，读 uː，和 blue 一样。"},
+
     {"id":"p1","part":"practice","type":"read","word":"fault","pseudo":false,
       "options":["fɔɪlt","faʊlt","fɔːlt"],"answer":3,"ipa":"fɔːlt","rule":"P12","explain":"au 在这里读 ɔː。元音没有向 ɪ 或 ʊ 滑动。"},
     {"id":"p2","part":"practice","type":"read","word":"boast","pseudo":false,

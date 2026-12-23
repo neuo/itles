@@ -301,8 +301,9 @@ function duePick(pool, n, order = []) {
   return { picked: due.slice(0, cap).map((r) => r.id), overflow: due.slice(cap).map((r) => r.id) };
 }
 
-// 复检时一条规则出几题：默认 2；它最近一次是错的（池里最后一条记录是 wrong）就出 3
-function recheckCount(pool, id) {
+// 复检至多 4 条时每条 3 题，更多时每条 2 题，最近错过的仍出 3 题
+function recheckCount(pool, id, pickedCount) {
+  if (pickedCount <= 4) return 3;
   const r = pool.rules.find((x) => x.id === id);
   const last = r?.log[r.log.length - 1];
   return last?.result === 'wrong' ? 3 : 2;

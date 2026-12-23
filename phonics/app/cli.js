@@ -92,8 +92,8 @@ function status() {
   const n = pool.session + 1;
   const { picked, overflow } = core.duePick(pool, n, order);
   console.log(`  该出第 ${n} 次：`);
-  const counts = picked.map((id) => `${id}×${core.recheckCount(pool, id)}`);
-  console.log(`    复检  ${picked.length ? counts.join(' ') + `（共 ${picked.reduce((k, id) => k + core.recheckCount(pool, id), 0)} 题，全用新词）` : '无（没有到期的规则）'}`);
+  const counts = picked.map((id) => `${id}×${core.recheckCount(pool, id, picked.length)}`);
+  console.log(`    复检  ${picked.length ? counts.join(' ') + `（共 ${picked.reduce((k, id) => k + core.recheckCount(pool, id, picked.length), 0)} 题，全用新词）` : '无（没有到期的规则）'}`);
   if (overflow.length) console.log(`    到期但这次排不下、顺延的：${overflow.join(' ')}`);
   const next = core.nextNewRule(store, sessions);
   const row = store.syllabus().find((r) => r.id === next);
