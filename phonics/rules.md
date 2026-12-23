@@ -35,7 +35,7 @@
 | P9 | 常见元音组合：ai / ay → eɪ · ee / ea → iː · oa → əʊ · ie / igh → aɪ | rain · see · boat · pie | 第 16 次 |
 | P10 | ou 常读 aʊ，另有例外；ow 常读 aʊ 或 əʊ，生词需查证（重点） | out · now · snow · touch | 第 17 次 |
 | P11 | oo 读 uː 或 ʊ；ew、ue 读 uː（重点） | moon · book · new · blue | 第 18 次 |
-| P12 | au / aw 读 ɔː · oi / oy 读 ɔɪ | law · coin · boy | 未讲 |
+| P12 | au / aw 读 ɔː · oi / oy 读 ɔɪ | law · coin · boy | 第 19 次 |
 | P13 | ar → ɑːr · or → ɔːr · er / ir / ur → ɜːr（三种拼写一个音）；美音 r 都要读（重点） | car · born · bird · fur | 未讲 |
 | P14 | 元音 + r + e：are → er · ire → aɪər · ure → ʊr · ere → ɪr（重点） | care · fire · pure · here | 未讲 |
 | P15 | 不发音的字母：kn- 的 k、wr- 的 w、gn 的 g、-mb 的 b（重点） | know · write · sign · climb | 未讲 |

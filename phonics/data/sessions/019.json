@@ -1,5 +1,5 @@
 {
-  "n":19,"date":null,"stage":"P","newRule":"P12",
+  "n":19,"date":"2026-12-23","stage":"P","newRule":"P12",
   "note":"听音选拼写时，先点「听」，可以重播。假词按学过的常见读法判断。拿不准就勾「没把握」。",
   "items":[
     {"id":"r1","part":"recheck","type":"read","word":"chest","pseudo":false,
@@ -49,5 +49,10 @@
     {"id":"p10","part":"practice","type":"read","word":"velnoy","pseudo":true,
       "options":["vel.ˈnɔː","vel.ˈnaɪ","vel.ˈnɔɪ"],"answer":3,"ipa":"vel.ˈnɔɪ","rule":"P12","explain":"末尾的 oy 是一个组合，读 ɔɪ。不能把 y 单独按重读的 aɪ 来读。"}
   ],
-  "review":null
+  "review":{
+    "done":true,
+    "items":{"r6":{"note":"选了 /tʃrəʊm/，勾了没把握。Oxford 美音 /krəʊm/。chest 和 trench 的 ch 都选对了。这里可能沿用了默认音，也可能注意到 chr- 但忘了对应的音。先看 ch 后是否紧跟 r 或 l。"}},
+    "summary":["复检 11/12，练习 10/10。P12 六题全对，本次五道听音选拼写也全对。","唯一错题 chrome 的元音选对了，差别只在开头。看到 chr- 先试 /kr/，再读后半段。"],
+    "qa":[{"q":"我记得复检前几天改过一次，可以多出几题的","a":"原调整放宽了规则数上限。第 19 次起复检 1–4 条时每条 3 题，本次从 8 题补到 12 题。"}]
+  }
 }
