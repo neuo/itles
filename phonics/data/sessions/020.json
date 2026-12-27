@@ -1,5 +1,5 @@
 {
-  "n":20,"date":null,"stage":"P","newRule":"P13",
+  "n":20,"date":"2026-12-27","stage":"P","newRule":"P13",
   "note":"听音题可以重播。假词按已学的常见读法判断。拿不准就勾「没把握」，复核时也可以告诉我你犹豫的是哪个音。",
   "items":[
     {"id":"r1","part":"recheck","type":"read","word":"silent","pseudo":false,
@@ -54,5 +54,18 @@
     {"id":"p10","part":"practice","type":"spell","word":"snorp","pseudo":true,"prompt":"听音选拼写","promptAudio":true,
       "options":["snarp","snirp","snorp"],"answer":3,"ipa":"snɔːrp","rule":"P13","explain":"p 前的 ɔːr 对应 or，ar 和 ir 的常见元音都不同。"}
   ],
-  "review":null
+  "review":{
+    "done":true,
+    "items":{
+      "r5":{"note":"选 um，正确 brel。她确认忽略了 ll。um-brel-la 的倒数第二块以 l 收尾，按 S6 重读 brel。"},
+      "p10":{"note":"选 snarp，原题播 snorp。她听成 /ɑːr/，据此选 ar 合理。复听原题并与两个选项的合成音对照，原题对应 /ɔːr/。本题记录合成音辨听差异，不能据此推断拼写规则遗忘。"}
+    },
+    "summary":["复检 14/15，练习 9/10。","umbrella 漏看双写 ll。snorp 保留了 r，分歧在 r 前的元音。","先听元音开头，再听 r。可对照 park 和 pork，保持首尾辅音相同。"],
+    "qa":[
+      {"q":"复检完了。**umbrella** 确实忽略 ll。另外 **snowman** 我想问下，我认识 snow，但是如果不认识呢？","a":"先尝试拆成 snow 和 man。ow 在第一部分末尾可以先试 /əʊ/，单看拼写无法保证，已补入 P10。"},
+      {"q":"另外总览也加一个美音音标表吧，另外记住我们都学美音","a":"总览已加牛津美音音标表，课程、例词、发音和判分沿用美音。"},
+      {"q":"标音表读音标的发音，不要读单词","a":"点击音标只播放单音，例词只作文字参考。"},
+      {"q":"做完了，最后我听着就是像 a:r","a":"复听原题与 snarp、snorp。原题播的是 /snɔːrp/。按听到的 /ɑːr/ 选 ar 有依据，记作本次辨音困难。"}
+    ]
+  }
 }

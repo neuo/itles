@@ -36,7 +36,7 @@
 | P10 | ou 常读 aʊ，另有例外；ow 常读 aʊ 或 əʊ，生词需查证（重点） | out · now · snow · touch | 第 17 次 |
 | P11 | oo 读 uː 或 ʊ；ew、ue 读 uː（重点） | moon · book · new · blue | 第 18 次 |
 | P12 | au / aw 读 ɔː · oi / oy 读 ɔɪ | law · coin · boy | 第 19 次 |
-| P13 | ar → ɑːr · or → ɔːr · er / ir / ur → ɜːr（三种拼写一个音）；美音 r 都要读（重点） | car · born · bird · fur | 未讲 |
+| P13 | ar → ɑːr · or → ɔːr · er / ir / ur → ɜːr（三种拼写一个音）；美音 r 都要读（重点） | car · born · bird · fur | 第 20 次 |
 | P14 | 元音 + r + e：are → er · ire → aɪər · ure → ʊr · ere → ɪr（重点） | care · fire · pure · here | 未讲 |
 | P15 | 不发音的字母：kn- 的 k、wr- 的 w、gn 的 g、-mb 的 b（重点） | know · write · sign · climb | 未讲 |
 | P16 | -ed 读 t（清辅音后）· d（浊音后）· ɪd（t、d 后）（重点） | wished · played · wanted | 未讲 |
@@ -733,3 +733,7 @@ ecoNOMically：剥掉 -ly 剩 economical，-ical 是 S1 的后缀 → 重读 NOM
 **回看基线**：假词 zark 里你已经选对了 /ɑː/，再把 r 带到 k 前就得到 /zɑːrk/。plirt 里的 ir 要一起换成 /ɜːr/，得到 /plɜːrt/。两次都检查一下末尾辅音前有没有保留 r。
 
 **常见例外**：w 后要留意，war 读 /wɔːr/，work 读 /wɜːrk/。词尾还有不发音的 e 时，先留到 P14 再判断。
+
+**怎样听 /ɑːr/ 和 /ɔːr/**
+
+把 park /pɑːrk/ 和 pork /pɔːrk/ 放在一起。两边都有 r，先听 p 刚放开时的元音。前者开口大些，嘴唇放松；后者嘴唇更圆。先慢读两遍，再换顺序听。若听成 /ɑːr/ 就选了 ar，复习时先检查听到的元音。
