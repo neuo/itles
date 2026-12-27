@@ -61,6 +61,12 @@ function toEspeak(ipa, stress) {
   return syls.map(({ mark, body }) => {
     const toks = tokenize(body);
     let v = toks.findIndex((t) => VOWEL_OUT.has(t));
+    // 独立辅音不按成音节辅音处理。_ 提示释放塞音，r- 是美音近音。
+    if (v === -1 && syls.length === 1 && toks.length === 1) {
+      const c = toks[0];
+      const sustained = { m: 'mmm', n: 'nnnnnn', N: 'NNN', l: 'lll', r: 'r-r-r-' };
+      return (sustained[c] || c) + '_';
+    }
     if (v === -1) {
       // 没有元音的音节：成音节的 l / n / m（table 的 bl、nation 的 ʃn）
       const last = toks.length - 1;

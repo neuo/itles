@@ -15,6 +15,16 @@ function test(name, fn) {
   try { fn(); passed += 1; } catch (e) { failed.push(name); console.log(`✗ ${name}\n    ${String(e.message).split('\n')[0]}`); }
 }
 
+test('单独试听辅音不补元音，词内的成音节辅音照常处理', () => {
+  for (const c of 'p b t d k ɡ f v θ ð s z ʃ ʒ tʃ dʒ m n ŋ l r h j w'.split(' ')) {
+    assert.ok(!toEspeak(c).includes('@'), c);
+  }
+  assert.equal(toEspeak('b'), 'b_');
+  assert.equal(toEspeak('tʃ'), 'tS_');
+  assert.equal(toEspeak('ˈteɪ.bl'), "t'eIb@L");
+  assert.equal(toEspeak('ˈse.vn'), "s'Ev@n");
+});
+
 // ---------- 造数据 ----------
 
 // 一道重音题：n 个音节，第 answer 个重读

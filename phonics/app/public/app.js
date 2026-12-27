@@ -472,7 +472,7 @@ async function viewDrill() {
 
 // ---------- 页面：规则 ----------
 
-// 音标、例词、整词美音。单独播放塞音容易带出额外元音，所以试听用例词。
+// 音标、例词、整词美音。试听只传音标，例词仅供阅读。
 const US_IPA = [
   ['短元音', 'ɪ sit sɪt|e bed bed|æ cat kæt|ʌ cup kʌp|ʊ put pʊt|ə about ə.ˈbaʊt'],
   ['长元音', 'iː see siː|uː too tuː|ɑː hot hɑːt|ɔː law lɔː|ɜː fur fɜːr'],
@@ -496,16 +496,23 @@ function americanIpaChart() {
   }
   function entry(value) {
     const [symbol, word, ipa] = value.split(' ');
-    const listen = () => overview.tts
-      ? playUrl(ttsUrl(ipa), 1, () => speakText(word)) : speakText(word);
+    const listen = () => playUrl(ttsUrl(symbol, { slow: true }), 1, () => {
+      clearTimeout(timer);
+      status.textContent = '暂时无法播放 /' + symbol + '/';
+      timer = setTimeout(() => { status.textContent = ''; }, 2400);
+    });
     return h('div', { class: 'ipa-cell' },
-      h('button', { class: 'ipa-copy', 'aria-label': '复制 ' + symbol, onclick: () => copy(symbol) }, symbol),
-      ipa ? h('button', { class: 'ipa-example', 'aria-label': '听美音 ' + word, onclick: listen },
-        word + ' ▷', h('small', {}, showIpa(ipa))) : h('span', {}, word));
+      ipa && h('button', { class: 'ipa-sound', 'aria-label': '听音标 ' + symbol,
+        disabled: !overview.tts, onclick: listen }, symbol, h('small', {}, ' ▷')),
+      ipa ? h('span', { class: 'ipa-example' }, word, h('small', {}, showIpa(ipa)))
+        : h('span', { class: 'ipa-example' }, symbol + ' ' + word),
+      h('button', { class: 'ipa-copy', 'aria-label': '复制 ' + symbol, title: '复制音标',
+        onclick: () => copy(symbol) }, '⧉'));
   }
   return h('details', { class: 'card ipa-chart', open: true },
     h('summary', {}, '美音音标表', h('small', {}, 'Oxford · US')),
-    h('p', { class: 'small muted' }, '点音标复制，点例词听美音合成音。'),
+    h('p', { class: 'small muted' }, '点音标听单音，点 ⧉ 复制。例词仅供对照。'),
+    !overview.tts && h('p', { class: 'err' }, '美音合成服务暂不可用。'),
     ...US_IPA.map(([label, values]) => h('section', {},
       h('h3', {}, label), h('div', { class: 'ipa-grid' }, values.split('|').map(entry)))),
     h('p', { class: 'small muted' }, '美音保留元音后的 r。ɜː 在这里和 r 一起读。go 的 /əʊ/ 也常写作 /oʊ/。'),
