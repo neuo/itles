@@ -472,6 +472,46 @@ async function viewDrill() {
 
 // ---------- 页面：规则 ----------
 
+// 音标、例词、整词美音。单独播放塞音容易带出额外元音，所以试听用例词。
+const US_IPA = [
+  ['短元音', 'ɪ sit sɪt|e bed bed|æ cat kæt|ʌ cup kʌp|ʊ put pʊt|ə about ə.ˈbaʊt'],
+  ['长元音', 'iː see siː|uː too tuː|ɑː hot hɑːt|ɔː law lɔː|ɜː fur fɜːr'],
+  ['双元音', 'eɪ say seɪ|aɪ my maɪ|ɔɪ boy bɔɪ|aʊ now naʊ|əʊ go ɡəʊ'],
+  ['元音 + r', 'ɑːr car kɑːr|ɔːr door dɔːr|ɜːr bird bɜːrd|ər mother ˈmʌ.ðər|ɪr near nɪr|er hair her|ʊr pure pjʊr|aɪər fire ˈfaɪər'],
+  ['辅音', 'p pen pen|b bad bæd|t tea tiː|d did dɪd|k cat kæt|ɡ get ɡet|f fall fɔːl|v van væn|θ thin θɪn|ð this ðɪs|s see siː|z zoo zuː|ʃ shoe ʃuː|ʒ vision ˈvɪ.ʒn|tʃ chain tʃeɪn|dʒ jam dʒæm|m man mæn|n now naʊ|ŋ sing sɪŋ|l leg leɡ|r red red|h hat hæt|j yes jes|w wet wet'],
+  ['其他常用符号', 'i happy ˈhæ.pi|ˈ 主重音|ˌ 次重音|ː 长音'],
+];
+function americanIpaChart() {
+  const status = h('span', { role: 'status', class: 'small' });
+  let timer;
+  async function copy(symbol) {
+    clearTimeout(timer);
+    try {
+      await navigator.clipboard.writeText(symbol);
+      status.textContent = '已复制 ' + symbol;
+    } catch {
+      status.textContent = '请手动复制 ' + symbol;
+    }
+    timer = setTimeout(() => { status.textContent = ''; }, 2400);
+  }
+  function entry(value) {
+    const [symbol, word, ipa] = value.split(' ');
+    const listen = () => overview.tts
+      ? playUrl(ttsUrl(ipa), 1, () => speakText(word)) : speakText(word);
+    return h('div', { class: 'ipa-cell' },
+      h('button', { class: 'ipa-copy', 'aria-label': '复制 ' + symbol, onclick: () => copy(symbol) }, symbol),
+      ipa ? h('button', { class: 'ipa-example', 'aria-label': '听美音 ' + word, onclick: listen },
+        word + ' ▷', h('small', {}, showIpa(ipa))) : h('span', {}, word));
+  }
+  return h('details', { class: 'card ipa-chart', open: true },
+    h('summary', {}, '美音音标表', h('small', {}, 'Oxford · US')),
+    h('p', { class: 'small muted' }, '点音标复制，点例词听美音合成音。'),
+    ...US_IPA.map(([label, values]) => h('section', {},
+      h('h3', {}, label), h('div', { class: 'ipa-grid' }, values.split('|').map(entry)))),
+    h('p', { class: 'small muted' }, '美音保留元音后的 r。ɜː 在这里和 r 一起读。go 的 /əʊ/ 也常写作 /oʊ/。'),
+    h('div', { class: 'ipa-notice' }, status));
+}
+
 async function viewRules(arg) {
   const { markdown, titles } = await loadRules();
   const ids = Object.keys(titles);
@@ -485,7 +525,7 @@ async function viewRules(arg) {
     : markdown.split(/^### [SP]\d+ ·/m, 1)[0].replace(/^## 正文\s*$/m, '## 基础知识');
   const body = content ? h('article', { class: 'md rule-content', html: md(content) })
     : h('p', { class: 'err' }, '暂时没有这条规则的正文。');
-  if (!active) return [tabs, body];
+  if (!active) return [tabs, americanIpaChart(), body];
   const index = ids.indexOf(active);
   const prev = ids[index - 1], next = ids[index + 1];
   return [tabs, body, h('nav', { class: 'rule-pager', 'aria-label': '切换规则' },
