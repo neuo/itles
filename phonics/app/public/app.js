@@ -49,28 +49,13 @@ function ttsUrl(ipa, { stress, slow } = {}) {
   if (slow) q.set('slow', '1');
   return '/api/tts?' + q;
 }
-function speakText(word, rate = 1) {
-  player.pause();
-  speechSynthesis.cancel();
-  const u = new SpeechSynthesisUtterance(word);
-  u.lang = 'en-US';
-  const vs = speechSynthesis.getVoices().filter((v) => v.lang === 'en-US');
-  const v = vs.find((x) => /Samantha/.test(x.name)) || vs[0];
-  if (v) u.voice = v;
-  u.rate = rate;
-  speechSynthesis.speak(u);
+function wordUrl(ipa, opts) {
+  return ttsUrl(ipa, opts) + '&engine=kokoro';
 }
-// 真词：真人录音 → 放不出来就系统合成音 → 再不行按音标合成。假词、同形不同读的词（ipaAudio）：按音标合成。
-// label：一个小标签，写上刚才放的是哪一种声音。
 async function playItem(it, slow, label) {
   const say = (t) => { if (label) label.textContent = t; };
-  const byIpa = () => { say('按音标合成'); playUrl(ttsUrl(it.ipa, { slow })); };
-  if (it.pseudo || it.ipaAudio) return byIpa(); // record 名 / 动这类词，录音可能是另一个读法
-  const synth = () => {
-    if (speechSynthesis.getVoices().some((v) => v.lang === 'en-US')) { say('系统合成音'); speakText(it.word, slow ? 0.6 : 1); }
-    else if (it.ipa) byIpa();
-    else say('放不出来');
-  };
+  const synth = () => { say('本机合成 · Kokoro 优先'); playUrl(wordUrl(it.ipa, {slow})); };
+  if (it.pseudo || it.ipaAudio) return synth();
   say('…');
   const d = await api('/api/word?w=' + encodeURIComponent(it.word.toLowerCase())).catch(() => ({}));
   if (d.us) { say('真人录音'); playUrl(d.us, slow ? 0.6 : 1, synth); }
@@ -239,14 +224,14 @@ function itemResult(it, no, extraTags = []) {
   if (it.type === 'stress' && it.ipa && it.verdict === 'wrong' && mine) {
     audio.append(
       h('span', { class: 'muted small' }, '对比（合成音）：'),
-      h('button', { class: 'mini', onclick: () => playUrl(ttsUrl(it.ipa, { stress: mine })) }, `▶ 你选的：重读 ${opts[mine - 1]}`),
-      h('button', { class: 'mini', onclick: () => playUrl(ttsUrl(it.ipa)) }, `▶ 正确的：重读 ${opts[it.answer - 1]}`));
+      h('button', { class: 'mini', onclick: () => playUrl(wordUrl(it.ipa, { stress: mine })) }, `▶ 你选的：重读 ${opts[mine - 1]}`),
+      h('button', { class: 'mini', onclick: () => playUrl(wordUrl(it.ipa)) }, `▶ 正确的：重读 ${opts[it.answer - 1]}`));
   }
   if (it.type === 'read' && it.verdict === 'wrong' && mine) {
     audio.append(
       h('span', { class: 'muted small' }, '对比（合成音）：'),
-      h('button', { class: 'mini', onclick: () => playUrl(ttsUrl(it.options[mine - 1])) }, `▶ 你选的 ${opts[mine - 1]}`),
-      h('button', { class: 'mini', onclick: () => playUrl(ttsUrl(it.options[it.answer - 1])) }, `▶ 正确的 ${opts[it.answer - 1]}`));
+      h('button', { class: 'mini', onclick: () => playUrl(wordUrl(it.options[mine - 1])) }, `▶ 你选的 ${opts[mine - 1]}`),
+      h('button', { class: 'mini', onclick: () => playUrl(wordUrl(it.options[it.answer - 1])) }, `▶ 正确的 ${opts[it.answer - 1]}`));
   }
   return h('div', { class: 'item ' + (it.verdict || '') },
     h('div', { class: 'item-head' },
@@ -646,21 +631,24 @@ async function viewAudio(arg) {
       const d = await api('/api/word?w=' + encodeURIComponent(w));
       const card = h('div', { class: 'card' }, h('div', { class: 'word' }, w));
       const failMsg = h('p', { class: 'small err' });
-      const recFail = () => { failMsg.textContent = '真人录音放不出来，改用合成音。'; speakText(w); };
+      const synth = (slow = false) => playUrl(d.seen.length
+        ? wordUrl(d.seen[0].ipa, {slow})
+        : '/api/tts?' + new URLSearchParams({word:w, slow:slow ? '1':'0'}));
+      const recFail = (slow = false) => { failMsg.textContent = '录音无法播放，已改用本机合成。'; synth(slow); };
       card.append(h('div', { class: 'row audio' },
         d.us
-          ? [h('span', { class: 'small muted' }, '真人录音'), h('button', { class: 'mini primary', onclick: () => playUrl(d.us, 1, recFail) }, '▶ 正常'), h('button', { class: 'mini', onclick: () => playUrl(d.us, 0.6, recFail) }, '▶ 慢速')]
-          : h('span', { class: 'small muted' }, '这个词没有美音真人录音'),
-        h('span', { class: 'small muted' }, '合成音'),
-        h('button', { class: 'mini' + (d.us ? '' : ' primary'), onclick: () => speakText(w) }, '▶ 正常'),
-        h('button', { class: 'mini', onclick: () => speakText(w, 0.6) }, '▶ 慢速')));
+          ? [h('span', { class: 'small muted' }, '真人录音'), h('button', { class: 'mini primary', onclick: () => playUrl(d.us, 1, recFail) }, '▶ 正常'), h('button', { class: 'mini', onclick: () => playUrl(d.us, 0.6, () => recFail(true)) }, '▶ 慢速')]
+          : h('span', { class: 'small muted' }, '未使用真人录音'),
+        h('span', { class: 'small muted' }, 'Kokoro（本机）'),
+        h('button', { class: 'mini' + (d.us ? '' : ' primary'), onclick: () => synth() }, '▶ 正常'),
+        h('button', { class: 'mini', onclick: () => synth(true) }, '▶ 慢速')));
       card.append(h('p', { class: 'small' }, h('a', { href: 'https://www.oxfordlearnersdictionaries.com/search/english/?q=' + encodeURIComponent(w), target: '_blank', rel: 'noopener' }, '在 Oxford 打开（看音标，点 US 喇叭）')));
       card.append(h('p', { class: 'small muted' }, '真人录音来自 Wikimedia Commons。合成音是电脑读的，重音一般对，偶尔会错；以真人录音和 Oxford 为准。'));
       const pseudo = d.seen.some((it) => it.pseudo);
-      if (pseudo) card.append(h('div', { class: 'banner warn' }, '这是练习里的假词。上面的合成音是电脑乱猜的，别信；按下面练习记录里的「▶ 听」，那个是按音标读的。'));
+      if (pseudo) card.append(h('div', { class: 'banner warn' }, '这是练习里的假词，按题目的美音音标合成。'));
       result.replaceChildren(card);
       card.append(failMsg);
-      if (d.us) playUrl(d.us, 1, recFail); else if (!pseudo) speakText(w);
+      if (d.us) playUrl(d.us, 1, recFail); else synth();
       if (d.seen.length) {
         result.append(h('h3', {}, '练习里出现过'), ...d.seen.map((it) => itemResult(it, null, [whereTag(it)])));
       }
@@ -675,7 +663,9 @@ async function viewAudio(arg) {
     msg.textContent = '';
     const v = ipa.value.trim();
     if (!v) return;
-    const r = await fetch(ttsUrl(v, { slow }));
+    const symbol = v.replace(/[ˈˌ/]/g, '');
+    const single = US_IPA.some(([, row]) => row.split('|').some(entry => entry.split(' ')[0] === symbol));
+    const r = await fetch((single ? ttsUrl : wordUrl)(v, { slow }));
     if (!r.ok) { msg.textContent = (await r.json().catch(() => ({}))).error || '读不了'; return; }
     playUrl(URL.createObjectURL(await r.blob()));
   };

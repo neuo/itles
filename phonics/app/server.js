@@ -114,6 +114,55 @@ async function tts(ipa, stress, slow) {
   return ttsCache.get(key);
 }
 
+const { tokens } = require('./lib/kokoro');
+const python = path.join(require('node:os').homedir(), 'Library/Application Support/phonics/kokoro/venv/bin/python');
+const clips = new Map();
+let queue = Promise.resolve();
+function kokoro(seq, slow) {
+  const key = JSON.stringify([seq,slow]);
+  if (!clips.has(key)) {
+    const task = queue.then(() => new Promise((resolve,reject) => {
+      execFile(python, [path.join(__dirname,'kokoro.py'), seq, slow ? '0.72' : '1'],
+        {encoding:'buffer', timeout:10000, maxBuffer:4000000}, (err, data) => err ? reject(err) : resolve(data));
+    }));
+    queue = task.catch(() => clips.delete(key));
+    if (clips.size >= 128) clips.delete(clips.keys().next().value);
+    clips.set(key, task);
+  }
+  return clips.get(key);
+}
+
+async function wordSound(res, ipa, stress, slow, word) {
+  const seq = word ? tokens(String(await espeak(['-q','--ipa','-v','en-us',word])), null, true) : tokens(ipa, stress);
+  let clip;
+  try {
+    clip = await kokoro(seq, slow);
+    res.setHeader('X-Voice','Kokoro');
+  } catch {
+    clip = word ? await espeak(['-v','en-us','-s', slow ? '95':'150','--stdout',word]) : await tts(ipa, stress, slow);
+    res.setHeader('X-Voice','eSpeak');
+  }
+  return send(res,200,clip,'audio/wav');
+}
+
+async function itemSound(res, it, slow) {
+  if (!it.pseudo && !it.ipaAudio) {
+    const {us} = await lookupWord(it.word.toLowerCase());
+    if (us && us.startsWith('https://upload.wikimedia.org/')) {
+      try {
+        const r = await fetch(us,{signal:AbortSignal.timeout(4000), redirect:'error'});
+        const clip = Buffer.from(await r.arrayBuffer());
+        const format = {OggS:'audio/ogg',RIFF:'audio/wav'}[clip.toString('ascii',0,4)];
+        if (r.ok && format && clip.length > 100) {
+          res.setHeader('X-Voice','Wikimedia');
+          return send(res,200,clip,format);
+        }
+      } catch { /* 录音不可用时按题目音标合成 */ }
+    }
+  }
+  return wordSound(res,it.ipa,null,slow);
+}
+
 const wordCache = new Map();
 // 美音真人录音：直接问 Wikimedia Commons 有没有 En-us-<词> 这个文件。
 // （不再用 dictionaryapi.dev 给的 mp3 地址 —— 那批地址全部打不开。）
@@ -124,7 +173,7 @@ async function lookupWord(word) {
     const forms = [...new Set([word, word[0].toUpperCase() + word.slice(1)])];
     const titles = forms.flatMap((w) => ['ogg', 'oga', 'wav'].map((ext) => `File:En-us-${w}.${ext}`)).join('|');
     const r = await fetch('https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url&titles=' + encodeURIComponent(titles),
-      { headers: { 'User-Agent': 'phonics-practice-tool/1.0 (local study tool)' } });
+      { signal: AbortSignal.timeout(3500), headers: { 'User-Agent': 'phonics-practice-tool/1.0 (local study tool)' } });
     if (r.ok) {
       const pages = Object.values((await r.json()).query?.pages || {});
       const hit = pages.find((p) => p.imageinfo?.[0]?.url);
@@ -272,21 +321,24 @@ async function handle(req, res) {
     const it = s?.items.find((x) => x.id === m[2]);
     if (!it || !it.ipa) return send(res, 404, { error: '没有这道题的发音' });
     if (!it.promptAudio && !s.submitted[it.part]) return send(res, 403, { error: '作答前不能听这道题' });
-    return send(res, 200, await tts(it.ipa, null, url.searchParams.get('slow') === '1'), 'audio/wav');
+    return await itemSound(res, it, url.searchParams.get('slow') === '1');
   }
 
   if ((m = p.match(/^\/api\/drill\/audio\/([\w-]+)$/))) {
     const it = store.loadBank().find((x) => x.id === m[1]);
     if (!it || !it.ipa) return send(res, 404, { error: '没有这道题的发音' });
     if (!it.promptAudio && !store.loadDrill().some((a) => a.id === it.id)) return send(res, 403, { error: '作答前不能听这道题' });
-    return send(res, 200, await tts(it.ipa, null, url.searchParams.get('slow') === '1'), 'audio/wav');
+    return await itemSound(res, it, url.searchParams.get('slow') === '1');
   }
 
   if (p === '/api/tts') {
     const ipa = (url.searchParams.get('ipa') || '').trim();
     const stress = Number(url.searchParams.get('stress')) || null;
+    const word = url.searchParams.get('word');
+    if (word && /^[a-z][a-z' -]{0,40}$/.test(word)) return await wordSound(res,null,null,url.searchParams.get('slow') === '1',word);
     if (!ipa || ipa.length > 120) return send(res, 400, { error: '没有音标' });
     try {
+      if (url.searchParams.get('engine') === 'kokoro') return await wordSound(res,ipa,stress,url.searchParams.get('slow') === '1');
       return send(res, 200, await tts(ipa, stress, url.searchParams.get('slow') === '1'), 'audio/wav');
     } catch (e) {
       return send(res, 400, { error: String(e.message || e) });
@@ -296,7 +348,9 @@ async function handle(req, res) {
   if (p === '/api/word') {
     const w = (url.searchParams.get('w') || '').trim().toLowerCase();
     if (!/^[a-z][a-z' -]{0,40}$/.test(w)) return send(res, 400, { error: '请输入一个英文单词' });
-    return send(res, 200, { ...(await lookupWord(w)), seen: seenWord(w) });
+    const seen = seenWord(w);
+    const skip = seen.some(it => it.pseudo || it.ipaAudio);
+    return send(res, 200, { ...(skip ? {word:w,us:null} : await lookupWord(w)), seen });
   }
 
   send(res, 404, { error: 'not found' });

@@ -446,5 +446,19 @@ test('校验：重音题的 answer 和按规则算的不一样要报错', () => 
   hasError(store, /按 S1 算：切掉 -ity/);
 });
 
+const { tokens } = require('./lib/kokoro');
+test('Kokoro 美音保留 r、双元音和长短元音区别', () => {
+  assert.equal(tokens('snɔːrp'), 'snˈɔɹp');
+  assert.equal(tokens('ˈfaɪər'), 'fˈIɚ');
+  assert.equal(tokens('fʊl'), 'fˈʊl');
+  assert.equal(tokens('fuːl'), 'fˈul');
+  assert.equal(tokens('bˈɜːd', null, true), 'bˈɜɹd');
+});
+test('Kokoro 可把主重音移到所选块的元音前', () => {
+  assert.equal(tokens('və.ˈnɪ.lə'), 'vənˈɪlə');
+  assert.equal(tokens('və.ˈnɪ.lə', 3), 'vənɪlˈə');
+  assert.throws(() => tokens('ˈtʃeɪn', 2));
+});
+
 console.log(`\n${failed.length ? '✗' : '✓'} ${passed} 过 · ${failed.length} 挂`);
 process.exit(failed.length ? 1 : 0);
