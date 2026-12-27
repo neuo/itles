@@ -1,5 +1,5 @@
 {
-  "n":22,"date":null,"stage":"P","newRule":"P15",
+  "n":22,"date":"2026-12-27","stage":"P","newRule":"P15",
   "note":"听音题可以重播。假词按学过的常见读法选。听不清或对规则拿不准，都可以勾「没把握」。",
   "items":[
     {"id":"r1","part":"recheck","type":"read","word":"mechanism","pseudo":false,
@@ -55,5 +55,10 @@
     {"id":"p10","part":"practice","type":"read","word":"flare","pseudo":false,
       "options":["flɑːr","fler","flɜːr"],"answer":2,"ipa":"fler","rule":"P14","explain":"词尾 e 不单独发音，但要看完整的 -are，读 /er/。"}
   ],
-  "review":null
+  "review":{
+    "done":true,
+    "summary":["复检 15/16，练习 10/10。新规则 P15 六题全对，词首和词尾的不发音字母都判断正确。","唯一错题 sproist 记为辨音失误。/ɔɪ/ 和 /eɪ/ 都滑向 /ɪ/，复听时先抓住起点。"],
+    "items":{"r5":{"note":"她确认听错了，选了 spraist。原音 sproist /sprɔɪst/ 与选项 spraist /spreɪst/ 的元音起点不同。记为辨音失误，不能据此推断忘了 oi 的读法。"}},
+    "qa":[{"q":"复检完了，确实听错了","a":"第 5 题两个音都滑向 /ɪ/。先听 /r/ 后元音的起点，/ɔɪ/ 从圆唇的 /ɔ/ 起，/eɪ/ 从不圆唇的 /e/ 起。"}]
+  }
 }

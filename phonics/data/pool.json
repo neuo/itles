@@ -1,5 +1,5 @@
 {
-  "session": 21,
+  "session": 22,
   "ladder": [
     1,
     2,
@@ -267,11 +267,11 @@
     },
     {
       "id": "S7",
-      "box": 4,
+      "box": 8,
       "added": 7,
-      "lastReview": 18,
-      "nextDue": 22,
-      "rechecks": 5,
+      "lastReview": 22,
+      "nextDue": 30,
+      "rechecks": 6,
       "log": [
         {
           "n": 8,
@@ -298,6 +298,11 @@
         },
         {
           "n": 18,
+          "kind": "recheck",
+          "result": "ok"
+        },
+        {
+          "n": 22,
           "kind": "recheck",
           "result": "ok"
         }
@@ -330,11 +335,11 @@
     },
     {
       "id": "P2",
-      "box": 2,
+      "box": 4,
       "added": 9,
-      "lastReview": 20,
-      "nextDue": 22,
-      "rechecks": 7,
+      "lastReview": 22,
+      "nextDue": 26,
+      "rechecks": 8,
       "log": [
         {
           "n": 10,
@@ -389,6 +394,11 @@
         },
         {
           "n": 20,
+          "kind": "recheck",
+          "result": "ok"
+        },
+        {
+          "n": 22,
           "kind": "recheck",
           "result": "ok"
         }
@@ -534,11 +544,11 @@
     },
     {
       "id": "P8",
-      "box": 4,
+      "box": 8,
       "added": 15,
-      "lastReview": 18,
-      "nextDue": 22,
-      "rechecks": 2,
+      "lastReview": 22,
+      "nextDue": 30,
+      "rechecks": 3,
       "log": [
         {
           "n": 16,
@@ -547,6 +557,11 @@
         },
         {
           "n": 18,
+          "kind": "recheck",
+          "result": "ok"
+        },
+        {
+          "n": 22,
           "kind": "recheck",
           "result": "ok"
         }
@@ -594,11 +609,11 @@
     },
     {
       "id": "P11",
-      "box": 1,
+      "box": 2,
       "added": 18,
-      "lastReview": 21,
-      "nextDue": 22,
-      "rechecks": 2,
+      "lastReview": 22,
+      "nextDue": 24,
+      "rechecks": 3,
       "log": [
         {
           "n": 19,
@@ -612,31 +627,44 @@
           "words": [
             "sprook"
           ]
-        }
-      ]
-    },
-    {
-      "id": "P12",
-      "box": 2,
-      "added": 19,
-      "lastReview": 20,
-      "nextDue": 22,
-      "rechecks": 1,
-      "log": [
+        },
         {
-          "n": 20,
+          "n": 22,
           "kind": "recheck",
           "result": "ok"
         }
       ]
     },
     {
-      "id": "P13",
+      "id": "P12",
       "box": 1,
+      "added": 19,
+      "lastReview": 22,
+      "nextDue": 23,
+      "rechecks": 2,
+      "log": [
+        {
+          "n": 20,
+          "kind": "recheck",
+          "result": "ok"
+        },
+        {
+          "n": 22,
+          "kind": "recheck",
+          "result": "wrong",
+          "words": [
+            "sproist"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P13",
+      "box": 2,
       "added": 20,
-      "lastReview": 21,
-      "nextDue": 22,
-      "rechecks": 1,
+      "lastReview": 22,
+      "nextDue": 24,
+      "rechecks": 2,
       "log": [
         {
           "n": 21,
@@ -645,15 +673,35 @@
           "words": [
             "thorn"
           ]
+        },
+        {
+          "n": 22,
+          "kind": "recheck",
+          "result": "ok"
         }
       ]
     },
     {
       "id": "P14",
-      "box": 1,
+      "box": 2,
       "added": 21,
+      "lastReview": 22,
+      "nextDue": 24,
+      "rechecks": 1,
+      "log": [
+        {
+          "n": 22,
+          "kind": "recheck",
+          "result": "ok"
+        }
+      ]
+    },
+    {
+      "id": "P15",
+      "box": 1,
+      "added": 22,
       "lastReview": null,
-      "nextDue": 22,
+      "nextDue": 23,
       "rechecks": 0,
       "log": []
     }
