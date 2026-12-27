@@ -37,7 +37,7 @@
 | P11 | oo 读 uː 或 ʊ；ew、ue 读 uː（重点） | moon · book · new · blue | 第 18 次 |
 | P12 | au / aw 读 ɔː · oi / oy 读 ɔɪ | law · coin · boy | 第 19 次 |
 | P13 | ar → ɑːr · or → ɔːr · er / ir / ur → ɜːr（三种拼写一个音）；美音 r 都要读（重点） | car · born · bird · fur | 第 20 次 |
-| P14 | 元音 + r + e：are → er · ire → aɪər · ure → ʊr · ere → ɪr（重点） | care · fire · pure · here | 未讲 |
+| P14 | 元音 + r + e：are → er · ire → aɪər · ure → ʊr · ere → ɪr（重点） | care · fire · pure · here | 第 21 次 |
 | P15 | 不发音的字母：kn- 的 k、wr- 的 w、gn 的 g、-mb 的 b（重点） | know · write · sign · climb | 未讲 |
 | P16 | -ed 读 t（清辅音后）· d（浊音后）· ɪd（t、d 后）（重点） | wished · played · wanted | 未讲 |
 | P17 | -s / -es 读 s · z · ɪz，和 -ed 同一个道理 | walks · plays · watches | 未讲 |
@@ -756,3 +756,9 @@ ecoNOMically：剥掉 -ly 剩 economical，-ical 是 S1 的后缀 → 重读 NOM
 3. 反过来听，先分清元音，再对照选项。听到 /ɜːr/ 时，回想 P13 的 fur /fɜːr/。听到 /ʊr/ 时，再考虑 -ure。
 
 **常见例外**：-ere 尤其需要单独记。here /hɪr/ 和 there /ðer/ 看起来只差一个 t，元音却不同。were 强读 /wɜːr/，弱读 /wər/。查生词时别把 -ere 当作只有一种读法。
+
+**怎样听 here /hɪr/ 和 hair /her/**
+
+先听 h 后面刚出来的元音。读 here 时舌头前部抬高，下巴开得小些。换成 hair 时下巴放低一点，舌头前部也跟着降低。先慢读 /ɪ/、/e/，再分别接上 r，最后连起来读 here、hair、here。两个词的 r 收尾很像，别靠拖长来分。
+
+注意斜杠：/her/ 是 hair 的音标。英文单词 her 强读 /hɜːr/，弱读可读 /hər/。

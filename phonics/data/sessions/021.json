@@ -1,5 +1,5 @@
 {
-  "n":21,"date":null,"stage":"P","newRule":"P14",
+  "n":21,"date":"2026-12-27","stage":"P","newRule":"P14",
   "note":"假词按已学的常见读法判断。听音题可以重播，选项里只有一个符合目标音。拿不准时勾「没把握」。",
   "items":[
     {"id":"r1","part":"recheck","type":"stress","word":"vanilla","pseudo":false,"prompt":"vanilla（名词）",
@@ -49,5 +49,14 @@
     {"id":"p10","part":"practice","type":"spell","word":"splare","pseudo":true,"prompt":"听音选拼写","promptAudio":true,
       "options":["splar","splare","splire"],"answer":2,"ipa":"spler","rule":"P14","explain":"听到 /spl/ 后面接 /er/。对照 -ar 的 /ɑːr/ 和 -ire 的 /aɪər/，这里选 -are。"}
   ],
-  "review":null
+  "review":{
+    "done":true,
+    "summary":["复检 11/13，练习 10/10，P14 六题全对。","thorn 选错了 or 的读音。sprook 听成 /əʊ/ 后选了 oa，记录为合成音辨听差异。","听带 r 的短词时，先听前面的元音。上次漏看的双写 ll 这次两题都判断正确。"],
+    "items":{
+      "r6":{"note":"她确认选错了。thorn 的 or 读 /ɔːr/，选成了 /ɜːr/。"},
+      "r9":{"note":"她听成了 ou，选 sproak。若听到 /əʊ/，选 oa 有依据。第 2 题 shook 选对了 /ʊ/，这里记作合成音辨听差异，不能据此判定忘了 -ook。"}
+    },
+    "qa":[{"q":"复检完了，6 点确实选错了，单第 9 题怎么听都是 ou","a":"复听第 9 题原声和同一音色的 sproak。原声 sprook 的 /ʊ/ 较短，sproak 的 /əʊ/ 能听到元音滑动。原判保留，区分辨音和拼写规则。"},
+      {"q":"hɪr 个 her 怎么区别，听起很像","a":"here /hɪr/ 比 hair /her/ 舌位高、开口小。听 h 后刚出来的元音，两个词都收在 r 上。单词 her 强读 /hɜːr/。"}]
+  }
 }
