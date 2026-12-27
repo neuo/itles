@@ -474,11 +474,24 @@ async function viewDrill() {
 
 async function viewRules(arg) {
   const { markdown, titles } = await loadRules();
-  const jump = h('div', { class: 'row' }, Object.keys(titles).map((id) =>
-    h('button', { class: 'mini', onclick: () => { location.hash = '#/rules/' + id; } }, `${id} ${titles[id]}`)));
-  const body = h('div', { class: 'md', html: md(markdown) });
-  if (arg) setTimeout(() => document.getElementById('rule-' + arg)?.scrollIntoView({ behavior: 'smooth' }), 30);
-  return [jump, body];
+  const ids = Object.keys(titles);
+  const active = ids.includes(arg) ? arg : '';
+  const href = id => id ? '#/rules/' + id : '#/rules';
+  const tabs = h('nav', { class: 'row rule-tabs', 'aria-label': '规则选择' },
+    ['', ...ids].map(id => h('a', {
+      href: href(id), 'aria-current': id === active ? 'page' : null,
+    }, id ? `${id} ${titles[id]}` : '总览')));
+  const content = active ? ruleSection(markdown, active)
+    : markdown.split(/^### [SP]\d+ ·/m, 1)[0].replace(/^## 正文\s*$/m, '## 基础知识');
+  const body = content ? h('article', { class: 'md rule-content', html: md(content) })
+    : h('p', { class: 'err' }, '暂时没有这条规则的正文。');
+  if (!active) return [tabs, body];
+  const index = ids.indexOf(active);
+  const prev = ids[index - 1], next = ids[index + 1];
+  return [tabs, body, h('nav', { class: 'rule-pager', 'aria-label': '切换规则' },
+    prev && h('a', { href: href(prev) }, '← ' + prev),
+    h('a', { href: href('') }, '总览'),
+    next && h('a', { href: href(next) }, next + ' →'))];
 }
 
 // ---------- 页面：错题 ----------
@@ -618,7 +631,9 @@ async function render() {
     const target = scrollTarget && document.getElementById(scrollTarget);
     scrollTarget = null;
     if (target) target.scrollIntoView({ block: 'start' });
-    else if (!(name === 'rules' && arg)) window.scrollTo(0, keepScroll);
+    else if (name === 'rules' && arg && !keepScroll && nodes[0].offsetHeight > window.innerHeight / 2) {
+      nodes[1].scrollIntoView({ block: 'start' });
+    } else window.scrollTo(0, keepScroll);
   } catch (e) {
     if (seq === renderSeq) view.replaceChildren(h('p', { class: 'err' }, '出错了：' + e.message));
   }
