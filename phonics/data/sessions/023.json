@@ -1,5 +1,5 @@
 {
-  "n":23,"date":null,"stage":"P","newRule":"P16",
+  "n":23,"date":"2026-12-27","stage":"P","newRule":"P16",
   "note":"假词按已学的常见读法判断。听音题可以重播，拿不准时勾「没把握」。",
   "items":[
     {"id":"r1","part":"recheck","type":"read","word":"census","pseudo":false,
@@ -45,5 +45,12 @@
     {"id":"p10","part":"practice","type":"read","word":"folded","pseudo":false,"prompt":"folded（原形 fold /fəʊld/）",
       "options":["fəʊld","ˈfəʊl.dɪd","fəʊldt"],"answer":2,"ipa":"ˈfəʊl.dɪd","rule":"P16","explain":"最后一个音是 /d/，优先走 /t/、/d/ 的特殊情况，增加一拍 /ɪd/。"}
   ],
-  "review":null
+  "review":{
+    "done":true,
+    "summary":["复检 10/11，练习 9/10。P16 六题全对，/t/、/d/、/ɪd/ 各两题。","两处失分都在 P12 听音选拼写。下次先用不含 /r/ 的词对比 /ɔɪ/ 和 /eɪ/，再看元音是否滑动。"],
+    "items":{
+      "p7":{"note":"选了不知道。plawnt /plɔːnt/ 的元音没有滑向 /ɪ/，给定选项里选 aw。尚不确定是辨音困难还是拼写拿不准。"},
+      "r2":{"note":"选 draint，目标是 droint /drɔɪnt/。她说常速听不太出来，慢速能听出一点。连续两次在 /r/ 后把 oi 选成 ai，先记作这组音的辨听困难，不能据此判定忘了拼写规则。"}},
+    "qa":[{"q":"复核完了，第二题确实听不太出来，慢速能听出来点","a":"对照 droint /drɔɪnt/ 和 draint /dreɪnt/，先听 /r/ 刚结束时的元音，再回常速。上次 sproist 和这次都含 /r/，后续换不带 /r/ 的词复检。"}]
+  }
 }

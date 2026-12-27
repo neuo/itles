@@ -1,5 +1,5 @@
 {
-  "session": 22,
+  "session": 23,
   "ladder": [
     1,
     2,
@@ -117,11 +117,11 @@
     },
     {
       "id": "S3",
-      "box": 4,
+      "box": 8,
       "added": 3,
-      "lastReview": 19,
-      "nextDue": 23,
-      "rechecks": 6,
+      "lastReview": 23,
+      "nextDue": 31,
+      "rechecks": 7,
       "log": [
         {
           "n": 4,
@@ -166,6 +166,11 @@
         },
         {
           "n": 19,
+          "kind": "recheck",
+          "result": "ok"
+        },
+        {
+          "n": 23,
           "kind": "recheck",
           "result": "ok"
         }
@@ -216,11 +221,11 @@
     },
     {
       "id": "S6",
-      "box": 2,
+      "box": 4,
       "added": 6,
-      "lastReview": 21,
-      "nextDue": 23,
-      "rechecks": 6,
+      "lastReview": 23,
+      "nextDue": 27,
+      "rechecks": 7,
       "log": [
         {
           "n": 7,
@@ -260,6 +265,11 @@
         },
         {
           "n": 21,
+          "kind": "recheck",
+          "result": "ok"
+        },
+        {
+          "n": 23,
           "kind": "recheck",
           "result": "ok"
         }
@@ -303,31 +313,6 @@
         },
         {
           "n": 22,
-          "kind": "recheck",
-          "result": "ok"
-        }
-      ]
-    },
-    {
-      "id": "P1",
-      "box": 8,
-      "added": 8,
-      "lastReview": 15,
-      "nextDue": 23,
-      "rechecks": 3,
-      "log": [
-        {
-          "n": 9,
-          "kind": "recheck",
-          "result": "ok"
-        },
-        {
-          "n": 11,
-          "kind": "recheck",
-          "result": "ok"
-        },
-        {
-          "n": 15,
           "kind": "recheck",
           "result": "ok"
         }
@@ -639,9 +624,9 @@
       "id": "P12",
       "box": 1,
       "added": 19,
-      "lastReview": 22,
-      "nextDue": 23,
-      "rechecks": 2,
+      "lastReview": 23,
+      "nextDue": 24,
+      "rechecks": 3,
       "log": [
         {
           "n": 20,
@@ -654,6 +639,22 @@
           "result": "wrong",
           "words": [
             "sproist"
+          ]
+        },
+        {
+          "n": 23,
+          "kind": "recheck",
+          "result": "wrong",
+          "words": [
+            "droint"
+          ]
+        },
+        {
+          "n": 23,
+          "kind": "practice",
+          "result": "wrong",
+          "words": [
+            "plawnt"
           ]
         }
       ]
@@ -698,10 +699,25 @@
     },
     {
       "id": "P15",
-      "box": 1,
+      "box": 2,
       "added": 22,
+      "lastReview": 23,
+      "nextDue": 25,
+      "rechecks": 1,
+      "log": [
+        {
+          "n": 23,
+          "kind": "recheck",
+          "result": "ok"
+        }
+      ]
+    },
+    {
+      "id": "P16",
+      "box": 1,
+      "added": 23,
       "lastReview": null,
-      "nextDue": 23,
+      "nextDue": 24,
       "rechecks": 0,
       "log": []
     }
@@ -732,6 +748,36 @@
         },
         {
           "n": 20,
+          "kind": "recheck",
+          "result": "ok"
+        }
+      ]
+    },
+    {
+      "id": "P1",
+      "box": 8,
+      "added": 8,
+      "lastReview": 23,
+      "rechecks": 4,
+      "graduatedAt": 23,
+      "log": [
+        {
+          "n": 9,
+          "kind": "recheck",
+          "result": "ok"
+        },
+        {
+          "n": 11,
+          "kind": "recheck",
+          "result": "ok"
+        },
+        {
+          "n": 15,
+          "kind": "recheck",
+          "result": "ok"
+        },
+        {
+          "n": 23,
           "kind": "recheck",
           "result": "ok"
         }

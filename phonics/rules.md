@@ -39,7 +39,7 @@
 | P13 | ar → ɑːr · or → ɔːr · er / ir / ur → ɜːr（三种拼写一个音）；美音 r 都要读（重点） | car · born · bird · fur | 第 20 次 |
 | P14 | 元音 + r + e：are → er · ire → aɪər · ure → ʊr · ere → ɪr（重点） | care · fire · pure · here | 第 21 次 |
 | P15 | 不发音的字母：kn- 的 k、wr- 的 w、gn 的 g、-mb 的 b（重点） | know · write · sign · climb | 第 22 次 |
-| P16 | -ed 读 t（清辅音后）· d（浊音后）· ɪd（t、d 后）（重点） | wished · played · wanted | 未讲 |
+| P16 | -ed 读 t（清辅音后）· d（浊音后）· ɪd（t、d 后）（重点） | wished · played · wanted | 第 23 次 |
 | P17 | -s / -es 读 s · z · ɪz，和 -ed 同一个道理 | walks · plays · watches | 未讲 |
 | P18 | 常见词尾整块读：-tion / -sion → ʃn / ʒn · -ture → tʃər · -cial → ʃl · -le → l | nation · vision · nature · special · table | 未讲 |
 
