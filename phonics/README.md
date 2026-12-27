@@ -27,3 +27,21 @@
 - 顺序：重音 → 拼读全部规则（包括基线答对的，因为她没学过规则）。两个方向都练。
 - 节奏按练习次数计，不按日期。
 - 网页只是工具和界面：在网页或对话里作答都一样，判定以教练复核为准。
+
+## 本机美音对比试听
+
+打开 [发音 → 对比试听](http://localhost:4310/#/audio/compare)。eSpeak NG 沿用练习的实时合成，Kokoro 用本机提前生成的固定样本。只影响试听页。Kokoro 的单音可能失真，需对照词内发音。
+
+在项目根目录运行以下命令即可重建样本。模型、音色、运行环境和音频均保存在用户目录，网页运行时无需联网。
+
+```sh
+D="$HOME/Library/Application Support/phonics/kokoro"
+mkdir -p "$D"
+uv venv --python 3.11 "$D/venv"
+uv pip install --python "$D/venv/bin/python" onnxruntime==1.32.0 numpy==2.4.6
+base=https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/resolve/main
+curl -fL "$base/onnx/model_quantized.onnx" -o "$D/model_quantized.onnx"
+curl -fL "$base/voices/af_heart.bin" -o "$D/af_heart.bin"
+curl -fL https://huggingface.co/hexgrad/Kokoro-82M/resolve/main/config.json -o "$D/kokoro.json"
+"$D/venv/bin/python" phonics/app/kokoro.py
+```

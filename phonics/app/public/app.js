@@ -568,7 +568,73 @@ const PALETTE = [
   ['ɪ', 'e', 'æ', 'ʌ', 'ʊ', 'ə'], ['iː', 'uː', 'ɑː', 'ɔː', 'ɜː'], ['eɪ', 'aɪ', 'ɔɪ', 'aʊ', 'əʊ'],
   ['ɑːr', 'ɔːr', 'ɜːr', 'ər', 'ɪr', 'er', 'ʊr', 'aɪər'], ['ʃ', 'tʃ', 'dʒ', 'θ', 'ð', 'ŋ', 'ʒ'], ['ˈ', 'ˌ', '.'],
 ];
-async function viewAudio() {
+async function viewComparison() {
+  const groups = await api('/api/compare/index.json');
+  const audio = new Audio();
+  const status = h('span', { role: 'status', class: 'muted small' }, '选择单音或点下方连播');
+  const slow = h('input', { type: 'checkbox' });
+  let current, timer;
+  function stop() {
+    clearTimeout(timer);
+    audio.onended = audio.onerror = null;
+    audio.pause();
+    current?.classList.remove('primary');
+    current = null;
+    status.textContent = '已停止';
+  }
+  window.addEventListener('hashchange', stop, { once: true });
+  function play(queue) {
+    stop();
+    player.pause();
+    speechSynthesis.cancel();
+    function next() {
+      current?.classList.remove('primary');
+      const clip = queue.shift();
+      if (!clip) { stop(); status.textContent = '播放完毕'; return; }
+      current = clip.button;
+      current.classList.add('primary');
+      status.textContent = clip.label;
+      const fail = () => {
+        if (current !== clip.button) return;
+        stop();
+        status.textContent = '播放失败，请重试';
+      };
+      audio.onended = () => { timer = setTimeout(next, 280); };
+      audio.onerror = fail;
+      audio.src = clip.url;
+      audio.playbackRate = slow.checked ? 0.75 : 1;
+      audio.play().catch(fail);
+    }
+    next();
+  }
+  function card({category, items}) {
+    const rows = items.map(item => {
+      const clips = ['eSpeak NG', 'Kokoro'].map((engine, i) => {
+        const label = engine + ' · ' + (item.word || showIpa(item.ipa));
+        const url = i ? '/api/compare/' + item.id + '.wav' : ttsUrl(item.ipa);
+        const button = h('button', { class: 'mini', 'aria-label': label,
+          onclick: () => play([{ button, url, label }]) }, '▶ ' + engine);
+        return { button, url, label };
+      });
+      return { clips, row: h('div', { class: 'compare-line' },
+        h('div', {}, item.word && h('strong', {}, item.word + ' '), h('span', { class: 'ipa' }, showIpa(item.ipa))),
+        clips.map(c => c.button)) };
+    });
+    return h('section', { class: 'card' },
+      h('div', { class: 'row' }, h('strong', {}, category),
+        h('button', { class: 'mini', onclick: () => play(rows.flatMap(r => r.clips)) }, '逐项对比'),
+        h('button', { class: 'mini', onclick: () => play([0,1].flatMap(i => rows.map(r => r.clips[i]))) }, '按引擎连播')),
+      rows.map(r => r.row));
+  }
+  return [h('h1', {}, '美音对比试听'),
+    h('p', { class: 'muted small' }, '原版 eSpeak NG 与本机 Kokoro · af_heart。两边使用同一目标音标。合成单音可能失真，建议再听对应词。'),
+    h('div', { class: 'row compare-controls' },
+      h('button', { class: 'mini', onclick: stop }, '停止'), h('label', {}, slow, ' 慢速'), status),
+    groups.map(card), h('a', { href: '#/audio' }, '返回发音页')];
+}
+
+async function viewAudio(arg) {
+  if (arg === 'compare') return viewComparison();
   // 查词
   const input = h('input', { type: 'text', placeholder: '输入一个英文单词', autocomplete: 'off', autocapitalize: 'off', spellcheck: 'false' });
   const result = h('div');
@@ -617,12 +683,13 @@ async function viewAudio() {
     group.map((sym) => h('button', { class: 'ipa', onclick: () => { ipa.value += sym; ipa.focus(); } }, sym)), h('span', { class: 'sep' })]));
 
   return [
-    h('h1', {}, '查词 · 听真词'),
+    h('a', { href: '#/audio/compare' }, '对比试听 · eSpeak NG 和 Kokoro →'),
+    h('h2', {}, '查词 · 听真词'),
     h('div', { class: 'row' }, input, h('button', { class: 'primary', onclick: lookup }, '听')),
     result,
     h('h2', {}, '按音标读（假词也能读）'),
     overview.tts ? null : h('div', { class: 'banner warn' }, '这台电脑没装 espeak-ng，按音标读用不了。'),
-    h('p', { class: 'muted small' }, '音节之间用 . 隔开，重读音节前加 ˈ。点下面的符号可以直接输入，普通辅音用键盘打。声音是机器合成的，偏机械，但每个音和重音位置是准的。'),
+    h('p', { class: 'muted small' }, '音节之间用 . 隔开，重读音节前加 ˈ。点下面的符号可以直接输入，普通辅音用键盘打。机器合成音可能有偏差。'),
     h('div', { class: 'row' }, ipa,
       h('button', { class: 'primary', onclick: () => say(false) }, '▶ 读'),
       h('button', { onclick: () => say(true) }, '▶ 慢速'),

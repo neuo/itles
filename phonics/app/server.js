@@ -174,6 +174,13 @@ async function handle(req, res) {
   const url = new URL(req.url, `http://${req.headers.host}`);
   const p = url.pathname;
 
+  const sample = p.match(/^\/api\/compare\/(index\.json|[0-9]+\.wav)$/);
+  if (sample) {
+    const file = path.join(require('node:os').homedir(), 'Library/Application Support/phonics/kokoro/samples', sample[1]);
+    if (!fs.existsSync(file)) return send(res, 404, { error: '本机还没有生成 Kokoro 试听样本' });
+    return send(res, 200, fs.readFileSync(file), file.endsWith('.wav') ? 'audio/wav' : 'application/json');
+  }
+
   if (STATIC[p]) {
     const [file, type] = STATIC[p];
     return send(res, 200, fs.readFileSync(path.join(PUBLIC, file)), type + '; charset=utf-8');

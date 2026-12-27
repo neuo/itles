@@ -134,3 +134,11 @@ kbd { font: 12px ui-monospace, "SF Mono", Menlo, monospace; padding: 1px 5px; bo
 .ipa-example small { display: block; color: var(--muted); font-size: 13px; }
 .ipa-notice { position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%); pointer-events: none; z-index: 6; }
 .ipa-notice span:not(:empty) { background: var(--fg); color: var(--bg); border-radius: 10px; padding: 8px 16px; }
+
+.compare-controls { position: sticky; top: 59px; z-index: 2; background: var(--bg); padding: 10px 0; }
+.compare-line { display: grid; grid-template-columns: 1fr 112px 102px; gap: 8px; align-items: center; margin-top: 12px; }
+.compare-line .ipa { white-space: nowrap; }
+@media (max-width: 540px) {
+  .compare-line { grid-template-columns: 1fr 1fr; }
+  .compare-line > div { grid-column: 1 / -1; }
+}
